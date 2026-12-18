@@ -59,7 +59,8 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 - **partagas-serie-d-no-4**: Força: C.Gars Ltd = 'Full' (forte); Cigar Aficionado = média.
 - **h-upmann-magnum-50**: Comprimento: Cigars Lover 160 mm; C.Gars Ltd 6 1/4" (~159 mm); Cigar Aficionado 6 3/8" (~162 mm).
 - **h-upmann-magnum-50**: Lançado como Edición Limitada 2005 e regular desde 2008 (C.Gars Ltd).
-- **hoyo-de-monterrey-epicure-no-2**: Força: Cigar Aficionado = média; James Fox = suave.
+- **h-upmann-magnum-50**: Nota mais recente da Cigar Aficionado (92 pts, ed. 01/10/2026) marca força 'Medium'; C.Gars Ltd = 'Light to Medium'. Fonte: https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro
+- **hoyo-de-monterrey-epicure-no-2**: Força: Cigar Aficionado = média; a James Fox não traz campo de força, só corpo 'Mild' (suave).
 - **bolivar-belicosos-finos**: Força: CA = média-forte; James Fox = encorpado/forte ('Full body').
 - **bolivar-belicosos-finos**: Força: C.Gars Ltd também = 'Full' (forte), como a James Fox; CA = média-forte.
 - **arturo-fuente-hemingway-short-story**: Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média.
@@ -68,7 +69,9 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 - **ashton-vsg-robusto**: Bitola: Cigars International e Neptune Cigar = 5 1/2 x 50; Cigar Country = 5 1/2 x 52.
 - **ashton-vsg-robusto**: Review da Halfwheel bloqueada (robots) — não lida.
 - **padron-1964-anniversary-exclusivo**: Força: CA = média-forte; Cigars International (perfil da linha) = Full.
+- **padron-1964-anniversary-exclusivo**: Corpo: a página da C.Gars Ltd se chama 'Padron Exclusivo Natural' (item fora de linha na loja); a descrição atribui o 'full bodied' à Anniversary 1964.
 - **oliva-serie-v-melanio-robusto**: Distinções citadas pela Cigars International: o nº 1 de 2014 da CA é o Serie V Melanio Figurado (lista 'Cigar of the Year Collection'), não o Robusto; os 96 pts provavelmente também se referem a outra vitola.
+- **oliva-serie-v-melanio-robusto**: Força: JR Cigars = 'Full' (forte); mantida média-forte.
 - **my-father-le-bijou-1922-torpedo**: Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.
 - **my-father-le-bijou-1922-torpedo**: Comprimento: CI 6.1"; CA 6 1/8".
 - **joya-de-nicaragua-antano-1970-gran-consul**: Comprimento listado como 4.7" na CI; a Cigar Aficionado dá 4 3/4" x 60, o que confirma a conversão para 121 mm.
@@ -82,8 +85,16 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 - **punch-clasico-rothschild**: Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida.
 - **punch-clasico-rothschild**: Força: JR Cigars (Punch Rothschild, mesmo blend: capa Ecuador Sumatra EMS, capote Connecticut Broadleaf, tripa RD/Honduras/Nicarágua) = 'Medium - Full'; Cigars International ambígua.
 - **dona-flor-selecao-robusto**: Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'.
+- **dona-flor-selecao-robusto**: Força: Cigar Aficionado parece marcar 'Full' (layout ambíguo); StarkeZigarren = 'mittelkräftig'; ficha da loja brasileira = suave.
+- **dona-flor-selecao-robusto**: Bitola: Cigar Aficionado = 5" x 52; loja brasileira = 125 mm x 20 mm (≈ 50).
 - **alonso-menendez-robusto**: Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido.
+- **alonso-menendez-robusto**: Força: StarkeZigarren = 'mittelkräftig' (média-forte); mantida média.
+- **alonso-menendez-robusto**: Tempo de fumo: Casa del Puro = 50–60 min; StarkeZigarren = 40–60 min (o texto da mesma página diz 40–50).
+- **leite-alves-arapiraca-robusto**: Tripa: Cigarworld = Arapiraca; StarkeZigarren = Mata Fina.
+- **leite-alves-arapiraca-robusto**: Tempo de fumo: StarkeZigarren = 40–60 min; uma avaliação de usuário na Cigarworld fala em ≈ 80 min.
+- **leite-alves-arapiraca-robusto**: A Cigarworld descreve a marca como 'um pouco mais suave e cremosa' que o charuto brasileiro típico; a StarkeZigarren classifica este robusto como 'mittelkräftig'.
 - **dannemann-artist-line-robusto**: Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50).
+- **dannemann-artist-line-robusto**: rauchr.de traz 4.75" / 12,07 cm x 50 na ficha, mas o texto da mesma página fala em 123 mm x 20 mm.
 
 ## A verificar
 
@@ -129,21 +140,31 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://comprarcharutos.com.br/index.php/charuto-cubano-romeo-y-julieta.html
 - https://cubancigarwebsite.com/brand/montecristo
 - https://habanos.com/en/tag/siglo-vi-en
+- https://jamesfox.ie/en-us/collections/cuban-cigars-selection/products/hoyo-de-monterrey-epicure-no-2
 - https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino
+- https://jamesfox.ie/en-us/products/cohiba-robusto
+- https://jamesfox.ie/en-us/products/partagas-serie-d-no-4
+- https://jamesfox.ie/en-us/products/romeo-y-julieta-short-churchill
 - https://jamesfox.ie/products/cohiba-siglo-vi
 - https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2
 - https://jamesfox.ie/products/montecristo-no-2
+- https://jrcigars.com/item/oliva-serie-v-melanio/robusto/OSVMR10.html
 - https://neptunecigar.com/cigars/ashton-vsg-robusto
+- https://origin.cigaraficionado.com/ratings/12062/name/dona-flor-selecao-robusto
 - https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50
+- https://rauchr.de/dannemann-artist-line-reserva-mata-fina-robusto.html
 - https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/
 - https://www.casadelpuro.de/en/alonso-menendez-robusto.html
 - https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html
 - https://www.cgarsltd.co.uk/cohiba-robustos-cigar-single-p-426.html
 - https://www.cgarsltd.co.uk/cohiba-siglo-cigar-single-p-433.html
+- https://www.cgarsltd.co.uk/davidoff-signature-2000-cigar-single-p-10560.html
 - https://www.cgarsltd.co.uk/montecristo-cigar-single-p-506.html
 - https://www.cgarsltd.co.uk/montecristo-cigar-single-p-508.html
+- https://www.cgarsltd.co.uk/padron-exclusivo-natural-cigar-single-p-15035.html
 - https://www.cgarsltd.co.uk/partagas-serie-cigar-single-p-528.html
 - https://www.cgarsltd.co.uk/romeo-julieta-short-churchill-cigar-single-p-388.html
+- https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html
 - https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2
 - https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade
 - https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade
@@ -173,8 +194,10 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story
 - https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000
 - https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado
+- https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro
 - https://www.cigaraficionado.com/top25cigar/oliva-serie-v-melanio-robusto-2016
 - https://www.cigaraficionado.com/top25cigar/romeo-y-julieta-short-churchill-2017
+- https://www.cigarsdirect.com/blogs/blog/cigar-spotlight-la-flor-dominicana-double-ligero
 - https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab
 - https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab
 - https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab
@@ -191,7 +214,11 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab
 - https://www.cigarslover.com/h-upmann-magnum-50/
 - https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001
+- https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-90016118
 - https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537
 - https://www.habanos.com/en/principal-shapes-sizes/
 - https://www.habanos.com/en/tobacco-paradise/
 - https://www.jrcigars.com/item/punch/rothschild/PUR.html
+- https://www.starkezigarren.de/Alonso-Menendez-Robusto_1
+- https://www.starkezigarren.de/Dona-Flor-Selecao-Robusto_1
+- https://www.starkezigarren.de/Leite-Alves-Robusto-Arapiraca_1

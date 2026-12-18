@@ -14,6 +14,17 @@ export const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').to
 const vazio = (v) => v == null || (typeof v === 'string' && v.trim().toLowerCase().startsWith(AV));
 const val = (v) => (vazio(v) ? null : v);
 
+// Tira do texto exibido as menções a fontes: elas ficam só na aba Fontes
+const FONTE_RE = /\b(CA|CI|Cigar Aficionado|C\.Gars|James Fox|StarkeZigarren|Cigars International|Cigar Country|rauchr|Casa del Puro|JR Cigars|Cigars Direct|cubancigarwebsite|Habanos|segundo)\b|['"]/;
+export function limpo(v) {
+  if (vazio(v)) return null;
+  let s = String(v);
+  s = s.replace(/\s*\(([^()]*)\)/g, (m, dentro) => (FONTE_RE.test(dentro) ? '' : m));
+  s = s.replace(/\s*[;—]\s*[^;—]*\b(segundo|lista|Cigars International|James Fox|C\.Gars)\b.*$/, '').replace(/,\s*segundo\b.*$/, '');
+  s = s.replace(/\s*\b(CA|CI)\b\s*$/, '').replace(/[;,—\s]+$/, '').trim();
+  return s || null;
+}
+
 export function tipoVitola(t) {
   t = (t || '').toLowerCase();
   if (/torpedo|pir[aâ]mide|belicoso/.test(t)) return 'torpedo';
@@ -48,7 +59,9 @@ export function nota(aval) {
   return peso ? Math.round((soma / peso) * 10) / 10 : null;
 }
 
-function urls(f) { return (Array.isArray(f) ? f : [f]).filter((u) => typeof u === 'string' && u.startsWith('http')); }
+// Lojas brasileiras online não aparecem no site (decisão jurídica: sem nomes nem links de lojas)
+const LOJAS_BR = /charutosetabacos\.net|comprarcharutos\.com\.br|tabacariacarioca\.com\.br|tabacocia\.com\.br|charutaria\.com\.br/;
+function urls(f) { return (Array.isArray(f) ? f : [f]).filter((u) => typeof u === 'string' && u.startsWith('http') && !LOJAS_BR.test(u)); }
 
 function fontesPorCampo(fontes) {
   const campos = { medidas: /dimens|vitola|todos/, capa: /capa|todos/, capote: /capote|todos/, tripa: /tripa|todos/, forca: /forca|todos/, corpo: /corpo|todos/, notas: /notas|todos/, tempo: /tempo|todos/, regiao: /regiao|todos/, preco: /preco|todos/ };
@@ -78,7 +91,7 @@ export function montar() {
   return pesquisa.map((x) => {
     const t = textos[x.id];
     if (!t) throw new Error(`Falta texto editorial para ${x.id}`);
-    const forca = val(x.forca);
+    const forca = limpo(x.forca);
     const av = avaliacao(t.aval, x.fontes);
     const bitola = typeof x.bitola === 'number' ? x.bitola : Number(String(x.bitola).match(/\d+/)?.[0]) || null;
     return {
@@ -90,16 +103,16 @@ export function montar() {
       tipo: tipoVitola(x.vitola.tipo),
       pais: x.pais,
       paisSlug: PAISES[x.pais] ?? slug(x.pais),
-      regiao: val(x.regiao),
+      regiao: limpo(x.regiao),
       comprimentoMm: x.comprimento_mm,
       bitola,
       bitolaAproximada: typeof x.bitola !== 'number',
-      capa: val(x.capa),
-      capote: val(x.capote),
-      tripa: val(x.tripa),
+      capa: limpo(x.capa),
+      capote: limpo(x.capote),
+      tripa: limpo(x.tripa),
       forca,
       forcaIndice: forca ? FORCAS.indexOf(forca) + 1 : null,
-      corpo: val(x.corpo),
+      corpo: limpo(x.corpo),
       notas: x.notas_sabor,
       tempo: tempo(x.tempo_fumo_min),
       preco: preco(x.faixa_preco_brl),

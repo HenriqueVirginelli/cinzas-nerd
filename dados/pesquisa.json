@@ -16,7 +16,7 @@
     "capote": "Cuba (Vuelta Abajo)",
     "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
-    "corpo": "a verificar",
+    "corpo": "médio (James Fox: 'Body: Medium')",
     "notas_sabor": [
       "nozes",
       "espresso",
@@ -65,7 +65,8 @@
         "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
         "https://habanos.com/en/tag/siglo-vi-en"
       ],
-      "linha": "https://www.cgarsltd.co.uk/cohiba-siglo-cigar-single-p-433.html"
+      "linha": "https://www.cgarsltd.co.uk/cohiba-siglo-cigar-single-p-433.html",
+      "corpo": "https://jamesfox.ie/products/cohiba-siglo-vi"
     }
   },
   {
@@ -85,7 +86,7 @@
     "capote": "Cuba (Vuelta Abajo)",
     "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
-    "corpo": "a verificar",
+    "corpo": "médio a encorpado (James Fox: 'Medium to Full')",
     "notas_sabor": [
       "carvalho",
       "baunilha",
@@ -116,7 +117,8 @@
       "capote_tripa": [
         "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
         "https://www.cgarsltd.co.uk/cohiba-robustos-cigar-single-p-426.html"
-      ]
+      ],
+      "corpo": "https://jamesfox.ie/en-us/products/cohiba-robusto"
     }
   },
   {
@@ -136,7 +138,7 @@
     "capote": "Cuba (Vuelta Abajo)",
     "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
-    "corpo": "a verificar",
+    "corpo": "médio a encorpado (James Fox: 'Medium to Full')",
     "notas_sabor": [
       "terroso",
       "chocolate",
@@ -182,7 +184,8 @@
         "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-506.html",
         "https://www.habanos.com/en/tobacco-paradise/"
       ],
-      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection"
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection",
+      "corpo": "https://jamesfox.ie/products/montecristo-no-2"
     }
   },
   {
@@ -273,7 +276,7 @@
     "capote": "Cuba (Vuelta Abajo)",
     "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média",
-    "corpo": "a verificar",
+    "corpo": "médio (James Fox: 'Body: Medium')",
     "notas_sabor": [
       "cremoso",
       "ácido/tangy",
@@ -311,7 +314,8 @@
       "regiao": [
         "https://www.cgarsltd.co.uk/romeo-julieta-short-churchill-cigar-single-p-388.html",
         "https://www.habanos.com/en/tobacco-paradise/"
-      ]
+      ],
+      "corpo": "https://jamesfox.ie/en-us/products/romeo-y-julieta-short-churchill"
     }
   },
   {
@@ -331,7 +335,7 @@
     "capote": "Cuba (Vuelta Abajo)",
     "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média",
-    "corpo": "a verificar",
+    "corpo": "encorpado (James Fox: 'Body: Full')",
     "notas_sabor": [
       "casca de laranja",
       "couro",
@@ -370,7 +374,8 @@
       "regiao": [
         "https://www.cgarsltd.co.uk/partagas-serie-cigar-single-p-528.html",
         "https://www.habanos.com/en/tobacco-paradise/"
-      ]
+      ],
+      "corpo": "https://jamesfox.ie/en-us/products/partagas-serie-d-no-4"
     }
   },
   {
@@ -382,7 +387,7 @@
       "tipo": "toro"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (capote e tripa, segundo C.Gars Ltd)",
     "comprimento_mm": 160,
     "comprimento_pol": 6.3,
     "bitola": 50,
@@ -417,7 +422,8 @@
     "resumo_avaliacoes": "Cigar Aficionado: 89 pts (ed. 01/06/2024): doce e terroso, salinidade marcada antes de final seco; tiragem e queima uniformes. Cigars Lover: força sobe de suave-média (2/5) a média-forte (4/5) no último terço. Fontes: https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50 ; https://www.cigarslover.com/h-upmann-magnum-50/",
     "divergencias": [
       "Comprimento: Cigars Lover 160 mm; C.Gars Ltd 6 1/4\" (~159 mm); Cigar Aficionado 6 3/8\" (~162 mm).",
-      "Lançado como Edición Limitada 2005 e regular desde 2008 (C.Gars Ltd)."
+      "Lançado como Edición Limitada 2005 e regular desde 2008 (C.Gars Ltd).",
+      "Nota mais recente da Cigar Aficionado (92 pts, ed. 01/10/2026) marca força 'Medium'; C.Gars Ltd = 'Light to Medium'. Fonte: https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro"
     ],
     "fontes": {
       "dimensoes": [
@@ -431,7 +437,9 @@
         "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2"
       ],
       "tempo_fumo": "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2",
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-h-upmann.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-h-upmann.html",
+      "regiao": "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html",
+      "avaliacao_2026": "https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro"
     }
   },
   {
@@ -443,7 +451,7 @@
       "tipo": "robusto"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (Pinar del Río) — capa, capote e tripa, segundo James Fox",
     "comprimento_mm": 124,
     "comprimento_pol": 4.88,
     "bitola": 50,
@@ -451,7 +459,7 @@
     "capote": "Cuba",
     "tripa": "Cuba",
     "forca": "média",
-    "corpo": "a verificar",
+    "corpo": "suave (James Fox: 'Body: Mild')",
     "notas_sabor": [
       "nozes tostadas cremosas",
       "cedro",
@@ -477,7 +485,7 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 93 pts, nº 9 do Top 25 de 2016: robusto cubano clássico, de nuance delicada, complexidade e aroma; sutil mas não fraco. Sem comentário específico de queima no trecho lido. Fonte: https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto",
     "divergencias": [
-      "Força: Cigar Aficionado = média; James Fox = suave."
+      "Força: Cigar Aficionado = média; a James Fox não traz campo de força, só corpo 'Mild' (suave)."
     ],
     "fontes": {
       "dimensoes": [
@@ -486,7 +494,9 @@
       ],
       "capa_capote_tripa_forca_avaliacao": "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto",
       "notas_tempo": "https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2",
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-hoyo-de-monterrey.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-hoyo-de-monterrey.html",
+      "corpo": "https://jamesfox.ie/en-us/collections/cuban-cigars-selection/products/hoyo-de-monterrey-epicure-no-2",
+      "regiao": "https://jamesfox.ie/en-us/collections/cuban-cigars-selection/products/hoyo-de-monterrey-epicure-no-2"
     }
   },
   {
@@ -506,7 +516,7 @@
     "capote": "Cuba",
     "tripa": "Cuba",
     "forca": "média-forte",
-    "corpo": "a verificar",
+    "corpo": "encorpado (James Fox: 'Body: Full')",
     "notas_sabor": [
       "terroso",
       "nozes",
@@ -550,7 +560,8 @@
       "regiao": [
         "https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html",
         "https://www.habanos.com/en/tobacco-paradise/"
-      ]
+      ],
+      "corpo": "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino"
     }
   },
   {
@@ -628,7 +639,7 @@
       "tabaco natural",
       "creme"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 25 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -649,7 +660,8 @@
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
       "capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html",
-      "preco": "https://www.charutosetabacos.net/charutos/outros-paises/davidoff"
+      "preco": "https://www.charutosetabacos.net/charutos/outros-paises/davidoff",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/davidoff-signature-2000-cigar-single-p-10560.html"
     }
   },
   {
@@ -661,7 +673,7 @@
       "tipo": "figurado (cabeça em cunha/chisel)"
     },
     "pais": "República Dominicana",
-    "regiao": "a verificar",
+    "regiao": "La Canela (RD) — fazenda da LFD, de onde vem a tripa (Cigars Direct)",
     "comprimento_mm": 152,
     "comprimento_pol": 6,
     "bitola": 54,
@@ -698,7 +710,8 @@
     ],
     "fontes": {
       "dimensoes_capa_avaliacao": "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel",
-      "capa_capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+      "capa_capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab",
+      "regiao": "https://www.cigarsdirect.com/blogs/blog/cigar-spotlight-la-flor-dominicana-double-ligero"
     }
   },
   {
@@ -819,7 +832,7 @@
     "capote": "Nicarágua",
     "tripa": "Nicarágua",
     "forca": "média-forte",
-    "corpo": "a verificar",
+    "corpo": "encorpado (C.Gars Ltd: 'full bodied powerhouse')",
     "notas_sabor": [
       "cacau em pó",
       "baunilha",
@@ -843,11 +856,13 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 93 pts (ed. 01/12/2019): toro prensado com cinza escamosa; base doce de cacau e baunilha com café escuro; tiragem rica, fumaça densa. Fonte: https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
     "divergencias": [
-      "Força: CA = média-forte; Cigars International (perfil da linha) = Full."
+      "Força: CA = média-forte; Cigars International (perfil da linha) = Full.",
+      "Corpo: a página da C.Gars Ltd se chama 'Padron Exclusivo Natural' (item fora de linha na loja); a descrição atribui o 'full bodied' à Anniversary 1964."
     ],
     "fontes": {
       "dimensoes_capa_forca_avaliacao": "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
-      "capote_tripa_notas": "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab"
+      "capote_tripa_notas": "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab",
+      "corpo": "https://www.cgarsltd.co.uk/padron-exclusivo-natural-cigar-single-p-15035.html"
     }
   },
   {
@@ -859,7 +874,7 @@
       "tipo": "robusto"
     },
     "pais": "Nicarágua",
-    "regiao": "a verificar",
+    "regiao": "Jalapa (tripa ligero, segundo JR Cigars)",
     "comprimento_mm": 127,
     "comprimento_pol": 5,
     "bitola": 52,
@@ -891,13 +906,15 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 91 pts (ed. 01/04/2022): robusto ousado e apimentado, bem feito; queima muito uniforme e tiragem aberta e fácil; final de folha fresca com toque amadeirado e acidulado. A CA também incluiu o Robusto no Top 25 de 2016 (página não lida). O Cigar of the Year de 2014 foi o Melanio Figurado, não o Robusto. Fonte: https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto",
     "divergencias": [
-      "Distinções citadas pela Cigars International: o nº 1 de 2014 da CA é o Serie V Melanio Figurado (lista 'Cigar of the Year Collection'), não o Robusto; os 96 pts provavelmente também se referem a outra vitola."
+      "Distinções citadas pela Cigars International: o nº 1 de 2014 da CA é o Serie V Melanio Figurado (lista 'Cigar of the Year Collection'), não o Robusto; os 96 pts provavelmente também se referem a outra vitola.",
+      "Força: JR Cigars = 'Full' (forte); mantida média-forte."
     ],
     "fontes": {
       "dimensoes_capa_capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab",
       "avaliacao": "https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto",
       "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection",
-      "top25_2016_nao_lida": "https://www.cigaraficionado.com/top25cigar/oliva-serie-v-melanio-robusto-2016"
+      "top25_2016_nao_lida": "https://www.cigaraficionado.com/top25cigar/oliva-serie-v-melanio-robusto-2016",
+      "regiao": "https://jrcigars.com/item/oliva-serie-v-melanio/robusto/OSVMR10.html"
     }
   },
   {
@@ -1035,11 +1052,11 @@
       "iniciação"
     ],
     "nivel": "iniciante",
-    "resumo_avaliacoes": "a verificar — só há nota de clientes (5/5, 1.414 avaliações) na Cigars International; reviews especializadas (Cigar Authority, Cigar Dojo) localizadas mas não lidas.",
+    "resumo_avaliacoes": "The Cigar Authority: 91 pts. Capa Connecticut oleosa, charuto firme, bem enchido e de cor uniforme; abre com melaço, nozes e leve especiaria, passa a nozes tostadas, terra e final de alcaçuz, e volta ao doce (caramelo) no terço final. Não comenta queima nem tiragem. Fonte: https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/",
     "divergencias": [],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab",
-      "review_nao_lida": "https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/"
+      "avaliacao": "https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/"
     }
   },
   {
@@ -1243,9 +1260,9 @@
     "comprimento_mm": 125,
     "comprimento_pol": 4.92,
     "bitola": "≈ 50 (loja informa diâmetro de 20 mm)",
-    "capa": "a verificar",
-    "capote": "a verificar",
-    "tripa": "tabaco Mata Fina (Recôncavo); composição por folha a verificar",
+    "capa": "Brasil (CA)",
+    "capote": "Brasil (StarkeZigarren; variedade não informada)",
+    "tripa": "Brasil — tabaco Mata Fina do Recôncavo (composição por folha não informada)",
     "forca": "suave",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -1255,7 +1272,7 @@
       "especiarias",
       "ervas"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "40–60 (StarkeZigarren; a tabela da mesma página diz '45 min')",
     "faixa_preco_brl": {
       "valor": "R$ 45,00 (R$ 40,50 à vista/PIX), unidade",
       "loja": "Charutos e Tabacos",
@@ -1268,13 +1285,17 @@
       "iniciação"
     ],
     "nivel": "iniciante",
-    "resumo_avaliacoes": "a verificar — página de rating da Cigar Aficionado (12062) falhou ao carregar.",
+    "resumo_avaliacoes": "Cigar Aficionado: 92 pts (ed. 01/12/2007): tiragem e queima uniformes; ótima profundidade e equilíbrio, com cacau, madeira e tostado; 'equilibrado e saboroso'. Fonte: https://origin.cigaraficionado.com/ratings/12062/name/dona-flor-selecao-robusto",
     "divergencias": [
-      "Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'."
+      "Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'.",
+      "Força: Cigar Aficionado parece marcar 'Full' (layout ambíguo); StarkeZigarren = 'mittelkräftig'; ficha da loja brasileira = suave.",
+      "Bitola: Cigar Aficionado = 5\" x 52; loja brasileira = 125 mm x 20 mm (≈ 50)."
     ],
     "fontes": {
       "dimensoes_forca_notas_regiao_preco": "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade",
-      "categoria": "https://www.charutosetabacos.net/charutos/nacionais/dona-flor"
+      "categoria": "https://www.charutosetabacos.net/charutos/nacionais/dona-flor",
+      "capa_avaliacao": "https://origin.cigaraficionado.com/ratings/12062/name/dona-flor-selecao-robusto",
+      "capote_tripa_tempo": "https://www.starkezigarren.de/Dona-Flor-Selecao-Robusto_1"
     }
   },
   {
@@ -1291,8 +1312,8 @@
     "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Mata Fina (Brasil)",
-    "capote": "Brasil (tipo a verificar)",
-    "tripa": "a verificar",
+    "capote": "Brasil (StarkeZigarren; variedade não informada)",
+    "tripa": "Brasil — Bahia (StarkeZigarren)",
     "forca": "média",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -1319,11 +1340,14 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "a verificar — só descrição de loja (Casa del Puro): um pouco mais de 'pegada' que as vitolas menores, aromas de cacau, couro e madeira com amargor amadeirado.",
     "divergencias": [
-      "Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido."
+      "Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido.",
+      "Força: StarkeZigarren = 'mittelkräftig' (média-forte); mantida média.",
+      "Tempo de fumo: Casa del Puro = 50–60 min; StarkeZigarren = 40–60 min (o texto da mesma página diz 40–50)."
     ],
     "fontes": {
       "todos_os_campos": "https://www.casadelpuro.de/en/alonso-menendez-robusto.html",
-      "preco": "https://www.charutosetabacos.net/charutos/nacionais/alonso-menendez"
+      "preco": "https://www.charutosetabacos.net/charutos/nacionais/alonso-menendez",
+      "capote_tripa": "https://www.starkezigarren.de/Alonso-Menendez-Robusto_1"
     }
   },
   {
@@ -1335,14 +1359,14 @@
       "tipo": "robusto"
     },
     "pais": "Brasil",
-    "regiao": "a verificar",
+    "regiao": "Cachoeira (BA) — fábrica; capa de Arapiraca (AL)",
     "comprimento_mm": 127,
     "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Arapiraca (Brasil)",
     "capote": "Mata Fina (Brasil)",
     "tripa": "Arapiraca (Brasil)",
-    "forca": "a verificar",
+    "forca": "média-forte ('mittelkräftig', StarkeZigarren)",
     "corpo": "a verificar",
     "notas_sabor": [
       "pimenta",
@@ -1353,7 +1377,7 @@
       "chocolate",
       "final cremoso"
     ],
-    "tempo_fumo_min": "≈ 80 (1 avaliação de usuário; a verificar)",
+    "tempo_fumo_min": "40–60 (StarkeZigarren)",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -1365,11 +1389,17 @@
       "fim de semana",
       "depois do jantar"
     ],
-    "nivel": "intermediário (estimado; força não confirmada)",
+    "nivel": "intermediário (estimado)",
     "resumo_avaliacoes": "a verificar — apenas avaliações de usuários na Cigarworld (força média 4 na escala do site; notas de pimenta, madeira, café e chocolate).",
-    "divergencias": [],
+    "divergencias": [
+      "Tripa: Cigarworld = Arapiraca; StarkeZigarren = Mata Fina.",
+      "Tempo de fumo: StarkeZigarren = 40–60 min; uma avaliação de usuário na Cigarworld fala em ≈ 80 min.",
+      "A Cigarworld descreve a marca como 'um pouco mais suave e cremosa' que o charuto brasileiro típico; a StarkeZigarren classifica este robusto como 'mittelkräftig'."
+    ],
     "fontes": {
-      "todos_os_campos": "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+      "todos_os_campos": "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537",
+      "forca_tempo_tripa": "https://www.starkezigarren.de/Leite-Alves-Robusto-Arapiraca_1",
+      "regiao": "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-90016118"
     }
   },
   {
@@ -1385,16 +1415,16 @@
     "comprimento_mm": 121,
     "comprimento_pol": 4.76,
     "bitola": 50,
-    "capa": "Brasil, marrom-escura quase preta (tipo a verificar)",
-    "capote": "Brasil (tipo a verificar)",
-    "tripa": "Brasil (tipo a verificar)",
+    "capa": "Brasil, marrom-escura quase preta (variedade não informada nas fontes)",
+    "capote": "Brasil (variedade não informada nas fontes)",
+    "tripa": "Brasil (variedade não informada nas fontes)",
     "forca": "a verificar",
     "corpo": "a verificar",
     "notas_sabor": [
       "picante",
       "achocolatado"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 60 (rauchr.de)",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -1408,10 +1438,12 @@
     "nivel": "a verificar",
     "resumo_avaliacoes": "a verificar",
     "divergencias": [
-      "Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50)."
+      "Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50).",
+      "rauchr.de traz 4.75\" / 12,07 cm x 50 na ficha, mas o texto da mesma página fala em 123 mm x 20 mm."
     ],
     "fontes": {
-      "todos_os_campos": "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+      "todos_os_campos": "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001",
+      "capa_capote_tripa_tempo": "https://rauchr.de/dannemann-artist-line-reserva-mata-fina-robusto.html"
     }
   }
 ]

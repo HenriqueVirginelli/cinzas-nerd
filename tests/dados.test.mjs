@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { tipoVitola, tempo, preco, nota, montar, slug } from '../scripts/build-data.mjs';
+import { tipoVitola, tempo, preco, nota, montar, slug, limpo } from '../scripts/build-data.mjs';
 
 test('tipoVitola classifica formatos', () => {
   assert.equal(tipoVitola('toro / robusto extra (vitola de galera Cañonazo)'), 'toro');
@@ -40,4 +40,23 @@ test('todo charuto tem texto, medidas e id único', () => {
     assert.ok(x.bitola >= 30 && x.bitola <= 70, x.id);
     assert.ok(!/comprar|garanta|aproveite|oferta/i.test(x.descricao + x.comoApreciar), `${x.id} usa verbo de compra`);
   }
+});
+
+
+test('limpo tira menções a fontes do texto exibido', () => {
+  assert.equal(limpo("médio (James Fox: 'Body: Medium')"), 'médio');
+  assert.equal(limpo('Cuba (Vuelta Abajo)'), 'Cuba (Vuelta Abajo)');
+  assert.equal(limpo("média-forte ('mittelkräftig', StarkeZigarren)"), 'média-forte');
+  assert.equal(limpo('Vuelta Abajo (Pinar del Río) — capa, capote e tripa, segundo James Fox'), 'Vuelta Abajo (Pinar del Río)');
+  assert.equal(limpo("Equador (CA); Cigars International lista 'Ecuador Connecticut e Ecuador Sungrown' para a linha"), 'Equador');
+  assert.equal(limpo('Habano Oscuro (CI); país Equador (CA)'), 'Habano Oscuro; país Equador');
+  assert.equal(limpo('a verificar'), null);
+});
+
+test('força exibida é sempre do vocabulário', () => {
+  for (const c of montar()) if (c.forca) assert.ok(['suave', 'suave-média', 'média', 'média-forte', 'forte'].includes(c.forca), `${c.id}: ${c.forca}`);
+});
+
+test('nenhuma loja brasileira online aparece nas fontes', () => {
+  for (const c of montar()) assert.ok(!c.fontes.some((u) => /\.com\.br|charutosetabacos/.test(u)), c.id);
 });
