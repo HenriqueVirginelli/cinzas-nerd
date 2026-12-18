@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { todos, nomeCompleto, CRITERIOS } from '../lib';
+const campos: [string, (c: any) => unknown][] = [['região', (c) => c.regiao], ['capa', (c) => c.capa], ['capote', (c) => c.capote], ['tripa', (c) => c.tripa], ['força', (c) => c.forca], ['corpo', (c) => c.corpo], ['tempo de fumo', (c) => c.tempo], ['preço de referência', (c) => c.preco], ['nível', (c) => c.nivel]];
+const pend = todos.map((c) => ({ c, f: [...campos.filter(([, g]) => !g(c)).map(([n]) => n), ...Object.entries(CRITERIOS).filter(([k]) => !(c.avaliacao as any)[k]).map(([, n]) => `avaliação: ${n.toLowerCase()}`)] })).filter((x) => x.f.length);
+const total = pend.reduce((s, x) => s + x.f.length, 0);
+const hosts = [...new Set(todos.flatMap((c) => c.fontes).map((u) => new URL(u).hostname.replace(/^www\.|^origin\./, '')))].sort();
+const lei = [
+  ['Lei nº 9.294/1996 (restrições ao uso e à propaganda de fumígenos)', 'https://www.planalto.gov.br/ccivil_03/leis/l9294.htm'],
+  ['RDC Anvisa nº 840/2023 (exposição e comercialização)', 'https://antigo.anvisa.gov.br/documents/10181/6694608/RDC_840_2023_.pdf/14b7d8b7-73db-4935-9b2d-f88115ad6065'],
+  ['Lei nº 15.211/2025 (ECA Digital)', 'https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.pdf'],
+  ['Decreto nº 12.880/2026 (regulamenta o ECA Digital)', 'https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/decreto/D12880.htm'],
+];
+---
+<Base titulo="Fontes e a verificar" descricao="Todas as fontes do Cinzas Nerd e a lista do que ainda não foi confirmado.">
+  <article class="pagina fo">
+    <h1>Fontes e "a verificar"</h1>
+    <p class="texto">Cada ficha cita a fonte de cada dado. Aqui está o resumo, e a lista honesta do que ainda falta: <strong>{total} campos em {pend.length} charutos</strong>. Pesquisa feita em dezembro de 2026.</p>
+
+    <section class="fo-sec"><h2>Sites consultados</h2><ul class="hosts">{hosts.map((h) => <li>{h}</li>)}</ul></section>
+
+    <section class="fo-sec"><h2>Legislação</h2><ul>{lei.map(([t, u]) => <li><a href={u} rel="noopener noreferrer">{t}</a></li>)}</ul></section>
+
+    <section class="fo-sec">
+      <h2>A verificar, por charuto</h2>
+      <div class="scroll">
+        <table class="tabela">
+          <thead><tr><th scope="col">Charuto</th><th scope="col">O que falta</th></tr></thead>
+          <tbody>{pend.map(({ c, f }) => <tr><th scope="row"><a href={`/charutos/${c.id}`}>{nomeCompleto(c)}</a></th><td>{f.join(', ')}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </section>
+  </article>
+</Base>
+<style>
+  .fo { display: grid; gap: var(--e5); padding-top: var(--e6); }
+  .fo-sec { display: grid; gap: var(--e3); }
+  .fo-sec li { overflow-wrap: anywhere; }
+  .hosts { columns: 2; padding-left: 1.2em; }
+  .scroll { overflow-x: auto; }
+  .fo .tabela th { width: 45%; }
+</style>

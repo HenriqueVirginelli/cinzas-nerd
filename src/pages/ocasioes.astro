@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Lista from '../components/Lista.astro';
+import { todos } from '../lib';
+const grupos = [
+  { t: 'Com café', k: 'com café', d: 'Charutos curtos ou médios, que não brigam com a bebida.' },
+  { t: 'Depois do almoço', k: 'depois do almoço', d: 'Até uma hora, força até média.' },
+  { t: 'Depois do jantar', k: 'depois do jantar', d: 'Mais tempo e mais força. Bom com destilado.' },
+  { t: 'Fim de semana', k: 'fim de semana', d: 'Para quando ninguém vai te chamar por uma hora e meia.' },
+  { t: 'Ocasião especial', k: 'ocasião especial', d: 'Os que você guarda para comemorar.' },
+  { t: 'Pausa curta', k: 'pausa curta', d: 'Cabem em meia hora.' },
+];
+const lista = grupos.map((g) => ({ ...g, itens: todos.filter((c) => c.ocasioes.some((o) => o.startsWith(g.k))).sort((a, b) => (b.notaCinzas ?? 0) - (a.notaCinzas ?? 0)).slice(0, 6).map((c) => ({ c, porque: `${c.tempo ? `${c.tempo.min}${c.tempo.max !== c.tempo.min ? ' a ' + c.tempo.max : ''} min, ` : ''}força ${c.forca ?? 'a verificar'}.` })) })).filter((g) => g.itens.length);
+---
+<Base titulo="Por ocasião" descricao="Que charuto combina com cada momento: com café, depois do almoço, depois do jantar, fim de semana.">
+  <div class="pagina pg">
+    <header class="pg-cab"><h1>Por ocasião</h1><p class="secundario texto">Sugestões nossas, a partir de força, tamanho e preço. Não é regra: é ponto de partida.</p></header>
+    <nav class="atalhos" aria-label="Ocasiões">{lista.map((g) => <a href={`#${g.k.replace(/ /g, '-')}`}>{g.t}</a>)}</nav>
+    {lista.map((g) => (
+      <section id={g.k.replace(/ /g, '-')} class="pg-sec"><h2>{g.t}</h2><p class="secundario">{g.d}</p><Lista itens={g.itens} /></section>
+    ))}
+  </div>
+</Base>
+<style>
+  .pg { display: grid; gap: var(--e6); padding-top: var(--e6); }
+  .pg-cab, .pg-sec { display: grid; gap: var(--e4); }
+  .atalhos { display: flex; flex-wrap: wrap; gap: var(--e2); }
+  .atalhos a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 var(--e3); border: 1.5px solid var(--tinta); color: var(--tinta); text-decoration: none; font: 500 1.0625rem/1 var(--f-titulo); }
+</style>

@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Lista from '../components/Lista.astro';
+import { todos, porId } from '../lib';
+const p = (id: string, porque: string) => ({ c: porId(id)!, porque });
+const perfis = [
+  { id: 'iniciante', t: 'Iniciante', intro: 'Primeiro charuto, ou primeiros dez. Procure força suave ou suave-média, até uns 50 minutos e preço que não doa se você não gostar. Não trague: a fumaça fica na boca. Se começar a ficar enjoado, apague e beba água. Isso não é fraqueza, é o charuto avisando.',
+    itens: [p('dona-flor-selecao-robusto', 'O mais barato do catálogo e suave. Bom teste sem compromisso.'), p('davidoff-signature-2000', 'Corona clara e delicada, que muita gente indica como primeiro charuto.'), p('perdomo-reserve-10th-anniversary-champagne-epicure', 'Capa Connecticut, cremoso, com café e mel.'), p('h-upmann-magnum-50', 'Começa suave e cresce no fim. Apague no último terço se for demais.'), p('hoyo-de-monterrey-epicure-no-2', 'O cubano para quem quer complexidade sem pancada.')] },
+  { id: 'intermediario', t: 'Intermediário', intro: 'Você já sabe do que gosta e quer comparar. Pegue dois charutos de países diferentes com força parecida e fume em dias seguidos. Ou o mesmo formato com capas diferentes. É assim que a diferença entre um Sumatra e um Connecticut fica óbvia.',
+    itens: [p('partagas-serie-d-no-4', 'Robusto cubano clássico, com casca de laranja e couro.'), p('padron-1964-anniversary-exclusivo', 'Prensado, todo nicaraguense. Compare com o Partagás.'), p('montecristo-no-4', 'A referência cubana em formato pequeno.'), p('la-aurora-1495-robusto', 'Dominicano com tripa de três países.'), p('romeo-y-julieta-short-churchills', 'Cremoso e ácido, bom contraponto aos mais terrosos.')] },
+  { id: 'avancado', t: 'Avançado', intro: 'Muito ligero, figurados de ponta difícil e charutos que mudam de personalidade no meio. Coma antes. Tenha água por perto. E respeite o ritmo: charuto forte fumado rápido esquenta e amarga.',
+    itens: [p('la-flor-dominicana-double-ligero-chisel', 'Dose dupla de ligero e cabeça em cunha.'), p('my-father-le-bijou-1922-torpedo', 'Começa forte e amansa para caramelo.'), p('joya-de-nicaragua-antano-1970-gran-consul', 'Bitola 60, cheio de ligero.'), p('ashton-vsg-robusto', 'Capa ao sol, forte e bem construído.'), p('camacho-corojo-robusto', 'Corojo nas três camadas. Pimenta pura.')] },
+];
+---
+<Base titulo="Por onde começar" descricao="Recomendações de charutos para iniciantes, intermediários e avançados.">
+  <div class="pagina pg">
+    <header class="pg-cab"><h1>Por onde começar</h1><p class="secundario texto">Três trilhas, do mais leve ao mais pesado. A regra é simples: força, tamanho e preço sobem juntos.</p></header>
+    {perfis.map((pf) => (
+      <section id={pf.id} class="pg-sec" aria-labelledby={`t-${pf.id}`}>
+        <h2 id={`t-${pf.id}`}>{pf.t}</h2>
+        <p class="texto">{pf.intro}</p>
+        <Lista itens={pf.itens} />
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .pg { display: grid; gap: var(--e7); padding-top: var(--e6); }
+  .pg-cab, .pg-sec { display: grid; gap: var(--e4); }
+</style>

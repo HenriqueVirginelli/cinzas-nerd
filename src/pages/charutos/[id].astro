@@ -1,0 +1,140 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prancha from '../../components/Prancha.astro';
+import Atributos from '../../components/Atributos.astro';
+import AVerificar from '../../components/AVerificar.astro';
+import Cartao from '../../components/Cartao.astro';
+import glossario from '../../data/glossario.json';
+import { todos, forma, tomCapa, nomeCompleto, brl, virgula, dataBR, pol, diametroMm, ancora, type Charuto } from '../../lib';
+
+export function getStaticPaths() { return todos.map((c) => ({ params: { id: c.id }, props: { c } })); }
+const { c } = Astro.props as { c: Charuto };
+const nome = nomeCompleto(c);
+const linhas: { k: string; v: string | null; f?: string[] }[] = [
+  { k: 'Medidas', v: `${c.comprimentoMm} mm (${pol(c.comprimentoMm)}") × bitola ${c.bitola}${c.bitolaAproximada ? ' (aproximada)' : ''}`, f: c.fontesCampo.medidas },
+  { k: 'Formato', v: c.vitolaDescricao, f: c.fontesCampo.medidas },
+  { k: 'Origem', v: c.regiao ? `${c.pais}, ${c.regiao}` : c.pais, f: c.fontesCampo.regiao },
+  { k: 'Capa', v: c.capa, f: c.fontesCampo.capa },
+  { k: 'Capote', v: c.capote, f: c.fontesCampo.capote },
+  { k: 'Tripa', v: c.tripa, f: c.fontesCampo.tripa },
+  { k: 'Força', v: c.forca, f: c.fontesCampo.forca },
+  { k: 'Corpo', v: c.corpo, f: c.fontesCampo.corpo },
+  { k: 'Tempo de fumo', v: c.tempo ? `${c.tempo.min === c.tempo.max ? 'cerca de ' + c.tempo.min : c.tempo.min + ' a ' + c.tempo.max} minutos` : null, f: c.fontesCampo.tempo },
+];
+const host = (u: string) => new URL(u).hostname.replace(/^www\.|^origin\./, '');
+const termos = new Map(glossario.map((g) => [g.termo.toLowerCase(), g]));
+const verbetesLigados = glossario.filter((g) => (g as any).ver?.includes(c.id));
+const parecidos = todos
+  .filter((x) => x.id !== c.id)
+  .map((x) => ({ x, s: (x.forcaIndice && c.forcaIndice ? 3 - Math.abs(x.forcaIndice - c.forcaIndice) : 0) + x.notas.filter((n) => c.notas.some((m) => m.split(' ')[0] === n.split(' ')[0])).length + (x.tipo === c.tipo ? 1 : 0) }))
+  .sort((a, b) => b.s - a.s).slice(0, 3).map((p) => p.x);
+const guardar = [
+  'Umidor entre 65% e 70% de umidade relativa, longe do sol e de calor.',
+  c.tipo === 'torpedo' || c.tipo === 'figurado' ? 'A ponta afunilada é frágil: guarde sem apertar e não deixe encostar na parede do umidor.' : null,
+  /maduro|oscuro|escura/i.test(c.capa ?? '') ? 'Capa escura costuma ser mais oleosa e esconde bem o bloom. Olhe com atenção antes de descartar como mofo.' : null,
+  c.tipo === 'corona' ? 'Bitola fina perde umidade mais rápido. Não deixe fora do umidor por dias.' : null,
+  c.bitola >= 56 ? 'Bitola grossa demora mais para estabilizar. Se chegou agora, deixe descansar umas semanas no umidor antes de fumar.' : null,
+].filter(Boolean);
+---
+<Base titulo={nome} descricao={`Ficha técnica, avaliação com fontes e como apreciar o ${nome}, de ${c.pais}.`}>
+  <article class="pagina ficha">
+    <nav class="trilha" aria-label="Você está em"><a href="/charutos">Charutos</a> <span aria-hidden="true">/</span> <span>{c.marca}</span></nav>
+    <header class="ficha-cab">
+      <p class="ficha-marca">{c.marca}{c.linha && !c.vitola.includes(c.linha) ? `, ${c.linha}` : ''}</p>
+      <h1>{c.vitola}</h1>
+      <p class="secundario">{c.pais}{c.forca ? `, força ${c.forca}` : ''}{c.nivel ? `, para ${c.nivel === 'avançado' ? 'quem já é avançado' : c.nivel === 'iniciante' ? 'iniciantes' : 'quem já passou do primeiro'}` : ''}</p>
+    </header>
+
+    <div class="ficha-grade">
+      <figure class="ficha-prancha">
+        <Prancha mm={c.comprimentoMm} bitola={c.bitola} forma={forma(c)} tom={tomCapa(c.capa)} chamadas nome={`pr-${c.id}`} />
+        <figcaption class="meta">Desenho nosso, em escala: 2 px por mm em todas as fichas. Diâmetro aproximado: {diametroMm(c.bitola).toLocaleString('pt-BR')} mm.</figcaption>
+      </figure>
+
+      <section class="caixa" aria-labelledby="t-ficha">
+        <h2 id="t-ficha">Ficha técnica</h2>
+        <table class="tabela">
+          <tbody>
+            {linhas.map((l) => (
+              <tr>
+                <th scope="row">{l.k}</th>
+                <td>{l.v ? <>{l.v}{l.f && l.f.length > 0 && <a class="fonte" href={l.f[0]} rel="noopener noreferrer" aria-label={`Fonte de ${l.k.toLowerCase()}: ${host(l.f[0])}`}><sup>fonte</sup></a>}</> : <AVerificar campo={l.k} />}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
+      <section class="ficha-texto texto" aria-labelledby="t-desc">
+        <h2 id="t-desc" class="sr">Descrição</h2>
+        <p class="lead">{c.descricao}</p>
+        <h3>Notas de sabor</h3>
+        <ul class="notas">{c.notas.map((n) => termos.has(n.toLowerCase()) ? <li><a href={`/glossario#${ancora(n)}`}>{n}</a></li> : <li>{n}</li>)}</ul>
+      </section>
+
+      <section class="caixa" aria-labelledby="t-nota">
+        <div class="nota-cab">
+          <h2 id="t-nota">Nota Cinzas</h2>
+          <p class="nota-grande">{c.notaCinzas ? virgula(c.notaCinzas) : 'sem nota'}</p>
+        </div>
+        <p class="meta nota-base">{c.notaCinzas ? `Média de ${c.criteriosAvaliados} de 4 critérios, a partir de avaliações publicadas.` : 'Ainda não lemos uma avaliação especializada deste charuto.'} <a href="/como-avaliamos">Como avaliamos</a></p>
+        <Atributos c={c} detalhes />
+      </section>
+
+      <section class="ficha-texto texto" aria-labelledby="t-apreciar">
+        <h2 id="t-apreciar">Como apreciar</h2>
+        <p>{c.comoApreciar}</p>
+        {c.ocasioes.length > 0 && <p class="secundario">Ocasiões que sugerimos: {c.ocasioes.join(', ')}.</p>}
+        <h2>Como guardar</h2>
+        <ul>{guardar.map((g) => <li>{g}</li>)}</ul>
+        <p class="secundario">Detalhes no <a href="/guias/armazenamento">guia de armazenamento</a>.</p>
+        <h2>Preço de referência</h2>
+        {c.preco ? <p>{brl(c.preco.valor)} a unidade{c.preco.derivado ? ', calculado a partir do preço da caixa' : ''}, visto em {dataBR(c.preco.data)} em loja especializada. Pode ter mudado.</p> : <p>Sem preço de referência confiável. <AVerificar campo="Preço" /></p>}
+      </section>
+    </div>
+
+    <section class="caixa fontes" aria-labelledby="t-fontes">
+      <h2 id="t-fontes">Fontes</h2>
+      <ul>{c.fontes.filter((u) => !c.fontesCampo.preco.includes(u)).map((u) => <li><a href={u} rel="noopener noreferrer">{host(u)}</a></li>)}</ul>
+      {c.divergencias.length > 0 && <><h3>Onde as fontes discordam</h3><ul>{c.divergencias.map((d) => <li>{d}</li>)}</ul></>}
+      {verbetesLigados.length > 0 && <p class="secundario">No glossário: {verbetesLigados.map((g, i) => <>{i > 0 && ', '}<a href={`/glossario#${ancora(g.termo)}`}>{g.termo}</a></>)}.</p>}
+    </section>
+
+    <p class="advertencia ficha-adv" role="note">O Ministério da Saúde adverte: fumar causa câncer, doenças do coração e outras doenças graves. Proibida a venda a menores de 18 anos.</p>
+
+    <section class="parecidos" aria-labelledby="t-par">
+      <h2 id="t-par">Parecidos</h2>
+      <div class="par-grade">{parecidos.map((p) => <Cartao c={p} />)}</div>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .ficha { display: grid; gap: var(--e5); padding-top: var(--e4); }
+  .trilha { font-size: var(--t-2); display: flex; gap: var(--e2); align-items: center; }
+  .trilha a { min-height: 44px; display: inline-flex; align-items: center; }
+  .ficha-cab { display: grid; gap: var(--e1); }
+  .ficha-marca { font: 500 var(--t-h5)/1.2 var(--f-titulo); color: var(--tinta-2); }
+  .ficha-grade { display: grid; gap: var(--e5); }
+  @media (min-width: 1024px) { .ficha-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--e7); } .ficha-prancha { grid-column: 1 / -1; max-width: 680px; } }
+  .ficha-prancha { margin: 0; display: grid; gap: var(--e2); }
+  .caixa { background: var(--folha); border: 2px solid var(--tinta); padding: var(--e4) 0 var(--e2); display: grid; gap: var(--e3); align-content: start; }
+  .caixa > h2, .caixa > p, .caixa > div, .caixa > ul, .caixa > h3 { padding-inline: var(--e4); }
+  .caixa h2 { font-size: var(--t-h4); }
+  .caixa .tabela td { font-size: var(--t-1); }
+  .fonte { margin-left: 4px; font-size: var(--t-meta); display: inline-block; padding: 4px; }
+  .fonte sup { vertical-align: super; font-size: inherit; }
+  .lead { font-size: 1.0625rem; }
+  .notas { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: var(--e2); }
+  .notas li { border: 1px solid var(--tinta); padding: 4px 10px; font-size: var(--t-2); }
+  .nota-cab { display: flex; justify-content: space-between; align-items: baseline; gap: var(--e3); }
+  .nota-grande { font: 600 var(--t-h2)/1 var(--f-titulo); }
+  .nota-base { margin-top: calc(var(--e2) * -1); }
+  .caixa .atributos { padding: 0 var(--e4) var(--e3); }
+  .fontes ul { padding-left: calc(var(--e4) + 1.2em); }
+  .fontes li { font-size: var(--t-2); overflow-wrap: anywhere; }
+  .ficha-adv { margin: 0; }
+  .parecidos { display: grid; gap: var(--e4); }
+  .par-grade { display: grid; gap: var(--e4); }
+  @media (min-width: 768px) { .par-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

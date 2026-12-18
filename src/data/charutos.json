@@ -1,0 +1,2495 @@
+[
+ {
+  "id": "cohiba-siglo-vi",
+  "marca": "Cohiba",
+  "linha": "Siglo",
+  "vitola": "Siglo VI",
+  "vitolaDescricao": "toro / robusto extra (vitola de galera Cañonazo)",
+  "tipo": "toro",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": "Vuelta Abajo (Pinar del Río)",
+  "comprimentoMm": 150,
+  "bitola": 52,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": null,
+  "tripa": null,
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": null,
+  "notas": [
+   "nozes",
+   "espresso",
+   "açúcar mascavo",
+   "frutas vermelhas secas",
+   "chocolate",
+   "cedro",
+   "terra",
+   "grama",
+   "especiarias"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 305,
+   "faixa": "acima-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "ocasião especial",
+   "fim de semana longo",
+   "depois do jantar"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "O maior da linha Siglo e, para muita gente, o charuto que a Cohiba põe na vitrine quando quer impressionar. A bitola 52 dá espaço para a fumaça encorpar sem pesar. A Cigar Aficionado descreve nozes e espresso no começo, açúcar mascavo e frutas vermelhas secas no meio e chocolate no fim. É charuto para quando você tem tempo e não vai ser interrompido.",
+  "comoApreciar": "Corte reto, sem economizar: a cabeça larga pede tiragem aberta. Vai bem depois do jantar, com café forte ou um rum envelhecido.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 9,
+    "justificativa": "A revisão cita quatro fases de sabor bem distintas, do espresso ao chocolate.",
+    "fonte": "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi"
+   },
+   "custo_beneficio": {
+    "nota": 6,
+    "justificativa": "Um dos mais caros do catálogo. A qualidade justifica, mas o preço pesa.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 7.8,
+  "criteriosAvaliados": 2,
+  "resumoFontes": "Cigar Aficionado: 93 pts, nº 8 do Top 25 de 2021 (ed. 01/01/2022). Descreve fumaça de nozes com espresso, açúcar mascavo e frutas vermelhas secas, final de chocolate; chama de tamanho-bandeira da Cohiba. A nota não comenta construção/queima. Fonte: https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
+  "divergencias": [
+   "Força: Cigar Aficionado = média-forte; Habanos (post de 2004) fala em 'sabor médio'; James Fox lista corpo médio.",
+   "Habanos chama de 'Cañonazo'; James Fox chama o formato de 'Robusto Extra'; CA classifica como Toro."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.habanos.com/en/principal-shapes-sizes/",
+    "https://habanos.com/en/tag/siglo-vi-en",
+    "https://jamesfox.ie/products/cohiba-siglo-vi"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi"
+   ],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
+    "https://jamesfox.ie/products/cohiba-siglo-vi"
+   ],
+   "tempo": [],
+   "regiao": [
+    "https://habanos.com/en/tag/siglo-vi-en"
+   ],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html"
+   ]
+  },
+  "fontes": [
+   "https://www.habanos.com/en/principal-shapes-sizes/",
+   "https://habanos.com/en/tag/siglo-vi-en",
+   "https://jamesfox.ie/products/cohiba-siglo-vi",
+   "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html"
+  ]
+ },
+ {
+  "id": "cohiba-robustos",
+  "marca": "Cohiba",
+  "linha": "Clásica",
+  "vitola": "Robustos",
+  "vitolaDescricao": "robusto (vitola de galera Robusto)",
+  "tipo": "robusto",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": "Vuelta Abajo (fazendas não nomeadas, segundo Habanos citada pela CA)",
+  "comprimentoMm": 124,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": null,
+  "tripa": null,
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": null,
+  "notas": [
+   "carvalho",
+   "baunilha",
+   "amêndoas"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 250,
+   "faixa": "150-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "ocasião especial",
+   "depois do jantar"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "O robusto que ajudou a fixar o formato como padrão do mundo. A Cigar Aficionado colocou ele em 4º lugar no ranking de 2019 e resumiu assim: poderoso e saboroso. Carvalho, baunilha e amêndoa são as notas citadas. Curto o bastante para caber numa noite de semana, intenso o bastante para você lembrar dele no dia seguinte.",
+  "comoApreciar": "Corte reto. Fume devagar, porque a força média-forte chega rápido em bitola 50. Café sem açúcar ou um uísque de malte combinam.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 7.5,
+    "justificativa": "Três notas citadas, com a revisão destacando intensidade mais do que evolução.",
+    "fonte": "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
+   },
+   "custo_beneficio": {
+    "nota": 6,
+    "justificativa": "Caro para um robusto. Há cubanos do mesmo tamanho por menos.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 6.9,
+  "criteriosAvaliados": 2,
+  "resumoFontes": "Cigar Aficionado: 95 pts, nº 4 do Top 25 de 2019 (ed. 01/01/2020). Diz que o charuto faz jus à fama, 'poderoso e saboroso', com carvalho, baunilha e amêndoas. Sem comentário específico de construção/queima no trecho lido. Fonte: https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
+  "divergencias": [],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.habanos.com/en/principal-shapes-sizes/",
+    "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
+   ],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
+   ],
+   "tempo": [],
+   "regiao": [
+    "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
+   ],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html"
+   ]
+  },
+  "fontes": [
+   "https://www.habanos.com/en/principal-shapes-sizes/",
+   "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html"
+  ]
+ },
+ {
+  "id": "montecristo-no-2",
+  "marca": "Montecristo",
+  "linha": "linha principal",
+  "vitola": "No. 2",
+  "vitolaDescricao": "torpedo / pirâmide (vitola de galera Pirámide)",
+  "tipo": "torpedo",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 156,
+  "bitola": 52,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": null,
+  "tripa": null,
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": null,
+  "notas": [
+   "terroso",
+   "chocolate",
+   "uva-passa",
+   "mel",
+   "pasta de amêndoa",
+   "couro",
+   "especiarias",
+   "madeira"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 190,
+   "faixa": "150-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "fim de semana longo",
+   "depois do jantar"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "A pirâmide mais famosa do mundo. A ponta afunilada concentra a fumaça e faz o sabor chegar mais denso. A revisão mais recente da Cigar Aficionado reclama da queima, mas elogia o caminho: começa terroso e vai para chocolate, uva-passa, mel e pasta de amêndoa, com couro no final.",
+  "comoApreciar": "Corte a ponta com cuidado, uns 3 mm. Cortar demais abre a tiragem e perde a graça do formato. Reserve uma hora e meia.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8,
+    "justificativa": "Tiragem fácil, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado"
+   },
+   "queima": {
+    "nota": 6,
+    "justificativa": "A revisão descreve queima irregular, com a capa enrugando.",
+    "fonte": "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado"
+   },
+   "complexidade": {
+    "nota": 9,
+    "justificativa": "Abre terroso e passa por cinco notas até o couro do fim.",
+    "fonte": "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado"
+   },
+   "custo_beneficio": {
+    "nota": 7.5,
+    "justificativa": "Preço de cubano médio para um dos figurados mais conhecidos.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 7.7,
+  "criteriosAvaliados": 4,
+  "resumoFontes": "Cigar Aficionado: 93 pts (ed. 01/06/2026). Queima irregular ('bumpy, blistered'), tiragem fácil; abre terroso e evolui para chocolate, uva-passa, mel e pasta de amêndoa, final de couro. Fonte: https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado",
+  "divergencias": [],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.habanos.com/en/principal-shapes-sizes/",
+    "https://cubancigarwebsite.com/brand/montecristo",
+    "https://jamesfox.ie/products/montecristo-no-2"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado"
+   ],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado",
+    "https://jamesfox.ie/products/montecristo-no-2"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html"
+   ]
+  },
+  "fontes": [
+   "https://www.habanos.com/en/principal-shapes-sizes/",
+   "https://cubancigarwebsite.com/brand/montecristo",
+   "https://jamesfox.ie/products/montecristo-no-2",
+   "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html"
+  ]
+ },
+ {
+  "id": "montecristo-no-4",
+  "marca": "Montecristo",
+  "linha": "linha principal",
+  "vitola": "No. 4",
+  "vitolaDescricao": "petit corona (vitola de galera Mareva)",
+  "tipo": "corona",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 129,
+  "bitola": 42,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": null,
+  "tripa": null,
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": "médio (CA: 'medium-bodied balance')",
+  "notas": [
+   "pimenta-do-reino moída",
+   "café cremoso",
+   "terra",
+   "madeira fresca",
+   "especiarias"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 180,
+   "faixa": "150-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "depois do almoço",
+   "com café",
+   "pausa curta"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "Durante décadas, o charuto cubano mais vendido do mundo. É uma petit corona: fino, curto, direto. Pimenta-do-reino e café cremoso em equilíbrio, sem drama. Bom para descobrir se você gosta de charuto cubano sem gastar uma tarde inteira.",
+  "comoApreciar": "Corte reto. Funciona depois do almoço, com um café coado. Fume devagar, porque bitola fina esquenta rápido.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8.5,
+    "justificativa": "Tiragem uniforme, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona"
+   },
+   "queima": {
+    "nota": 8.5,
+    "justificativa": "Queima uniforme, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona"
+   },
+   "complexidade": {
+    "nota": 7,
+    "justificativa": "Perfil equilibrado e direto, sem muitas mudanças.",
+    "fonte": "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona"
+   },
+   "custo_beneficio": {
+    "nota": 7,
+    "justificativa": "Barato entre os cubanos, mas é um charuto pequeno.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 7.8,
+  "criteriosAvaliados": 4,
+  "resumoFontes": "Cigar Aficionado: 89 pts (ed. 01/10/2012). Pimenta-do-reino e café cremoso em equilíbrio de corpo médio; queima e tiragem uniformes. Fonte: https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona",
+  "divergencias": [
+   "A ficha da Charutos e Tabacos traz 'Comprimento 140 mm' e, na mesma página, '129 mm x 16 mm'; Habanos e cubancigarwebsite dão 129 mm x 42.",
+   "Preço diverge entre lojas (R$ 180 vs R$ 198)."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.habanos.com/en/principal-shapes-sizes/",
+    "https://cubancigarwebsite.com/brand/montecristo"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona"
+   ],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona"
+   ],
+   "corpo": [
+    "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona"
+   ],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona",
+    "https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html",
+    "https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade"
+   ]
+  },
+  "fontes": [
+   "https://www.habanos.com/en/principal-shapes-sizes/",
+   "https://cubancigarwebsite.com/brand/montecristo",
+   "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona",
+   "https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html"
+  ]
+ },
+ {
+  "id": "romeo-y-julieta-short-churchills",
+  "marca": "Romeo y Julieta",
+  "linha": "Churchills",
+  "vitola": "Short Churchills",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 124,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": null,
+  "tripa": null,
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": null,
+  "notas": [
+   "cremoso",
+   "ácido/tangy",
+   "fruta",
+   "madeira",
+   "caramelo",
+   "chá"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 171.96,
+   "faixa": "150-300",
+   "derivado": true,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "depois do almoço",
+   "com café"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "A Romeo y Julieta pegou o Churchill, seu formato clássico, e encurtou para tamanho de robusto. A fumaça é cremosa e tem uma acidez que lembra fruta, com madeira, caramelo e um fundo de chá. É o cubano para quem acha cubano forte demais.",
+  "comoApreciar": "Corte reto. Combina com café e com chá preto. Bom para o meio da tarde.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8.5,
+    "justificativa": "Tiragem firme, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   },
+   "queima": {
+    "nota": 8.5,
+    "justificativa": "Queima uniforme, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   },
+   "complexidade": {
+    "nota": 7.5,
+    "justificativa": "Cinco notas, com a cremosidade dominando.",
+    "fonte": "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   },
+   "custo_beneficio": {
+    "nota": 7.5,
+    "justificativa": "Preço médio de cubano, vendido mais em caixa.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 8,
+  "criteriosAvaliados": 4,
+  "resumoFontes": "Cigar Aficionado: 88 pts (ed. 01/12/2016, caixa de jan/2016). Queima uniforme, tiragem firme; fumaça sobretudo cremosa e ácida, com fruta, madeira, caramelo e chá. A CA também o incluiu no Top 25 de 2017 (página não lida). Fonte: https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill",
+  "divergencias": [
+   "Força: rótulo da CA aparece deslocado no layout da página (lido como 'Medium'); confirmar."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   ],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-romeo-y-julieta.html"
+   ]
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill",
+   "https://www.cigaraficionado.com/top25cigar/romeo-y-julieta-short-churchill-2017",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-romeo-y-julieta.html"
+  ]
+ },
+ {
+  "id": "partagas-serie-d-no-4",
+  "marca": "Partagás",
+  "linha": "Serie D",
+  "vitola": "Serie D No. 4",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 124,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": null,
+  "tripa": null,
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": null,
+  "notas": [
+   "casca de laranja",
+   "couro",
+   "mineral",
+   "baunilha",
+   "madeira de nogueira (hickory)",
+   "avelã",
+   "mel"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 179,
+   "faixa": "150-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "depois do almoço",
+   "com café",
+   "fim de tarde"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "A Partagás tem fama de forte, mas este robusto é mais elegante do que bruto. A revisão fala em casca de laranja, couro, um toque mineral e baunilha logo nas primeiras tragadas, com final de avelã e mel. Um dos robustos cubanos mais citados em listas de melhores do ano.",
+  "comoApreciar": "Corte reto. Fim de tarde, com café ou um conhaque.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8.5,
+    "justificativa": "Capa lisa com três costuras bem feitas, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto"
+   },
+   "queima": null,
+   "complexidade": {
+    "nota": 9,
+    "justificativa": "Sete notas, com abertura e final bem diferentes.",
+    "fonte": "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto"
+   },
+   "custo_beneficio": {
+    "nota": 8,
+    "justificativa": "Preço médio para um dos robustos cubanos mais bem avaliados.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 8.6,
+  "criteriosAvaliados": 3,
+  "resumoFontes": "Cigar Insider/Cigar Aficionado: 94 pts (11/05/2021); capa plana com três costuras; sabores imediatos de casca de laranja, couro, mineral e baunilha sobre núcleo amadeirado, final de avelã e mel. Também no Top 25 de 2021 da CA (página não lida). Fonte: https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto",
+  "divergencias": [
+   "A Partagás é tradicionalmente descrita como forte; a CA marcou este lote como 'Medium'. Confirmar com ficha oficial."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto"
+   ],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-partagas.html"
+   ]
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-partagas.html"
+  ]
+ },
+ {
+  "id": "h-upmann-magnum-50",
+  "marca": "H. Upmann",
+  "linha": "Magnum",
+  "vitola": "Magnum 50",
+  "vitolaDescricao": "toro",
+  "tipo": "toro",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 160,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": "Cuba",
+  "tripa": "Cuba",
+  "forca": "suave-média",
+  "forcaIndice": 2,
+  "corpo": null,
+  "notas": [
+   "biscoito graham",
+   "sal",
+   "amendoim",
+   "caramelo",
+   "terroso",
+   "fruta madura",
+   "baunilha",
+   "couro",
+   "nozes"
+  ],
+  "tempo": {
+   "min": 55,
+   "max": 55,
+   "texto": "≈ 55 (C.Gars Ltd)"
+  },
+  "preco": {
+   "valor": 190,
+   "faixa": "150-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "depois do almoço",
+   "fim de semana"
+  ],
+  "nivel": "iniciante",
+  "nivelEstimado": false,
+  "descricao": "Começou como edição limitada em 2005 e entrou na linha regular em 2008. É doce e terroso, com uma salinidade que a revisão faz questão de destacar. A força começa suave e cresce no último terço, então ele engana: parece fácil e termina sério.",
+  "comoApreciar": "Corte reto. Conte quase uma hora. Se for iniciante, apague no último terço sem culpa.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8.5,
+    "justificativa": "Tiragem uniforme, segundo a revisão.",
+    "fonte": "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50"
+   },
+   "queima": {
+    "nota": 8.5,
+    "justificativa": "Queima uniforme, segundo a revisão.",
+    "fonte": "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50"
+   },
+   "complexidade": {
+    "nota": 8,
+    "justificativa": "Muda de força ao longo do charuto e tem notas pouco comuns, como sal.",
+    "fonte": "https://www.cigarslover.com/h-upmann-magnum-50/"
+   },
+   "custo_beneficio": {
+    "nota": 7.5,
+    "justificativa": "Preço médio, tamanho grande.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 8.2,
+  "criteriosAvaliados": 4,
+  "resumoFontes": "Cigar Aficionado: 89 pts (ed. 01/06/2024): doce e terroso, salinidade marcada antes de final seco; tiragem e queima uniformes. Cigars Lover: força sobe de suave-média (2/5) a média-forte (4/5) no último terço. Fontes: https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50 ; https://www.cigarslover.com/h-upmann-magnum-50/",
+  "divergencias": [
+   "Comprimento: Cigars Lover 160 mm; C.Gars Ltd 6 1/4\" (~159 mm); Cigar Aficionado 6 3/8\" (~162 mm).",
+   "Lançado como Edición Limitada 2005 e regular desde 2008 (C.Gars Ltd)."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarslover.com/h-upmann-magnum-50/",
+    "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2",
+    "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50"
+   ],
+   "capa": [
+    "https://www.cigarslover.com/h-upmann-magnum-50/"
+   ],
+   "capote": [
+    "https://www.cigarslover.com/h-upmann-magnum-50/"
+   ],
+   "tripa": [
+    "https://www.cigarslover.com/h-upmann-magnum-50/"
+   ],
+   "forca": [
+    "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50",
+    "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50",
+    "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2"
+   ],
+   "tempo": [
+    "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2"
+   ],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-h-upmann.html"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarslover.com/h-upmann-magnum-50/",
+   "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2",
+   "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-h-upmann.html"
+  ]
+ },
+ {
+  "id": "hoyo-de-monterrey-epicure-no-2",
+  "marca": "Hoyo de Monterrey",
+  "linha": "Epicure",
+  "vitola": "Epicure No. 2",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 124,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": "Cuba",
+  "tripa": "Cuba",
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": null,
+  "notas": [
+   "nozes tostadas cremosas",
+   "cedro",
+   "doçura floral",
+   "especiaria suave",
+   "mel",
+   "baunilha",
+   "canela",
+   "cacau",
+   "café"
+  ],
+  "tempo": {
+   "min": 45,
+   "max": 60,
+   "texto": "45–60 (James Fox)"
+  },
+  "preco": {
+   "valor": 180,
+   "faixa": "150-300",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "depois do almoço",
+   "com café"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "O robusto delicado de Cuba. A Cigar Aficionado usa as palavras sutil mas não fraco, e é isso: nozes tostadas, cedro e um floral doce, sem nada que agrida. Ótimo para quem está começando com cubanos e quer entender o que é complexidade sem levar uma pancada.",
+  "comoApreciar": "Corte reto. De manhã ou depois do almoço, com café. Evite destilados fortes, que apagam a sutileza.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 8.5,
+    "justificativa": "Muitas notas delicadas, destacadas na revisão como o ponto forte.",
+    "fonte": "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto"
+   },
+   "custo_beneficio": {
+    "nota": 8,
+    "justificativa": "Preço médio para um charuto do top 10 da Cigar Aficionado em 2016.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 8.3,
+  "criteriosAvaliados": 2,
+  "resumoFontes": "Cigar Aficionado: 93 pts, nº 9 do Top 25 de 2016: robusto cubano clássico, de nuance delicada, complexidade e aroma; sutil mas não fraco. Sem comentário específico de queima no trecho lido. Fonte: https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto",
+  "divergencias": [
+   "Força: Cigar Aficionado = média; James Fox = suave."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto",
+    "https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto"
+   ],
+   "capote": [
+    "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto"
+   ],
+   "tripa": [
+    "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto"
+   ],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2"
+   ],
+   "tempo": [
+    "https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2"
+   ],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-hoyo-de-monterrey.html"
+   ]
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto",
+   "https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-hoyo-de-monterrey.html"
+  ]
+ },
+ {
+  "id": "bolivar-belicosos-finos",
+  "marca": "Bolívar",
+  "linha": "Clásica",
+  "vitola": "Belicosos Finos",
+  "vitolaDescricao": "belicoso / figurado (vitola de galera Campana)",
+  "tipo": "torpedo",
+  "pais": "Cuba",
+  "paisSlug": "cuba",
+  "regiao": null,
+  "comprimentoMm": 140,
+  "bitola": 52,
+  "bitolaAproximada": false,
+  "capa": "Cuba",
+  "capote": "Cuba",
+  "tripa": "Cuba",
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": null,
+  "notas": [
+   "terroso",
+   "nozes",
+   "mel",
+   "caramelo",
+   "cacau em pó",
+   "chocolate",
+   "madeira",
+   "café",
+   "especiarias"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 180,
+   "faixa": "150-300",
+   "derivado": true,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "depois do jantar",
+   "fim de semana"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "Bolívar é a marca cubana dos fortes, e o Belicoso Fino é a porta de entrada mais refinada dela. Ponta afunilada, sabor de nozes, mel, caramelo e cacau. A revisão elogia tiragem e queima, coisa rara de ler sobre figurados.",
+  "comoApreciar": "Corte a ponta pequena. Depois do jantar, com café forte ou rum.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 9,
+    "justificativa": "A revisão elogia a tiragem.",
+    "fonte": "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   },
+   "queima": {
+    "nota": 9,
+    "justificativa": "A revisão elogia a queima.",
+    "fonte": "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   },
+   "complexidade": {
+    "nota": 8.5,
+    "justificativa": "Nove notas citadas entre fontes.",
+    "fonte": "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   },
+   "custo_beneficio": {
+    "nota": 8,
+    "justificativa": "Preço médio, vendido em caixa, com nota alta e construção elogiada.",
+    "fonte": null
+   }
+  },
+  "notaCinzas": 8.7,
+  "criteriosAvaliados": 4,
+  "resumoFontes": "Cigar Aficionado: 94 pts (ed. 01/02/2024, caixa jun/2023): ousado e refinado, nozes, mel, caramelo e cacau; elogia tiragem e queima. Também no Top 25 de 2015 e 2020 da CA (páginas não lidas). Fonte: https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado",
+  "divergencias": [
+   "Força: CA = média-forte; James Fox = encorpado/forte ('Full body')."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino",
+    "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   ],
+   "capote": [
+    "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   ],
+   "tripa": [
+    "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   ],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado",
+    "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://comprarcharutos.com.br/index.php/charuto-cubano-bolivar.html"
+   ]
+  },
+  "fontes": [
+   "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino",
+   "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado",
+   "https://comprarcharutos.com.br/index.php/charuto-cubano-bolivar.html"
+  ]
+ },
+ {
+  "id": "arturo-fuente-hemingway-short-story",
+  "marca": "Arturo Fuente",
+  "linha": "Hemingway",
+  "vitola": "Short Story",
+  "vitolaDescricao": "perfecto / figurado",
+  "tipo": "figurado",
+  "pais": "República Dominicana",
+  "paisSlug": "republica-dominicana",
+  "regiao": null,
+  "comprimentoMm": 102,
+  "bitola": 49,
+  "bitolaAproximada": false,
+  "capa": "Camarões (Cameroon)",
+  "capote": "República Dominicana",
+  "tripa": "República Dominicana",
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": null,
+  "notas": [
+   "tostado",
+   "pasta de amêndoa",
+   "mel",
+   "creme",
+   "especiarias"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "com café",
+   "pausa curta",
+   "depois do almoço"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "Um perfecto pequeno: ponta fechada nos dois lados e barriga no meio. O formato é difícil de enrolar e mesmo assim queima reto. Tostado, pasta de amêndoa, mel e creme. Cabe num intervalo de café, e é por isso que tanta gente leva um no bolso.",
+  "comoApreciar": "Corte só a cabeça. O pé fechado demora um pouco para pegar fogo, então toste com calma.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 7.5,
+    "justificativa": "Bem enrolado para o formato, mas alguns provadores acharam a tiragem aberta demais.",
+    "fonte": "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   },
+   "queima": {
+    "nota": 8.5,
+    "justificativa": "Queima uniforme apesar do formato irregular.",
+    "fonte": "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   },
+   "complexidade": {
+    "nota": 7,
+    "justificativa": "Perfil doce e coerente, sem grandes mudanças.",
+    "fonte": "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 7.6,
+  "criteriosAvaliados": 3,
+  "resumoFontes": "Cigar Aficionado: 90 pts (ed. 01/02/2025): apesar do formato irregular, queima uniforme e boa tiragem; tostado com pasta de amêndoa, mel e creme; alguns provadores acharam a tiragem aberta demais. Fonte: https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story",
+  "divergencias": [
+   "Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://www.charutosetabacos.net/charutos/outros-paises/arturo-fuente"
+   ]
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story",
+   "https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab",
+   "https://www.charutosetabacos.net/charutos/outros-paises/arturo-fuente"
+  ]
+ },
+ {
+  "id": "davidoff-signature-2000",
+  "marca": "Davidoff",
+  "linha": "Signature",
+  "vitola": "2000",
+  "vitolaDescricao": "corona",
+  "tipo": "corona",
+  "pais": "República Dominicana",
+  "paisSlug": "republica-dominicana",
+  "regiao": null,
+  "comprimentoMm": 127,
+  "bitola": 43,
+  "bitolaAproximada": false,
+  "capa": "Equador (CA); Cigars International lista 'Ecuador Connecticut e Ecuador Sungrown' para a linha",
+  "capote": "República Dominicana",
+  "tripa": "República Dominicana",
+  "forca": "suave-média",
+  "forcaIndice": 2,
+  "corpo": null,
+  "notas": [
+   "amêndoa",
+   "mel",
+   "biscoito graham",
+   "figo seco",
+   "tabaco natural",
+   "creme"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "com café",
+   "depois do almoço",
+   "iniciação"
+  ],
+  "nivel": "iniciante",
+  "nivelEstimado": false,
+  "descricao": "Uma corona clara e fina, do tipo que a Davidoff faz há décadas. Amêndoa, mel, biscoito e figo seco numa fumaça surpreendentemente densa para a bitola 43. É o charuto que muita gente indica para quem nunca fumou: suave sem ser sem graça.",
+  "comoApreciar": "Corte reto. De manhã, com café com leite ou chá.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": {
+    "nota": 8.5,
+    "justificativa": "Queima uniforme, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000"
+   },
+   "complexidade": {
+    "nota": 7.5,
+    "justificativa": "Quatro notas em equilíbrio, sem grandes viradas.",
+    "fonte": "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 8,
+  "criteriosAvaliados": 2,
+  "resumoFontes": "Cigar Aficionado: 90 pts (ed. 01/06/2026): corona fina e clara, queima uniforme, fumaça densa de amêndoa, mel, biscoito graham e figo seco, em equilíbrio. Fonte: https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
+  "divergencias": [
+   "Tipo exato de capa (Connecticut-seed vs sun grown equatoriana) não confirmado em fonte oficial; site Davidoff EUA retornou 404."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html"
+   ],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
+    "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
+    "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": [
+    "https://www.charutosetabacos.net/charutos/outros-paises/davidoff"
+   ]
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
+   "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html",
+   "https://www.charutosetabacos.net/charutos/outros-paises/davidoff"
+  ]
+ },
+ {
+  "id": "la-flor-dominicana-double-ligero-chisel",
+  "marca": "La Flor Dominicana",
+  "linha": "Double Ligero",
+  "vitola": "Chisel",
+  "vitolaDescricao": "figurado (cabeça em cunha/chisel)",
+  "tipo": "figurado",
+  "pais": "República Dominicana",
+  "paisSlug": "republica-dominicana",
+  "regiao": null,
+  "comprimentoMm": 152,
+  "bitola": 54,
+  "bitolaAproximada": false,
+  "capa": "Equador Sumatra",
+  "capote": "República Dominicana",
+  "tripa": "República Dominicana",
+  "forca": "forte",
+  "forcaIndice": 5,
+  "corpo": null,
+  "notas": [
+   "terra",
+   "tostado",
+   "uva-passa madura",
+   "alcaçuz",
+   "madeira doce",
+   "pimenta",
+   "couro",
+   "cedro"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "fim de semana longo",
+   "depois do jantar"
+  ],
+  "nivel": "avançado",
+  "nivelEstimado": false,
+  "descricao": "A cabeça é achatada em cunha, como um formão. Parece truque, mas funciona: a revisão diz que tira bem. Double Ligero quer dizer dose dupla da folha mais forte da planta. Terra, tostado, uva-passa e alcaçuz. Não é para estômago vazio.",
+  "comoApreciar": "Corte reto na cunha, sem tirar demais. Coma antes. Água com gás do lado ajuda.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8.5,
+    "justificativa": "A cabeça em cunha tira bem, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel"
+   },
+   "queima": null,
+   "complexidade": {
+    "nota": 8,
+    "justificativa": "Força alta com doçura de passa e alcaçuz no meio.",
+    "fonte": "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 8.2,
+  "criteriosAvaliados": 2,
+  "resumoFontes": "Cigar Aficionado: 91 pts (ed. 01/06/2020): cabeça em cunha tira bem; núcleo ousado de terra e tostado, com uva-passa e alcaçuz, final doce e amadeirado. Fonte: https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel",
+  "divergencias": [
+   "Força: Cigars International = Full (forte); Cigar Aficionado = média-forte."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel",
+    "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": []
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel",
+   "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab"
+  ]
+ },
+ {
+  "id": "ashton-vsg-robusto",
+  "marca": "Ashton",
+  "linha": "VSG",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "República Dominicana",
+  "paisSlug": "republica-dominicana",
+  "regiao": null,
+  "comprimentoMm": 140,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Equador Sumatra, sun grown",
+  "capote": "República Dominicana",
+  "tripa": "República Dominicana",
+  "forca": "forte",
+  "forcaIndice": 5,
+  "corpo": null,
+  "notas": [
+   "terra",
+   "cedro",
+   "espresso",
+   "couro",
+   "especiarias",
+   "nozes",
+   "pimenta",
+   "café"
+  ],
+  "tempo": {
+   "min": 45,
+   "max": 60,
+   "texto": "45–60 (Cigar Country)"
+  },
+  "preco": null,
+  "ocasioes": [
+   "fim de semana",
+   "depois do jantar"
+  ],
+  "nivel": "avançado",
+  "nivelEstimado": false,
+  "descricao": "VSG é Virgin Sun Grown: capa cultivada ao sol, mais grossa e oleosa. O resultado é um robusto forte, com terra, cedro, espresso e couro. A Cigar Country fala em enrolamento perfeito e queima lenta e fria, que é o que você quer num charuto dessa força.",
+  "comoApreciar": "Corte reto. Fim de semana, depois de comer. Uísque turfado ou café puro.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 9,
+    "justificativa": "Capa lisa, sem pontos moles, enrolamento elogiado.",
+    "fonte": "https://cigarcountry.com/ashton-vsg-robusto-review"
+   },
+   "queima": {
+    "nota": 8.5,
+    "justificativa": "Queima lenta e fria.",
+    "fonte": "https://cigarcountry.com/ashton-vsg-robusto-review"
+   },
+   "complexidade": {
+    "nota": 8.5,
+    "justificativa": "Oito notas citadas, perfil descrito como complexo e equilibrado.",
+    "fonte": "https://cigarcountry.com/ashton-vsg-robusto-review"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 8.7,
+  "criteriosAvaliados": 3,
+  "resumoFontes": "Cigar Country: capa lisa e oleosa, sem pontos moles, 'expertly rolled'; queima lenta e fria; perfil complexo e equilibrado. Cigars International cita 94 pts e Top 25 de 2023 para a linha (vitola avaliada não confirmada). Fontes: https://cigarcountry.com/ashton-vsg-robusto-review ; https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab",
+  "divergencias": [
+   "Bitola: Cigars International e Neptune Cigar = 5 1/2 x 50; Cigar Country = 5 1/2 x 52.",
+   "Review da Halfwheel bloqueada (robots) — não lida."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab",
+    "https://neptunecigar.com/cigars/ashton-vsg-robusto",
+    "https://cigarcountry.com/ashton-vsg-robusto-review"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://cigarcountry.com/ashton-vsg-robusto-review"
+   ],
+   "tempo": [
+    "https://cigarcountry.com/ashton-vsg-robusto-review"
+   ],
+   "regiao": [],
+   "preco": []
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab",
+   "https://neptunecigar.com/cigars/ashton-vsg-robusto",
+   "https://cigarcountry.com/ashton-vsg-robusto-review"
+  ]
+ },
+ {
+  "id": "la-aurora-1495-robusto",
+  "marca": "La Aurora",
+  "linha": "1495 Series",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "República Dominicana",
+  "paisSlug": "republica-dominicana",
+  "regiao": null,
+  "comprimentoMm": 127,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Equador Habano",
+  "capote": "Corojo dominicano",
+  "tripa": "República Dominicana, Nicarágua e Peru",
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": "médio a encorpado (Cigars International)",
+  "notas": [
+   "especiarias",
+   "couro",
+   "amêndoa",
+   "cedro",
+   "café em grão",
+   "madeira",
+   "doçura mineral"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "depois do almoço",
+   "fim de tarde"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "La Aurora é a fábrica de charutos mais antiga da República Dominicana, de 1903. O 1495 lembra o ano em que Colombo teria visto tabaco no Caribe. Precisa de alguns minutos para aquecer, e depois entrega especiarias, couro, amêndoa e cedro.",
+  "comoApreciar": "Corte reto e tenha paciência com o primeiro terço. Fim de tarde, com cerveja escura ou café.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 7.5,
+    "justificativa": "Melhora depois de aquecer, com quatro notas principais.",
+    "fonte": "https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 7.5,
+  "criteriosAvaliados": 1,
+  "resumoFontes": "Cigar Aficionado: 90 pts (ed. 01/10/2012): depois de aquecer, sabores de corpo médio de especiaria e couro, com amêndoa e cedro. Sem comentário de construção no trecho lido. Fonte: https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto",
+  "divergencias": [],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": []
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab",
+   "https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto"
+  ]
+ },
+ {
+  "id": "padron-1964-anniversary-exclusivo",
+  "marca": "Padrón",
+  "linha": "1964 Anniversary Series",
+  "vitola": "Exclusivo",
+  "vitolaDescricao": "robusto/toro curto, prensado (box-pressed)",
+  "tipo": "robusto",
+  "pais": "Nicarágua",
+  "paisSlug": "nicaragua",
+  "regiao": null,
+  "comprimentoMm": 140,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Nicarágua, sun grown (natural) ou maduro",
+  "capote": "Nicarágua",
+  "tripa": "Nicarágua",
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": null,
+  "notas": [
+   "cacau em pó",
+   "baunilha",
+   "café torrado escuro",
+   "grão de café",
+   "terra",
+   "avelã"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "ocasião especial",
+   "depois do jantar",
+   "com café"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "Prensado em caixa, então a seção é quase quadrada e a fumaça sai mais densa do que o tamanho sugere. Todo o tabaco é da Nicarágua. Cacau, baunilha e café torrado escuro, com uma cinza que descama. É um dos charutos mais respeitados fora de Cuba.",
+  "comoApreciar": "Corte reto. Ocasião especial, depois do jantar, com espresso.",
+  "avaliacao": {
+   "construcao": {
+    "nota": 8.5,
+    "justificativa": "Tiragem rica e fumaça densa, segundo a revisão.",
+    "fonte": "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo"
+   },
+   "queima": {
+    "nota": 7,
+    "justificativa": "A cinza descama, o que a revisão registra.",
+    "fonte": "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo"
+   },
+   "complexidade": {
+    "nota": 8.5,
+    "justificativa": "Seis notas, com base doce que sustenta o café.",
+    "fonte": "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 8,
+  "criteriosAvaliados": 3,
+  "resumoFontes": "Cigar Aficionado: 93 pts (ed. 01/12/2019): toro prensado com cinza escamosa; base doce de cacau e baunilha com café escuro; tiragem rica, fumaça densa. Fonte: https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
+  "divergencias": [
+   "Força: CA = média-forte; Cigars International (perfil da linha) = Full."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": []
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
+   "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab"
+  ]
+ },
+ {
+  "id": "oliva-serie-v-melanio-robusto",
+  "marca": "Oliva",
+  "linha": "Serie V Melanio",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Nicarágua",
+  "paisSlug": "nicaragua",
+  "regiao": null,
+  "comprimentoMm": 127,
+  "bitola": 52,
+  "bitolaAproximada": false,
+  "capa": "Equador Sumatra",
+  "capote": "Nicarágua",
+  "tripa": "Nicarágua",
+  "forca": "média-forte",
+  "forcaIndice": 4,
+  "corpo": "encorpado (Cigars International)",
+  "notas": [
+   "pimenta-do-reino",
+   "pão fresco",
+   "cacau amargo",
+   "tostado",
+   "café cremoso",
+   "couro",
+   "caramelo"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "depois do jantar",
+   "fim de semana"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "A linha Melanio foi eleita charuto do ano pela Cigar Aficionado em 2014. Capa Sumatra do Equador sobre tabaco nicaraguense: pimenta, pão fresco, cacau amargo e café cremoso. Força média-forte que não atropela.",
+  "comoApreciar": "Corte reto. Depois do jantar. Combina com rum envelhecido.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 8,
+    "justificativa": "Sete notas citadas, com pimenta e cacau em contraste.",
+    "fonte": "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 8,
+  "criteriosAvaliados": 1,
+  "resumoFontes": "Cigars International cita avaliação de 96 pts ('notas ricas de couro, café, caramelo e madeira') e 'nº 1 de 2014 / nº 8 de 2020', sem deixar claro se se refere ao Robusto ou a outra vitola da linha. Notas próprias da CA para o Robusto existem (ratings 23451, 19454) mas não foram lidas. Fonte: https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab",
+  "divergencias": [
+   "Atribuição das distinções (96 pts, nº 1 de 2014) à vitola Robusto não confirmada — a verificar."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": []
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab",
+   "https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto"
+  ]
+ },
+ {
+  "id": "my-father-le-bijou-1922-torpedo",
+  "marca": "My Father",
+  "linha": "Le Bijou 1922",
+  "vitola": "Torpedo Box Pressed",
+  "vitolaDescricao": "torpedo prensado",
+  "tipo": "torpedo",
+  "pais": "Nicarágua",
+  "paisSlug": "nicaragua",
+  "regiao": null,
+  "comprimentoMm": 156,
+  "bitola": 52,
+  "bitolaAproximada": false,
+  "capa": "Habano Oscuro (CI); país Equador (CA)",
+  "capote": "Nicarágua",
+  "tripa": "Nicarágua",
+  "forca": "forte",
+  "forcaIndice": 5,
+  "corpo": "encorpado (Cigars International)",
+  "notas": [
+   "terroso",
+   "café",
+   "caramelo",
+   "carvalho",
+   "chocolate amargo",
+   "uva-passa",
+   "couro",
+   "final doce-salgado"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "fim de semana longo",
+   "depois do jantar"
+  ],
+  "nivel": "avançado",
+  "nivelEstimado": false,
+  "descricao": "Capa escura, cor de ferrugem, e um começo que é pura força: terra e café. Com o tempo ele amansa e vira caramelo, com final de carvalho. É um charuto que muda de personalidade no meio, e é essa virada que faz ele valer a pena.",
+  "comoApreciar": "Corte a ponta pequena. Fume devagar no primeiro terço. Bom para um fim de semana longo.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 8.5,
+    "justificativa": "A revisão descreve uma mudança clara de força e sabor ao longo do charuto.",
+    "fonte": "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 8.5,
+  "criteriosAvaliados": 1,
+  "resumoFontes": "Cigar Aficionado: 90 pts (ed. 01/12/2019): capa de pátina cor de ferrugem; começa bem forte, terroso e com café, depois suaviza para caramelo e final de carvalho. Fonte: https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
+  "divergencias": [
+   "Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.",
+   "Comprimento: CI 6.1\"; CA 6 1/8\"."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed"
+   ],
+   "capa": [
+    "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
+    "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
+    "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab"
+   ],
+   "tempo": [],
+   "regiao": [],
+   "preco": []
+  },
+  "fontes": [
+   "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
+   "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab"
+  ]
+ },
+ {
+  "id": "joya-de-nicaragua-antano-1970-gran-consul",
+  "marca": "Joya de Nicaragua",
+  "linha": "Antaño 1970",
+  "vitola": "Gran Consul",
+  "vitolaDescricao": "robusto gordo (bitola 60)",
+  "tipo": "robusto",
+  "pais": "Nicarágua",
+  "paisSlug": "nicaragua",
+  "regiao": null,
+  "comprimentoMm": 121,
+  "bitola": 60,
+  "bitolaAproximada": false,
+  "capa": "Criollo nicaraguense",
+  "capote": null,
+  "tripa": "Nicarágua (com bastante ligero)",
+  "forca": "forte",
+  "forcaIndice": 5,
+  "corpo": "muito encorpado (Cigars International)",
+  "notas": [
+   "pimenta",
+   "madeira",
+   "leve doçura",
+   "couro"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "fim de semana",
+   "depois do jantar"
+  ],
+  "nivel": "avançado",
+  "nivelEstimado": false,
+  "descricao": "Bitola 60 e comprimento curto: parece um toco. A Joya de Nicarágua é a fábrica mais antiga do país, e o Antaño é a linha mais forte dela, cheia de ligero. Abre picante e depois fica rico e macio. Charuto para quem já sabe o que está fazendo.",
+  "comoApreciar": "Use corte em V ou perfurador para não abrir demais a cabeça larga. Coma antes. Água do lado.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 7,
+    "justificativa": "Perfil intenso, com poucas notas citadas.",
+    "fonte": "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 7,
+  "criteriosAvaliados": 1,
+  "resumoFontes": "Cigars International descreve 'muscle cigar' muito encorpado, abertura picante que fica rica e macia; cita 91 pts (Cigar Insider) e 93 pts para a linha. Páginas da CA específicas do Gran Consul existem mas não foram lidas. Fonte: https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab",
+  "divergencias": [
+   "Comprimento listado como 4.7\" na CI; convertido para 4 3/4\" (121 mm) — confirmar medida oficial.",
+   "Capa: a mesma página menciona capa Criollo nicaraguense e, na review da equipe, semente equatoriana cultivada na Nicarágua."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "tempo": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "regiao": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ],
+   "preco": [
+    "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab",
+   "https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado"
+  ]
+ },
+ {
+  "id": "perdomo-reserve-10th-anniversary-champagne-epicure",
+  "marca": "Perdomo",
+  "linha": "Reserve 10th Anniversary Champagne",
+  "vitola": "Epicure",
+  "vitolaDescricao": "toro",
+  "tipo": "toro",
+  "pais": "Nicarágua",
+  "paisSlug": "nicaragua",
+  "regiao": null,
+  "comprimentoMm": 152,
+  "bitola": 54,
+  "bitolaAproximada": false,
+  "capa": "Equador Connecticut",
+  "capote": "Nicarágua",
+  "tripa": "Nicarágua (semente cubana)",
+  "forca": "suave-média",
+  "forcaIndice": 2,
+  "corpo": "suave ('mellow-bodied')",
+  "notas": [
+   "tabaco rico",
+   "café",
+   "cremoso",
+   "mel"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "com café",
+   "manhã de fim de semana",
+   "iniciação"
+  ],
+  "nivel": "iniciante",
+  "nivelEstimado": false,
+  "descricao": "Capa Connecticut, clara e suave, e um perfil cremoso com café e mel. É o tipo de charuto que acompanha uma manhã de sábado sem pedir atenção. Ainda não lemos uma revisão especializada dele, por isso a nota está incompleta.",
+  "comoApreciar": "Corte reto. Café da manhã com café com leite.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "a verificar — só há nota de clientes (5/5, 1.414 avaliações) na Cigars International; reviews especializadas (Cigar Authority, Cigar Dojo) localizadas mas não lidas.",
+  "divergencias": [],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "tempo": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "regiao": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ],
+   "preco": [
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab",
+   "https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/"
+  ]
+ },
+ {
+  "id": "camacho-corojo-robusto",
+  "marca": "Camacho",
+  "linha": "Corojo",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Honduras",
+  "paisSlug": "honduras",
+  "regiao": "Vale de Jamastrán",
+  "comprimentoMm": 127,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Corojo (hondurenho, 5ª folha)",
+  "capote": "Corojo hondurenho",
+  "tripa": "Corojo hondurenho (três folhas)",
+  "forca": "forte",
+  "forcaIndice": 5,
+  "corpo": null,
+  "notas": [
+   "trigo",
+   "bolo de chocolate alemão",
+   "café com leite",
+   "alcaçuz",
+   "casca de laranja",
+   "madeira"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "depois do jantar",
+   "fim de semana"
+  ],
+  "nivel": "avançado",
+  "nivelEstimado": false,
+  "descricao": "Corojo é uma semente cubana antiga, picante, que a Camacho cultiva em Honduras e usa nas três camadas. O resultado é forte e cheio de pimenta, com chocolate, café com leite e alcaçuz no meio. Não é sutil e não tenta ser.",
+  "comoApreciar": "Corte reto. Depois do jantar, com café forte.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "Cigars International cita 93 pts (fonte não nomeada; o texto fala em 'belicoso escuro', inconsistente com o Robusto). Ratings da CA para o Robusto (24516, 21770) existem mas não foram lidos. a verificar para construção/queima.",
+  "divergencias": [
+   "Citação de 93 pts na CI descreve um belicoso, não o Robusto."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "tempo": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "regiao": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ],
+   "preco": [
+    "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab",
+   "https://www.cigaraficionado.com/ratings/24516/name/camacho-corojo-robusto-robusto"
+  ]
+ },
+ {
+  "id": "rocky-patel-vintage-1992-robusto",
+  "marca": "Rocky Patel",
+  "linha": "Vintage 1992",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Honduras",
+  "paisSlug": "honduras",
+  "regiao": null,
+  "comprimentoMm": 140,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Equador Sumatra (envelhecida 10 anos)",
+  "capote": null,
+  "tripa": "República Dominicana e Nicarágua",
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": "médio",
+  "notas": [
+   "cremoso",
+   "nozes",
+   "café",
+   "terra"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "depois do almoço",
+   "fim de tarde"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "A capa Sumatra é envelhecida por anos antes de virar charuto, e o 1992 do nome é a safra. Corpo médio, cremoso, com nozes, café e terra. Um robusto hondurenho bem comportado, bom para o fim de tarde.",
+  "comoApreciar": "Corte reto. Fim de tarde, com cerveja ou café.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": {
+    "nota": 7,
+    "justificativa": "Quatro notas, perfil estável.",
+    "fonte": "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   },
+   "custo_beneficio": null
+  },
+  "notaCinzas": 7,
+  "criteriosAvaliados": 1,
+  "resumoFontes": "Cigars International cita 91 pts: 'charuto grosso, de corpo médio, cheio de café e terra'. Construção/queima a verificar. Rating da CA (15735) localizado, não lido. Fonte: https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab",
+  "divergencias": [],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "tempo": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "regiao": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab"
+   ],
+   "preco": [
+    "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab",
+    "https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab",
+   "https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel"
+  ]
+ },
+ {
+  "id": "alec-bradley-prensado-robusto",
+  "marca": "Alec Bradley",
+  "linha": "Prensado",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto prensado",
+  "tipo": "robusto",
+  "pais": "Honduras",
+  "paisSlug": "honduras",
+  "regiao": "Trojes (capa)",
+  "comprimentoMm": 127,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Corojo hondurenho (Trojes)",
+  "capote": "Nicarágua",
+  "tripa": "Nicarágua e Honduras",
+  "forca": "forte",
+  "forcaIndice": 5,
+  "corpo": null,
+  "notas": [
+   "tostado",
+   "café",
+   "pimentão vermelho doce",
+   "amanteigado"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "depois do jantar",
+   "fim de semana"
+  ],
+  "nivel": "avançado",
+  "nivelEstimado": false,
+  "descricao": "Prensado em caixa e montado com Corojo de Trojes, uma região hondurenha na fronteira com a Nicarágua. Tostado, café e uma nota de pimentão vermelho doce que não aparece em quase nenhum outro charuto. A linha foi charuto do ano da Cigar Aficionado em 2011.",
+  "comoApreciar": "Corte reto. Depois do jantar.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "Cigars International cita 96 pts e 'Top Cigar of 2011' para a linha (vitola avaliada não especificada). Rating da CA para o Robusto (16988) localizado, não lido. Construção/queima a verificar. Fonte: https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab",
+  "divergencias": [
+   "Distinção de 2011 pode referir-se a outra vitola da linha — a verificar."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "tempo": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "regiao": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ],
+   "preco": [
+    "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab",
+   "https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto"
+  ]
+ },
+ {
+  "id": "punch-clasico-rothschild",
+  "marca": "Punch (hondurenho)",
+  "linha": "Clasico",
+  "vitola": "Rothschild",
+  "vitolaDescricao": "robusto curto (rothschild)",
+  "tipo": "robusto",
+  "pais": "Honduras",
+  "paisSlug": "honduras",
+  "regiao": null,
+  "comprimentoMm": 114,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Equador Sumatra (natural); Connecticut Broadleaf na versão maduro",
+  "capote": "Connecticut Broadleaf",
+  "tripa": "República Dominicana, Honduras e Nicarágua",
+  "forca": null,
+  "forcaIndice": null,
+  "corpo": null,
+  "notas": [
+   "terroso",
+   "doce",
+   "levemente picante"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "com café",
+   "pausa curta"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": true,
+  "descricao": "Atenção: este é o Punch feito em Honduras, não o cubano de mesmo nome. As duas marcas seguiram caminhos separados depois da revolução. O Rothschild é curto e grosso, terroso e doce, com um pouco de pimenta.",
+  "comoApreciar": "Corte reto. Cabe num intervalo de café.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "Cigars International cita 93 pts e 'nº 12 de 2018' (vitola não especificada); descreve blend denso, terroso e doce, 'suave com alguma picância'. Construção/queima a verificar. Fonte: https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab",
+  "divergencias": [
+   "Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "capa": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "capote": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "tripa": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "forca": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "corpo": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "notas": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "tempo": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "regiao": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ],
+   "preco": [
+    "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+  ]
+ },
+ {
+  "id": "dona-flor-selecao-robusto",
+  "marca": "Dona Flor",
+  "linha": "Seleção",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Brasil",
+  "paisSlug": "brasil",
+  "regiao": "Recôncavo Baiano (BA)",
+  "comprimentoMm": 125,
+  "bitola": 50,
+  "bitolaAproximada": true,
+  "capa": null,
+  "capote": null,
+  "tripa": "tabaco Mata Fina (Recôncavo); composição por folha a verificar",
+  "forca": "suave",
+  "forcaIndice": 1,
+  "corpo": null,
+  "notas": [
+   "terroso",
+   "pimenta no final",
+   "canela",
+   "especiarias",
+   "ervas"
+  ],
+  "tempo": null,
+  "preco": {
+   "valor": 45,
+   "faixa": "ate-50",
+   "derivado": false,
+   "data": "2026-12-18"
+  },
+  "ocasioes": [
+   "com café",
+   "depois do almoço",
+   "iniciação"
+  ],
+  "nivel": "iniciante",
+  "nivelEstimado": false,
+  "descricao": "Feito no Recôncavo Baiano com tabaco Mata Fina, a folha brasileira mais conhecida lá fora. Suave, terroso, com canela e um toque de pimenta no fim. Custa uma fração de um cubano e é o jeito mais barato de começar.",
+  "comoApreciar": "Corte reto. Depois do almoço, com um cafezinho.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "a verificar — página de rating da Cigar Aficionado (12062) falhou ao carregar.",
+  "divergencias": [
+   "Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade"
+   ],
+   "capa": [],
+   "capote": [],
+   "tripa": [],
+   "forca": [
+    "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade"
+   ],
+   "corpo": [],
+   "notas": [
+    "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade"
+   ],
+   "tempo": [],
+   "regiao": [
+    "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade"
+   ],
+   "preco": [
+    "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade"
+   ]
+  },
+  "fontes": [
+   "https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade",
+   "https://www.charutosetabacos.net/charutos/nacionais/dona-flor"
+  ]
+ },
+ {
+  "id": "alonso-menendez-robusto",
+  "marca": "Alonso Menendez (Menendez Amerino)",
+  "linha": "Alonso Menendez",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Brasil",
+  "paisSlug": "brasil",
+  "regiao": "Bahia (plantação próxima a Salvador)",
+  "comprimentoMm": 127,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Mata Fina (Brasil)",
+  "capote": "Brasil (tipo a verificar)",
+  "tripa": null,
+  "forca": "média",
+  "forcaIndice": 3,
+  "corpo": null,
+  "notas": [
+   "cacau",
+   "especiarias",
+   "couro",
+   "madeira",
+   "mocha",
+   "cerveja preta doce",
+   "frutas"
+  ],
+  "tempo": {
+   "min": 50,
+   "max": 60,
+   "texto": "50–60 (Casa del Puro)"
+  },
+  "preco": null,
+  "ocasioes": [
+   "depois do almoço",
+   "com café"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": false,
+  "descricao": "A família Menendez fazia charutos em Cuba antes de 1959 e veio produzir na Bahia. O robusto tem cacau, couro e madeira, com um amargor amadeirado no fim. Um pouco mais firme que as vitolas menores da marca.",
+  "comoApreciar": "Corte reto. Depois do almoço.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "a verificar — só descrição de loja (Casa del Puro): um pouco mais de 'pegada' que as vitolas menores, aromas de cacau, couro e madeira com amargor amadeirado.",
+  "divergencias": [
+   "Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "capa": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "capote": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "tripa": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "forca": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "corpo": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "notas": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "tempo": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "regiao": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+   ],
+   "preco": [
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html",
+    "https://www.charutosetabacos.net/charutos/nacionais/alonso-menendez"
+   ]
+  },
+  "fontes": [
+   "https://www.casadelpuro.de/en/alonso-menendez-robusto.html",
+   "https://www.charutosetabacos.net/charutos/nacionais/alonso-menendez"
+  ]
+ },
+ {
+  "id": "leite-alves-arapiraca-robusto",
+  "marca": "Leite & Alves",
+  "linha": "Arapiraca",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Brasil",
+  "paisSlug": "brasil",
+  "regiao": null,
+  "comprimentoMm": 127,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Arapiraca (Brasil)",
+  "capote": "Mata Fina (Brasil)",
+  "tripa": "Arapiraca (Brasil)",
+  "forca": null,
+  "forcaIndice": null,
+  "corpo": null,
+  "notas": [
+   "pimenta",
+   "madeira",
+   "nozes",
+   "tostado",
+   "café",
+   "chocolate",
+   "final cremoso"
+  ],
+  "tempo": {
+   "min": 80,
+   "max": 1,
+   "texto": "≈ 80 (1 avaliação de usuário; a verificar)"
+  },
+  "preco": null,
+  "ocasioes": [
+   "fim de semana",
+   "depois do jantar"
+  ],
+  "nivel": "intermediário",
+  "nivelEstimado": true,
+  "descricao": "Leite & Alves é uma das casas de charuto mais antigas da Bahia. Esta linha leva tabaco de Arapiraca, em Alagoas, na capa e na tripa, com capote Mata Fina. Usuários falam em pimenta, madeira, café e chocolate. Ainda falta uma revisão especializada.",
+  "comoApreciar": "Corte reto. Fim de semana, com café.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "a verificar — apenas avaliações de usuários na Cigarworld (força média 4 na escala do site; notas de pimenta, madeira, café e chocolate).",
+  "divergencias": [],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "capa": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "capote": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "tripa": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "forca": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "corpo": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "notas": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "tempo": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "regiao": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ],
+   "preco": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537"
+  ]
+ },
+ {
+  "id": "dannemann-artist-line-robusto",
+  "marca": "Dannemann",
+  "linha": "Artist Line Reserva Mata Fina",
+  "vitola": "Robusto",
+  "vitolaDescricao": "robusto",
+  "tipo": "robusto",
+  "pais": "Brasil",
+  "paisSlug": "brasil",
+  "regiao": "São Félix (BA) — fábrica; tabacos de safra 2006",
+  "comprimentoMm": 121,
+  "bitola": 50,
+  "bitolaAproximada": false,
+  "capa": "Brasil, marrom-escura quase preta (tipo a verificar)",
+  "capote": "Brasil (tipo a verificar)",
+  "tripa": "Brasil (tipo a verificar)",
+  "forca": null,
+  "forcaIndice": null,
+  "corpo": null,
+  "notas": [
+   "picante",
+   "achocolatado"
+  ],
+  "tempo": null,
+  "preco": null,
+  "ocasioes": [
+   "depois do almoço",
+   "com café"
+  ],
+  "nivel": null,
+  "nivelEstimado": true,
+  "descricao": "A Dannemann foi fundada em 1873 em São Félix, na Bahia, por um alemão. A Artist Line tem capa escura, quase preta. Os dados técnicos ainda estão quase todos a verificar, então a ficha está mais curta do que deveria.",
+  "comoApreciar": "Corte reto. Depois do almoço.",
+  "avaliacao": {
+   "construcao": null,
+   "queima": null,
+   "complexidade": null,
+   "custo_beneficio": null
+  },
+  "notaCinzas": null,
+  "criteriosAvaliados": 0,
+  "resumoFontes": "a verificar",
+  "divergencias": [
+   "Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50)."
+  ],
+  "fontesCampo": {
+   "medidas": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "capa": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "capote": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "tripa": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "forca": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "corpo": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "notas": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "tempo": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "regiao": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ],
+   "preco": [
+    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+   ]
+  },
+  "fontes": [
+   "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001"
+  ]
+ }
+]

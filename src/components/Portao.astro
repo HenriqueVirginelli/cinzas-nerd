@@ -1,0 +1,52 @@
+---
+import Prancha from './Prancha.astro';
+---
+<main class="portao-tela" aria-labelledby="portao-titulo">
+  <div class="portao-in">
+    <p class="portao-marca">Cinzas Nerd</p>
+    <div class="portao-prancha" aria-hidden="true"><Prancha mm={140} bitola={50} tipo="robusto" capa="Nicarágua" sombra /></div>
+    <div data-pergunta>
+      <h1 id="portao-titulo">Antes de entrar</h1>
+      <p>Este site fala de charutos, produto de tabaco. A lei brasileira proíbe a venda para menores de 18 anos, e o conteúdo aqui é só para adultos. Não guardamos sua resposta depois que você fecha o navegador.</p>
+      <div class="portao-botoes">
+        <button class="btn" type="button" data-sim>Tenho 18 anos ou mais</button>
+        <button class="btn sec" type="button" data-nao>Sou menor de 18</button>
+      </div>
+    </div>
+    <div data-menor hidden>
+      <h1 tabindex="-1">Combinado</h1>
+      <p>Volte quando fizer 18. Enquanto isso, um bom livro também queima devagar.</p>
+    </div>
+  </div>
+</main>
+
+<style>
+  .portao-tela { display: none; }
+  :global(html.portao) .portao-tela { display: grid; min-height: 100vh; min-height: 100dvh; place-items: center; padding: var(--e5) var(--margem); background: var(--papel); }
+  .portao-in { width: 100%; max-width: 30rem; display: grid; gap: var(--e5); }
+  .portao-marca { font: 600 1.625rem/1 var(--f-titulo); }
+  .portao-in h1 { font-size: var(--t-h2); margin-bottom: var(--e3); }
+  .portao-botoes { display: grid; gap: var(--e3); margin-top: var(--e5); }
+  .portao-prancha { opacity: 0.9; }
+</style>
+
+<script>
+  function ligar() {
+    const tela = document.querySelector('.portao-tela');
+    if (!tela) return;
+    const sim = tela.querySelector<HTMLButtonElement>('[data-sim]');
+    const nao = tela.querySelector<HTMLButtonElement>('[data-nao]');
+    const pergunta = tela.querySelector<HTMLElement>('[data-pergunta]');
+    const menor = tela.querySelector<HTMLElement>('[data-menor]');
+    sim?.addEventListener('click', () => {
+      try { sessionStorage.setItem('cn18', 'sim'); } catch (e) {}
+      document.documentElement.classList.remove('portao');
+      document.getElementById('conteudo')?.focus({ preventScroll: true });
+    });
+    nao?.addEventListener('click', () => {
+      if (pergunta && menor) { pergunta.hidden = true; menor.hidden = false; menor.querySelector('h1')?.focus(); }
+    });
+    if (document.documentElement.classList.contains('portao')) sim?.focus({ preventScroll: true });
+  }
+  document.addEventListener('astro:page-load', ligar);
+</script>

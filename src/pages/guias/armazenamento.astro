@@ -1,0 +1,71 @@
+---
+import Guia from '../../layouts/Guia.astro';
+const secoes = [
+  { id: 'por-que', t: 'Por que charuto precisa de umidade' }, { id: 'numeros', t: 'Os números' }, { id: 'tipos', t: 'Tipos de umidor' },
+  { id: 'temperar', t: 'Como temperar um umidor novo' }, { id: 'umidificar', t: 'Umidificação' }, { id: 'higrometro', t: 'Higrômetro e o teste do sal' },
+  { id: 'problemas', t: 'Problemas comuns' }, { id: 'brasil', t: 'Clima brasileiro' },
+];
+---
+<Guia titulo="Guia de armazenamento" descricao="Umidade, temperatura, umidor e o que fazer quando algo dá errado." secoes={secoes}>
+  <h2 id="por-que">Por que charuto precisa de umidade</h2>
+  <p>A folha de tabaco continua trocando água com o ar depois de enrolada. Seca demais, ela racha, queima rápido e amarga. Úmida demais, não puxa, apaga e pode mofar. O umidor existe para manter essa troca estável.</p>
+
+  <h2 id="numeros">Os números</h2>
+  <div class="quadro">
+    <p><strong>Umidade relativa:</strong> de 65% a 70% é a faixa mais citada. Há quem prefira 62% a 65% para charutos fortes e grossos, que queimam melhor um pouco mais secos.</p>
+    <p><strong>Temperatura:</strong> entre 16 °C e 21 °C. Acima de uns 24 °C, e com umidade alta, aumenta o risco de mofo e de ovos do besouro do tabaco eclodirem.</p>
+  </div>
+  <p>A velha regra 70/70 (70% de umidade a 70 °F, uns 21 °C) é um bom ponto de partida, não um mandamento.</p>
+
+  <h2 id="tipos">Tipos de umidor</h2>
+  <ul>
+    <li><strong>Caixa de cedro.</strong> A clássica. Bonita, mas a vedação de muitas caixas baratas é ruim.</li>
+    <li><strong>Tupperdor.</strong> Um pote plástico hermético com um regulador de umidade. Barato e veda melhor do que muita caixa cara.</li>
+    <li><strong>Armário ou adega climatizada.</strong> Para quem tem dezenas de charutos e mora num lugar quente.</li>
+  </ul>
+  <p>O cedro usado em umidores é o chamado cedro espanhol (<em>Cedrela odorata</em>). Ele segura umidade, resiste a fungos e deixa um aroma que combina com tabaco.</p>
+
+  <h2 id="temperar">Como temperar um umidor novo</h2>
+  <ol>
+    <li>Passe um pano levemente úmido com água destilada nas paredes de madeira. Úmido, não molhado.</li>
+    <li>Coloque o umidificador já carregado e um copinho com água destilada dentro.</li>
+    <li>Feche e espere de dois a três dias, conferindo o higrômetro.</li>
+    <li>Quando a umidade estabilizar na faixa certa, tire o copinho e coloque os charutos.</li>
+  </ol>
+  <p>Pular essa etapa faz a madeira seca roubar a umidade dos charutos.</p>
+
+  <h2 id="umidificar">Umidificação</h2>
+  <ul>
+    <li><strong>Espuma ou esponja:</strong> barata, exige atenção e água destilada.</li>
+    <li><strong>Cristais de gel:</strong> soltam umidade devagar. Recarregue com solução própria ou água destilada.</li>
+    <li><strong>Pacotes de duas vias:</strong> soltam ou absorvem umidade até um valor fixo (62%, 65%, 69%). O jeito mais fácil de acertar.</li>
+  </ul>
+  <p>Use sempre água destilada. Água de torneira deixa minerais e pode criar fungo.</p>
+
+  <h2 id="higrometro">Higrômetro e o teste do sal</h2>
+  <p>Higrômetros analógicos baratos erram bastante. Para conferir qualquer um:</p>
+  <ol>
+    <li>Coloque uma colher de sal de cozinha numa tampinha e pingue água até virar uma pasta úmida, sem poça.</li>
+    <li>Ponha a tampinha e o higrômetro num saco plástico bem fechado.</li>
+    <li>Espere de 8 a 12 horas. O ar dentro do saco fica perto de 75% de umidade.</li>
+    <li>A diferença entre o que o aparelho mostra e 75% é o erro dele. Desconte ou ajuste.</li>
+  </ol>
+
+  <h2 id="problemas">Problemas comuns</h2>
+  <h3>Mofo ou bloom?</h3>
+  <p><strong>Mofo</strong> é felpudo, cresce em pontos, pode ser azul, verde ou branco e entra no pé do charuto. Separe o charuto, limpe o umidor e baixe a umidade. <strong>Bloom</strong> (ou plume) é um pó fino, cristalino e uniforme, que sai com um sopro ou um pincel macio sem deixar mancha.</p>
+  <h3>Besouro do tabaco</h3>
+  <p>Furinhos redondos na capa e pó no fundo da caixa são o sinal. Os ovos podem vir no próprio tabaco e eclodem com calor e umidade altos. Tire os charutos afetados. Para salvar os outros, o método mais usado é congelar: sacos herméticos, alguns dias no congelador, depois um dia na geladeira antes de voltar ao umidor, para não condensar água.</p>
+  <h3>Charuto seco</h3>
+  <p>Não molhe nem jogue direto num umidor úmido: a capa racha. Reidrate aos poucos, subindo a umidade ao longo de uma ou duas semanas.</p>
+  <h3>Charuto úmido demais</h3>
+  <p>Tiragem pesada, apaga sozinho, cinza mole. Deixe alguns dias num ambiente um pouco mais seco, ainda fechado.</p>
+
+  <h2 id="brasil">Clima brasileiro</h2>
+  <p>No litoral, no verão, a umidade do ar muitas vezes passa dos 70% e a temperatura passa dos 25 °C. O problema aí é calor e excesso de umidade, não secura: pacotes de duas vias que também absorvem ajudam, e o umidor deve ficar no lugar mais fresco da casa. No cerrado, no inverno seco, a umidade relativa cai muito e o umidificador vai trabalhar dobrado: confira toda semana.</p>
+
+  <Fragment slot="fontes">
+    <h2>Fontes</h2>
+    <p>As faixas de umidade e temperatura, o teste do sal e o método de congelamento estão em revisão de fontes. Veja a lista em <a href="/fontes">Fontes e "a verificar"</a>.</p>
+  </Fragment>
+</Guia>

@@ -1,0 +1,27 @@
+---
+import Prancha from './Prancha.astro';
+import { forma, tomCapa, virgula, type Charuto } from '../lib';
+interface Props { c: Charuto }
+const { c } = Astro.props;
+---
+<article class="cartao" data-id={c.id} data-pais={c.paisSlug} data-forca={c.forca ?? 'sem'} data-tipo={c.tipo} data-faixa={c.preco?.faixa ?? 'sem'} data-nivel={c.nivel ?? 'sem'} data-ocasioes={c.ocasioes.join('|')} data-marca={c.marca} data-nota={c.notaCinzas ?? -1} data-mm={c.comprimentoMm} data-bitola={c.bitola} data-preco={c.preco?.valor ?? 99999} data-forca-i={c.forcaIndice ?? 0}>
+  <a href={`/charutos/${c.id}`} class="cartao-link">
+    <Prancha mm={c.comprimentoMm} bitola={c.bitola} forma={forma(c)} tom={tomCapa(c.capa)} nome={`pr-${c.id}`} />
+    <div class="cartao-cab">
+      <h3><span class="cartao-marca">{c.marca}</span> {c.vitola}</h3>
+      <span class="cartao-nota" aria-label={c.notaCinzas ? `Nota Cinzas ${virgula(c.notaCinzas)}` : 'Sem Nota Cinzas'}>{c.notaCinzas ? virgula(c.notaCinzas) : '–'}</span>
+    </div>
+    <p class="cartao-meta">{c.pais}, {c.tipo === 'outro' ? c.vitolaDescricao : c.tipo}, {c.forca ? `força ${c.forca}` : 'força a verificar'}</p>
+  </a>
+</article>
+
+<style>
+  .cartao { background: var(--folha); border: 2px solid var(--tinta); }
+  .cartao-link { display: grid; gap: var(--e2); padding: var(--e3) var(--e4) var(--e4); color: inherit; text-decoration: none; min-height: 100%; }
+  .cartao-link:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+  .cartao-cab { display: flex; align-items: baseline; justify-content: space-between; gap: var(--e3); }
+  .cartao h3 { font-size: var(--t-h5); line-height: 1.15; }
+  .cartao-marca { display: block; font-weight: 500; font-size: var(--t-1); color: var(--tinta-2); }
+  .cartao-nota { font: 600 var(--t-h4)/1 var(--f-titulo); }
+  .cartao-meta { font-size: var(--t-2); color: var(--tinta-2); }
+</style>

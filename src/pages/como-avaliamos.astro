@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { todos } from '../lib';
+const pesos = [
+  { k: 'Construção', p: 25, d: 'Enrolamento, firmeza, tiragem e ausência de pontos moles.' },
+  { k: 'Queima', p: 25, d: 'Linha de queima reta, cinza firme e quantos retoques precisou.' },
+  { k: 'Complexidade', p: 30, d: 'Quantas notas distintas aparecem e se o charuto muda entre os terços.' },
+  { k: 'Custo-benefício', p: 20, d: 'Os três critérios acima comparados com o preço de referência, dentro da mesma faixa.' },
+];
+const comNota = todos.filter((c) => c.notaCinzas).length;
+---
+<Base titulo="Como avaliamos" descricao="O método da Nota Cinzas: critérios, pesos, fontes e limites.">
+  <article class="pagina texto ca">
+    <h1>Como avaliamos</h1>
+    <p class="lead"><strong>Ninguém daqui fumou estes charutos para escrever as notas.</strong> A Nota Cinzas é uma síntese, declarada, do que avaliações publicadas dizem, mais um cálculo nosso de custo-benefício. Quando a gente provar algum, a ficha ganha um aviso dizendo isso.</p>
+    <h2>Os quatro critérios</h2>
+    <div class="pesos">
+      {pesos.map((p) => (
+        <div class="peso"><div class="peso-l"><span class="rotulo">{p.k}</span><span class="rotulo">{p.p}%</span></div><div class="peso-b"><i style={`width:${p.p * 3}%`}></i></div><p class="secundario">{p.d}</p></div>
+      ))}
+    </div>
+    <h2>As regras</h2>
+    <ul>
+      <li>Escala de 0 a 10, em meio ponto. A nota final é a média ponderada, com uma casa decimal.</li>
+      <li>Cada critério tem uma frase de justificativa e a fonte. Sem fonte, o critério fica como "sem dados" e sai da média. A ficha diz em quantos critérios a nota se baseia.</li>
+      <li>Custo-benefício é relativo à faixa de preço: um charuto de R$ 45 compete com os de até R$ 50, não com um Cohiba.</li>
+      <li>Não copiamos a pontuação das revistas. Lemos o que elas escrevem sobre tiragem, queima e sabor e traduzimos para a nossa escala.</li>
+    </ul>
+    <h2>Âncoras</h2>
+    <ul>
+      <li><strong>9 a 10:</strong> referência da categoria.</li>
+      <li><strong>7 a 8,5:</strong> muito bom, sem falha relevante citada.</li>
+      <li><strong>5 a 6,5:</strong> correto, com uma falha citada.</li>
+      <li><strong>Abaixo de 5:</strong> problema recorrente citado por mais de uma fonte.</li>
+    </ul>
+    <h2>Limites</h2>
+    <p>Hoje {comNota} dos {todos.length} charutos têm nota. Charutos brasileiros e hondurenhos têm menos avaliação especializada publicada, e isso aparece nas fichas. Lotes mudam de ano para ano: uma revisão de 2012 pode não valer para a caixa que existe hoje.</p>
+  </article>
+</Base>
+<style>
+  .ca { padding-top: var(--e6); }
+  .pesos { display: grid; gap: var(--e4); }
+  .peso { display: grid; gap: var(--e1); }
+  .peso-l { display: flex; justify-content: space-between; }
+  .peso-b { height: 14px; border: 1px solid var(--tinta); }
+  .peso-b i { display: block; height: 100%; background: var(--claro); }
+</style>

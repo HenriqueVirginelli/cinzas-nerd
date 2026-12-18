@@ -1,0 +1,78 @@
+---
+import { diametroMm, type Forma } from '../lib';
+interface Props { mm: number; bitola: number; tipo?: string; forma?: Forma; capa?: string | null; tom?: 'escura' | 'clara' | 'media'; chamadas?: boolean; sombra?: boolean; nome?: string; rotulo?: string; }
+const { mm, bitola, forma = 'parejo', tom = 'media', chamadas = false, nome, rotulo } = Astro.props;
+
+// Escala única do site: 2 px por mm. O maior charuto (160 mm) ocupa 320 px.
+const K = 2, X0 = 20, CY = 70;
+const L = mm * K, X1 = X0 + L;
+const r = Math.max(6, (bitola * 0.397 * K) / 2);
+const W = 380, H = chamadas ? 200 : 108;
+const cores = { escura: ['#4A2C1A', '#5E3A24', '#3A2213'], clara: ['#B58A55', '#C79E69', '#9A7346'], media: ['#8C5A35', '#A06A40', '#6E4428'] }[tom];
+const bico = forma === 'torpedo' || forma === 'perfecto' ? 50 : forma === 'cunha' ? 22 : 0;
+const pe = forma === 'perfecto' ? 22 : 0;
+const top = CY - r, bot = CY + r;
+let d: string;
+if (forma === 'parejo') {
+  const cap = r * 0.9;
+  d = `M${X0} ${top} H${X1 - cap} C${X1 - cap * 0.2} ${top} ${X1} ${CY - r * 0.55} ${X1} ${CY} C${X1} ${CY + r * 0.55} ${X1 - cap * 0.2} ${bot} ${X1 - cap} ${bot} H${X0} Z`;
+} else if (forma === 'cunha') {
+  d = `M${X0} ${top} H${X1 - bico} L${X1} ${CY - r * 0.25} V${CY + r * 0.25} L${X1 - bico} ${bot} H${X0} Z`;
+} else {
+  const ponta = r * 0.22;
+  const xa = X0 + pe;
+  d = `M${xa} ${top} H${X1 - bico} C${X1 - bico * 0.45} ${top} ${X1} ${CY - ponta * 2} ${X1} ${CY} C${X1} ${CY + ponta * 2} ${X1 - bico * 0.45} ${bot} ${X1 - bico} ${bot} H${xa}` + (pe ? ` C${X0 + pe * 0.4} ${bot} ${X0} ${CY + r * 0.45} ${X0} ${CY} C${X0} ${CY - r * 0.45} ${X0 + pe * 0.4} ${top} ${xa} ${top} Z` : ' Z');
+}
+const anelX = X1 - bico - Math.min(60, L * 0.2) - 14;
+const ticks = Array.from({ length: Math.floor(mm / 10) + 1 }, (_, i) => X0 + i * 10 * K);
+const veios = Array.from({ length: Math.floor(L / 46) }, (_, i) => X0 + 30 + i * 46);
+const idc = `cl-${mm}-${bitola}-${forma}-${Math.random().toString(36).slice(2, 8)}`;
+const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola ${bitola}, cerca de ${diametroMm(bitola).toLocaleString('pt-BR')} mm de diâmetro.`;
+---
+<svg class="prancha" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={descricao} transition:name={nome}>
+  <defs><clipPath id={idc}><path d={d} /></clipPath></defs>
+  <g class="regua" stroke="currentColor" stroke-width="1">
+    <path d={`M${X0} 22 H${X1}`} />
+    {ticks.map((x, i) => <path d={`M${x} 22 v${i % 5 === 0 ? 7 : 4}`} />)}
+  </g>
+  <text x={X0} y="14" class="pr-t">0</text>
+  <text x={X1} y="14" class="pr-t" text-anchor="end">{mm} mm</text>
+  <ellipse cx={X0 + L / 2} cy={bot + 10} rx={L / 2} ry="3" fill="currentColor" opacity="0.12" />
+  <path d={d} fill={cores[0]} />
+  <g clip-path={`url(#${idc})`}>
+    <rect x={X0} y={top} width={L} height={r * 0.62} fill={cores[1]} />
+    {veios.map((x) => <path d={`M${x} ${top} l${r * 1.1} ${r * 2}`} stroke={cores[2]} stroke-width="1.1" fill="none" />)}
+    <rect x={anelX} y={top - 2} width="16" height={r * 2 + 4} fill="#F4F4E8" />
+    <rect x={anelX} y={top - 2} width="16" height={r * 2 + 4} fill="none" stroke="#1E2B20" stroke-width="1.5" />
+    <path d={`M${anelX + 3} ${top} V${bot} M${anelX + 13} ${top} V${bot}`} stroke="#1E2B20" stroke-width="0.8" />
+  </g>
+  {pe === 0 && <ellipse cx={X0} cy={CY} rx="4" ry={r} fill={cores[2]} />}
+  <g class="cota" stroke="currentColor" stroke-width="1">
+    <path d={`M${X1 + 14} ${top} v${r * 2} M${X1 + 10} ${top} h8 M${X1 + 10} ${bot} h8`} />
+  </g>
+  {chamadas ? (
+    <g class="chamadas" stroke="currentColor" stroke-width="1" fill="none">
+      <path d={`M${X0 + L * 0.28} ${bot - 2} V${bot + 34} H${X0 + 6}`} />
+      <path d={`M${X0 + 2} ${CY + r * 0.4} V${bot + 84} H${X0 + 18}`} />
+      <path d={`M${X0 + L * 0.5} ${CY} V${bot + 58} H${X0 + L * 0.5 - 14}`} />
+      <path d={`M${anelX + 8} ${bot + 2} V${bot + 34} H${anelX + 26}`} />
+    </g>
+  ) : null}
+  {chamadas ? (
+    <g class="pr-t">
+      <text x={X0 + 6} y={bot + 30}>capa</text>
+      <text x={X0 + L * 0.5 - 14} y={bot + 54} text-anchor="end">capote, sob a capa</text>
+      <text x={X0 + 22} y={bot + 88}>tripa, vista pelo pé</text>
+      <text x={anelX + 30} y={bot + 38}>anel</text>
+      <text x={X1 + 20} y={top - 8} text-anchor="end">bitola {bitola}</text>
+    </g>
+  ) : (
+    <text x={X1 + 20} y={top - 8} class="pr-t" text-anchor="end">bitola {bitola}</text>
+  )}
+</svg>
+
+<style>
+  .prancha { display: block; width: 100%; height: auto; color: var(--tinta); overflow: visible; }
+  .pr-t { font: 500 14px var(--f-titulo); fill: currentColor; }
+  text.pr-t { fill: var(--tinta); }
+</style>

@@ -1,0 +1,176 @@
+# Catálogo de charutos — Cinzas Nerd
+
+Pesquisa compilada em 2026-12-18. 27 charutos: Cuba 9, República Dominicana 5, Nicarágua 5, Honduras 4, Brasil 4.
+Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
+
+## Tabela resumo
+
+| Charuto | País | Tipo | Medidas (comprimento × bitola) | Força | Preço unitário no Brasil |
+|---|---|---|---|---|---|
+| Cohiba — Siglo (Línea 1492: nome da linha a verificar) — Siglo VI | Cuba | toro / robusto extra (vitola de galera Cañonazo) | 150 mm / 5.91" × 52 | média-forte | R$ 305,00 (unidade) |
+| Cohiba — Clásica (nome da linha a verificar) — Robustos | Cuba | robusto (vitola de galera Robusto) | 124 mm / 4.88" × 50 | média-forte | R$ 250,00 (unidade) |
+| Montecristo — linha principal ("main range", cubancigarwebsite) — No. 2 | Cuba | torpedo / pirâmide (vitola de galera Pirámide) | 156 mm / 6.14" × 52 | média-forte | R$ 190,00 (unidade) |
+| Montecristo — linha principal ("main range", cubancigarwebsite) — No. 4 | Cuba | petit corona (vitola de galera Mareva) | 129 mm / 5.08" × 42 | média-forte | R$ 180,00 (unidade) na Comprar Charutos; R$ 198,00 (R$ 178,20 à vista) na Charutos e Tabacos |
+| Romeo y Julieta — Churchills — Short Churchills | Cuba | robusto | 124 mm / 4.88" × 50 | média | ≈ R$ 171,96 por unidade (derivado da caixa com 25 a R$ 4.299,00; unidade avulsa não listada) |
+| Partagás — Serie D — Serie D No. 4 | Cuba | robusto | 124 mm / 4.88" × 50 | média | R$ 179,00 (unidade) |
+| H. Upmann — Magnum — Magnum 50 | Cuba | toro | 160 mm / 6.3" × 50 | suave-média | R$ 190,00 (unidade) |
+| Hoyo de Monterrey — Epicure — Epicure No. 2 | Cuba | robusto | 124 mm / 4.88" × 50 | média | R$ 180,00 (unidade) |
+| Bolívar — Clásica (nome da linha a verificar) — Belicosos Finos | Cuba | belicoso / figurado (vitola de galera Campana) | 140 mm / 5.5" × 52 | média-forte | ≈ R$ 180,00 por unidade (derivado da caixa com 25 a R$ 4.500,00; unidade avulsa não listada) |
+| Arturo Fuente — Hemingway — Short Story | República Dominicana | perfecto / figurado | 102 mm / 4.0" × 49 | média | a verificar |
+| Davidoff — Signature — 2000 | República Dominicana | corona | 127 mm / 5.0" × 43 | suave-média | a verificar |
+| La Flor Dominicana — Double Ligero — Chisel | República Dominicana | figurado (cabeça em cunha/chisel) | 152 mm / 6.0" × 54 | forte | a verificar |
+| Ashton — VSG (Virgin Sun Grown) — Robusto | República Dominicana | robusto | 140 mm / 5.5" × 50 | forte | a verificar |
+| La Aurora — 1495 Series — Robusto | República Dominicana | robusto | 127 mm / 5.0" × 50 | média | a verificar |
+| Padrón — 1964 Anniversary Series — Exclusivo | Nicarágua | robusto/toro curto, prensado (box-pressed) | 140 mm / 5.5" × 50 | média-forte | a verificar |
+| Oliva — Serie V Melanio — Robusto | Nicarágua | robusto | 127 mm / 5.0" × 52 | média-forte | a verificar |
+| My Father — Le Bijou 1922 — Torpedo Box Pressed | Nicarágua | torpedo prensado | 156 mm / 6.13" × 52 | forte | a verificar |
+| Joya de Nicaragua — Antaño 1970 — Gran Consul | Nicarágua | robusto gordo (bitola 60) | 121 mm / 4.75" × 60 | forte | a verificar |
+| Perdomo — Reserve 10th Anniversary Champagne — Epicure | Nicarágua | toro | 152 mm / 6.0" × 54 | suave-média | a verificar |
+| Camacho — Corojo — Robusto | Honduras | robusto | 127 mm / 5.0" × 50 | forte | a verificar |
+| Rocky Patel — Vintage 1992 — Robusto | Honduras | robusto | 140 mm / 5.5" × 50 | média | a verificar |
+| Alec Bradley — Prensado — Robusto | Honduras | robusto prensado | 127 mm / 5.0" × 50 | forte | a verificar |
+| Punch (hondurenho) — Clasico — Rothschild | Honduras | robusto curto (rothschild) | 114 mm / 4.5" × 50 | a verificar | a verificar |
+| Dona Flor — Seleção — Robusto | Brasil | robusto | 125 mm / 4.92" × ≈ 50 (loja informa diâmetro de 20 mm) | suave | R$ 45,00 (R$ 40,50 à vista/PIX), unidade |
+| Alonso Menendez (Menendez Amerino) — Alonso Menendez (clássica) — Robusto | Brasil | robusto | 127 mm / 5.0" × 50 | média | a verificar |
+| Leite & Alves — Arapiraca — Robusto | Brasil | robusto | 127 mm / 5.0" × 50 | a verificar | a verificar |
+| Dannemann — Artist Line Reserva Mata Fina — Robusto | Brasil | robusto | 121 mm / 4.76" × 50 | a verificar | a verificar |
+
+## Notas de método
+
+- **Fontes por campo.** Cada objeto do JSON traz `fontes`, que diz de que URL veio cada campo ou grupo de campos. Só entrou o que estava nas páginas lidas. Quando um dado não foi confirmado, o campo diz "a verificar".
+- **Medidas.** Para os cubanos, a vitola de galera e as medidas em mm vêm da tabela oficial da Habanos (Cañonazo 150×52, Robusto 124×50, Pirámide 156×52, Mareva 129×42) e de lojas/revistas (James Fox, Cigar Aficionado). Para os demais, as lojas e a CA dão a medida em polegadas, e o valor em mm foi convertido (1" = 25,4 mm, arredondado). Quando a fonte deu mm, as polegadas é que foram convertidas.
+- **Força.** A prioridade é a classificação da Cigar Aficionado (CA). Sem ela, vale o perfil da loja (Cigars International, James Fox, Charutos e Tabacos). Quando as fontes discordam, o caso está em `divergencias`. Mapeamento: Mild = suave, Mild-Medium = suave-média, Medium = média, Medium-Full = média-forte, Full = forte.
+- **Corpo.** Só foi preenchido quando a fonte usa explicitamente "bodied" ou "corpo". Força e corpo não foram tratados como sinônimos.
+- **Preços.** Lojas brasileiras consultadas em 2026-12-18: Comprar Charutos (comprarcharutos.com.br), para os cubanos, e Charutos e Tabacos (charutosetabacos.net). Algumas páginas vieram de cópia em cache (Romeo y Julieta: 2026-09-30; Charutos e Tabacos: 2026-12-03 a 2026-12-15). Quando a loja só vende caixa, o preço por unidade foi calculado (caixa ÷ quantidade) e está marcado como derivado. As lojas visitadas não tinham preço para a maioria dos não-cubanos: estavam esgotados ou não constavam.
+- **Ocasiões e nível são sugestões editoriais, não dados de fonte.** O nível segue esta regra: suave/suave-média = iniciante, média/média-forte = intermediário, forte = avançado. As ocasiões levam em conta força, tamanho e preço.
+- **Notas atribuídas à linha.** Distinções citadas por varejistas para a linha inteira (por exemplo "96 pts", "Top 25") podem não se referir à vitola escolhida. Nesses casos isso está dito no resumo e nas divergências.
+- **Limitações.** O orçamento de buscas de páginas (WebFetch) do ambiente se esgotou no meio da pesquisa. Por isso várias reviews especializadas (Halfwheel, ratings da CA para Oliva, Camacho, Rocky Patel, Alec Bradley e Joya) foram localizadas, mas não lidas. A Halfwheel bloqueou a leitura (robots). O site da Davidoff EUA retornou 404. Hosts como habanos.com e cigaraficionado.com não eram acessíveis por linha de comando, só pela ferramenta de busca de páginas.
+- **Substituições na lista de partida.** Nenhum charuto foi trocado. Ficou de fora o "Le Cigar ou outro brasileiro": a ficha encontrada (Cigarworld) não tinha medidas nem força, e a cota do Brasil foi fechada com 4 marcas (Dona Flor, Alonso Menendez, Leite & Alves, Dannemann). Para Alonso Menendez foi escolhido o Robusto, que tem ficha técnica. O Robusto está esgotado na loja brasileira; a referência de preço disponível é o Corona Rústico, a R$ 24.
+
+## Divergências registradas
+
+- **cohiba-siglo-vi**: Força: Cigar Aficionado = média-forte; Habanos (post de 2004) fala em 'sabor médio'; James Fox lista corpo médio.
+- **cohiba-siglo-vi**: Habanos chama de 'Cañonazo'; James Fox chama o formato de 'Robusto Extra'; CA classifica como Toro.
+- **montecristo-no-4**: A ficha da Charutos e Tabacos traz 'Comprimento 140 mm' e, na mesma página, '129 mm x 16 mm'; Habanos e cubancigarwebsite dão 129 mm x 42.
+- **montecristo-no-4**: Preço diverge entre lojas (R$ 180 vs R$ 198).
+- **romeo-y-julieta-short-churchills**: Força: rótulo da CA aparece deslocado no layout da página (lido como 'Medium'); confirmar.
+- **partagas-serie-d-no-4**: A Partagás é tradicionalmente descrita como forte; a CA marcou este lote como 'Medium'. Confirmar com ficha oficial.
+- **h-upmann-magnum-50**: Comprimento: Cigars Lover 160 mm; C.Gars Ltd 6 1/4" (~159 mm); Cigar Aficionado 6 3/8" (~162 mm).
+- **h-upmann-magnum-50**: Lançado como Edición Limitada 2005 e regular desde 2008 (C.Gars Ltd).
+- **hoyo-de-monterrey-epicure-no-2**: Força: Cigar Aficionado = média; James Fox = suave.
+- **bolivar-belicosos-finos**: Força: CA = média-forte; James Fox = encorpado/forte ('Full body').
+- **arturo-fuente-hemingway-short-story**: Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média.
+- **davidoff-signature-2000**: Tipo exato de capa (Connecticut-seed vs sun grown equatoriana) não confirmado em fonte oficial; site Davidoff EUA retornou 404.
+- **la-flor-dominicana-double-ligero-chisel**: Força: Cigars International = Full (forte); Cigar Aficionado = média-forte.
+- **ashton-vsg-robusto**: Bitola: Cigars International e Neptune Cigar = 5 1/2 x 50; Cigar Country = 5 1/2 x 52.
+- **ashton-vsg-robusto**: Review da Halfwheel bloqueada (robots) — não lida.
+- **padron-1964-anniversary-exclusivo**: Força: CA = média-forte; Cigars International (perfil da linha) = Full.
+- **oliva-serie-v-melanio-robusto**: Atribuição das distinções (96 pts, nº 1 de 2014) à vitola Robusto não confirmada — a verificar.
+- **my-father-le-bijou-1922-torpedo**: Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.
+- **my-father-le-bijou-1922-torpedo**: Comprimento: CI 6.1"; CA 6 1/8".
+- **joya-de-nicaragua-antano-1970-gran-consul**: Comprimento listado como 4.7" na CI; convertido para 4 3/4" (121 mm) — confirmar medida oficial.
+- **joya-de-nicaragua-antano-1970-gran-consul**: Capa: a mesma página menciona capa Criollo nicaraguense e, na review da equipe, semente equatoriana cultivada na Nicarágua.
+- **camacho-corojo-robusto**: Citação de 93 pts na CI descreve um belicoso, não o Robusto.
+- **alec-bradley-prensado-robusto**: Distinção de 2011 pode referir-se a outra vitola da linha — a verificar.
+- **punch-clasico-rothschild**: Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida.
+- **dona-flor-selecao-robusto**: Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'.
+- **alonso-menendez-robusto**: Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido.
+- **dannemann-artist-line-robusto**: Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50).
+
+## A verificar
+
+Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. As lacunas mais comuns são capote e tripa dos cubanos, região de cultivo, corpo, tempo de fumo, preço no Brasil dos não-cubanos e reviews dos hondurenhos e brasileiros.
+
+- **cohiba-siglo-vi**: linha, capote, tripa, corpo, tempo_fumo_min
+- **cohiba-robustos**: linha, capote, tripa, corpo, tempo_fumo_min
+- **montecristo-no-2**: regiao, capote, tripa, corpo, tempo_fumo_min
+- **montecristo-no-4**: regiao, capote, tripa, tempo_fumo_min
+- **romeo-y-julieta-short-churchills**: regiao, capote, tripa, corpo, tempo_fumo_min
+- **partagas-serie-d-no-4**: regiao, capote, tripa, corpo, tempo_fumo_min
+- **h-upmann-magnum-50**: regiao, corpo
+- **hoyo-de-monterrey-epicure-no-2**: regiao, corpo
+- **bolivar-belicosos-finos**: linha, regiao, corpo, tempo_fumo_min
+- **arturo-fuente-hemingway-short-story**: regiao, corpo, tempo_fumo_min, faixa_preco_brl
+- **davidoff-signature-2000**: regiao, corpo, tempo_fumo_min, faixa_preco_brl
+- **la-flor-dominicana-double-ligero-chisel**: regiao, corpo, tempo_fumo_min, faixa_preco_brl
+- **ashton-vsg-robusto**: regiao, corpo, faixa_preco_brl
+- **la-aurora-1495-robusto**: regiao, tempo_fumo_min, faixa_preco_brl
+- **padron-1964-anniversary-exclusivo**: regiao, corpo, tempo_fumo_min, faixa_preco_brl
+- **oliva-serie-v-melanio-robusto**: regiao, tempo_fumo_min, faixa_preco_brl
+- **my-father-le-bijou-1922-torpedo**: regiao, tempo_fumo_min, faixa_preco_brl
+- **joya-de-nicaragua-antano-1970-gran-consul**: regiao, capote, tempo_fumo_min, faixa_preco_brl
+- **perdomo-reserve-10th-anniversary-champagne-epicure**: regiao, tempo_fumo_min, faixa_preco_brl, resumo_avaliacoes
+- **camacho-corojo-robusto**: corpo, tempo_fumo_min, faixa_preco_brl, resumo_avaliacoes
+- **rocky-patel-vintage-1992-robusto**: regiao, capote, tempo_fumo_min, faixa_preco_brl, resumo_avaliacoes
+- **alec-bradley-prensado-robusto**: corpo, tempo_fumo_min, faixa_preco_brl, resumo_avaliacoes
+- **punch-clasico-rothschild**: regiao, forca, corpo, tempo_fumo_min, faixa_preco_brl, resumo_avaliacoes
+- **dona-flor-selecao-robusto**: capa, capote, tripa, corpo, tempo_fumo_min, resumo_avaliacoes
+- **alonso-menendez-robusto**: capote, tripa, corpo, faixa_preco_brl, resumo_avaliacoes
+- **leite-alves-arapiraca-robusto**: regiao, forca, corpo, tempo_fumo_min, faixa_preco_brl, resumo_avaliacoes
+- **dannemann-artist-line-robusto**: capa, capote, tripa, forca, corpo, tempo_fumo_min, faixa_preco_brl, nivel, resumo_avaliacoes
+
+## Lista de fontes
+
+- https://cigarcountry.com/ashton-vsg-robusto-review
+- https://comprarcharutos.com.br/index.php/charuto-cubano-bolivar.html
+- https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html
+- https://comprarcharutos.com.br/index.php/charuto-cubano-h-upmann.html
+- https://comprarcharutos.com.br/index.php/charuto-cubano-hoyo-de-monterrey.html
+- https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html
+- https://comprarcharutos.com.br/index.php/charuto-cubano-partagas.html
+- https://comprarcharutos.com.br/index.php/charuto-cubano-romeo-y-julieta.html
+- https://cubancigarwebsite.com/brand/montecristo
+- https://habanos.com/en/tag/siglo-vi-en
+- https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino
+- https://jamesfox.ie/products/cohiba-siglo-vi
+- https://jamesfox.ie/products/hoyo-de-monterrey-epicure-no-2
+- https://jamesfox.ie/products/montecristo-no-2
+- https://neptunecigar.com/cigars/ashton-vsg-robusto
+- https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50
+- https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/
+- https://www.casadelpuro.de/en/alonso-menendez-robusto.html
+- https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2
+- https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade
+- https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade
+- https://www.charutosetabacos.net/charutos/nacionais/alonso-menendez
+- https://www.charutosetabacos.net/charutos/nacionais/dona-flor
+- https://www.charutosetabacos.net/charutos/outros-paises/arturo-fuente
+- https://www.charutosetabacos.net/charutos/outros-paises/davidoff
+- https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel
+- https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto
+- https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona
+- https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto
+- https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill
+- https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto
+- https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed
+- https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo
+- https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto
+- https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel
+- https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto
+- https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado
+- https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi
+- https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto
+- https://www.cigaraficionado.com/ratings/24516/name/camacho-corojo-robusto-robusto
+- https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado
+- https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story
+- https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000
+- https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado
+- https://www.cigaraficionado.com/top25cigar/romeo-y-julieta-short-churchill-2017
+- https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html
+- https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab
+- https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab
+- https://www.cigarslover.com/h-upmann-magnum-50/
+- https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001
+- https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537
+- https://www.habanos.com/en/principal-shapes-sizes/

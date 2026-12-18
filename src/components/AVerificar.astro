@@ -1,0 +1,5 @@
+---
+interface Props { campo?: string }
+const { campo } = Astro.props;
+---
+<button type="button" class="av" popovertarget="av-pop" aria-label={campo ? `${campo}: a verificar. Toque para saber o que significa` : 'A verificar. Toque para saber o que significa'}>a verificar</button>

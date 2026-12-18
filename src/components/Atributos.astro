@@ -1,0 +1,41 @@
+---
+import { CRITERIOS, virgula, type Charuto } from '../lib';
+interface Props { c: Charuto; detalhes?: boolean }
+const { c, detalhes = false } = Astro.props;
+const linhas = Object.entries(CRITERIOS).map(([k, nome]) => ({ k, nome, a: (c.avaliacao as any)[k] as null | { nota: number; justificativa: string; fonte: string | null } }));
+const fonteNome = (u: string) => new URL(u).hostname.replace(/^www\.|^origin\./, '');
+---
+<div class="atributos">
+  {linhas.map(({ nome, a }) => (
+    <div class="attr">
+      <div class="attr-linha">
+        <span class="attr-nome">{nome}</span>
+        {a ? (
+          <span class="seg" role="img" aria-label={`${nome}: ${virgula(a.nota)} de 10`}>
+            {Array.from({ length: 10 }, (_, i) => <i class={a.nota >= i + 1 ? 'c' : a.nota > i ? 'm' : ''} style={`--i:${i}`}></i>)}
+          </span>
+        ) : <span class="attr-sem">sem dados</span>}
+        <span class="attr-n">{a ? virgula(a.nota) : '–'}</span>
+      </div>
+      {detalhes && a && <p class="attr-j">{a.justificativa}{a.fonte && <> <a href={a.fonte} rel="noopener noreferrer">Fonte: {fonteNome(a.fonte)}</a></>}{!a.fonte && ' Cálculo nosso, sobre o preço de referência.'}</p>}
+      {detalhes && !a && <p class="attr-j">Não achamos uma revisão que fale disso. O critério fica fora da média.</p>}
+    </div>
+  ))}
+</div>
+
+<style>
+  .atributos { display: grid; gap: var(--e3); }
+  .attr-linha { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) 2.2rem; align-items: center; gap: var(--e3); }
+  .attr-nome { font: 500 var(--t-1)/1.2 var(--f-titulo); }
+  .attr-n { font: 600 1.125rem/1 var(--f-titulo); text-align: right; }
+  .attr-sem { font-size: var(--t-2); color: var(--tinta-2); }
+  .attr-j { font-size: var(--t-2); color: var(--tinta-2); margin: var(--e1) 0 0; }
+  .seg { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; }
+  .seg i { height: 14px; border: 1px solid var(--tinta); background: transparent; }
+  .seg i.c { background: var(--claro); }
+  .seg i.m { background: linear-gradient(90deg, var(--claro) 50%, transparent 50%); }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js-anima) .seg i.c, :global(.js-anima) .seg i.m { opacity: 0; }
+    :global(.js-anima) .visto .seg i.c, :global(.js-anima) .visto .seg i.m { opacity: 1; transition: opacity var(--m150) var(--ease-out); transition-delay: calc(var(--i) * 30ms); }
+  }
+</style>

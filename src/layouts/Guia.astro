@@ -1,0 +1,27 @@
+---
+import Base from './Base.astro';
+interface Props { titulo: string; descricao: string; secoes: { id: string; t: string }[] }
+const { titulo, descricao, secoes } = Astro.props;
+---
+<Base titulo={titulo} descricao={descricao}>
+  <article class="pagina guia">
+    <header class="guia-cab">
+      <h1>{titulo}</h1>
+      <p class="secundario texto">{descricao}</p>
+      <nav class="guia-ind" aria-label="Nesta página"><ol>{secoes.map((s) => <li><a href={`#${s.id}`}>{s.t}</a></li>)}</ol></nav>
+    </header>
+    <div class="texto guia-corpo"><slot /></div>
+    <aside class="guia-fontes"><slot name="fontes" /></aside>
+  </article>
+</Base>
+<style>
+  .guia { display: grid; gap: var(--e5); padding-top: var(--e6); }
+  .guia-cab { display: grid; gap: var(--e4); }
+  .guia-ind ol { margin: 0; padding-left: 1.4em; display: grid; gap: 0; columns: 1; }
+  .guia-ind a { display: inline-flex; min-height: 40px; align-items: center; }
+  @media (min-width: 768px) { .guia-ind ol { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--e6); } }
+  .guia-corpo :global(.quadro) { border: 2px solid var(--tinta); background: var(--folha); padding: var(--e4); }
+  .guia-corpo :global(h2) { scroll-margin-top: var(--e5); }
+  .guia-fontes { border-top: 2px solid var(--tinta); padding-top: var(--e4); font-size: var(--t-2); max-width: 46rem; }
+  .guia-fontes :global(li) { overflow-wrap: anywhere; }
+</style>

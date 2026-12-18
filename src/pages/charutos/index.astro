@@ -1,0 +1,223 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cartao from '../../components/Cartao.astro';
+import { todos, PAISES, FORCAS, TIPOS, FAIXAS } from '../../lib';
+
+const usados = (f: (c: (typeof todos)[number]) => string | null) => new Set(todos.map(f).filter(Boolean));
+const tipos = [...usados((c) => c.tipo)];
+const ocasioes = [...new Set(todos.flatMap((c) => c.ocasioes))].filter((o) => todos.filter((c) => c.ocasioes.includes(o)).length >= 3).sort();
+const marcas = [...usados((c) => c.marca)].sort();
+const grupos = [
+  { id: 'origem', nome: 'Origem', campo: 'pais', op: PAISES.map((p) => ({ v: p.slug, t: p.nome })) },
+  { id: 'forca', nome: 'Força', campo: 'forca', op: FORCAS.map((f) => ({ v: f, t: f })) },
+  { id: 'tipo', nome: 'Formato', campo: 'tipo', op: Object.entries(TIPOS).filter(([k]) => tipos.includes(k)).map(([v, t]) => ({ v, t })) },
+  { id: 'ocasiao', nome: 'Ocasião', campo: 'ocasioes', op: ocasioes.map((o) => ({ v: o, t: o })) },
+  { id: 'preco', nome: 'Preço de referência', campo: 'faixa', op: Object.entries(FAIXAS).map(([v, t]) => ({ v, t })) },
+  { id: 'nivel', nome: 'Nível', campo: 'nivel', op: ['iniciante', 'intermediário', 'avançado'].map((v) => ({ v, t: v })) },
+];
+---
+<Base titulo="Charutos" descricao={`Catálogo de ${todos.length} charutos com filtros por origem, força, formato, ocasião, preço e nível.`}>
+  <div class="pagina cat">
+    <header class="cat-cab">
+      <h1>Charutos</h1>
+      <p class="secundario">Todos desenhados na mesma escala: o tamanho na tela é o tamanho relativo de verdade.</p>
+    </header>
+
+    <div class="cat-barra">
+      <button class="btn sec" type="button" data-abrir aria-controls="filtros" aria-expanded="false">Filtrar <span data-qtd-filtros></span></button>
+      <label class="ordem">
+        <span class="rotulo">Ordenar por</span>
+        <select id="ordem">
+          <option value="nota">Nota Cinzas</option>
+          <option value="forca">Força</option>
+          <option value="mm">Comprimento</option>
+          <option value="bitola">Bitola</option>
+          <option value="preco">Preço de referência</option>
+          <option value="marca">Marca</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="cat-corpo">
+      <aside id="filtros" class="filtros" aria-label="Filtros">
+        <div class="filtros-cab">
+          <h2>Filtros</h2>
+          <button class="btn sec fechar" type="button" data-fechar>Ver charutos</button>
+        </div>
+        <label class="marca-f">
+          <span class="rotulo">Marca</span>
+          <select id="marca"><option value="">Todas as marcas</option>{marcas.map((m) => <option value={m}>{m}</option>)}</select>
+        </label>
+        {grupos.map((g) => (
+          <fieldset class="grupo" data-grupo={g.id} data-campo={g.campo}>
+            <legend class="rotulo">{g.nome}</legend>
+            <div class="chips">
+              {g.op.map((o) => <button type="button" class="chip" aria-pressed="false" data-v={o.v}>{o.t}</button>)}
+            </div>
+          </fieldset>
+        ))}
+        <button class="limpar" type="button" data-limpar>Limpar filtros</button>
+      </aside>
+
+      <section class="resultado" aria-labelledby="contagem">
+        <h2 class="sr">Resultado</h2>
+        <p id="contagem" class="contagem" aria-live="polite"><span data-n>{todos.length}</span> charutos</p>
+        <div class="grade" data-grade>
+          {todos.map((c) => <Cartao c={c} />)}
+        </div>
+        <div class="vazio" data-vazio hidden>
+          <h2>Nenhum charuto com esses filtros</h2>
+          <p data-dica></p>
+          <button class="btn" type="button" data-limpar>Limpar filtros</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .cat-cab { padding-block: var(--e6) var(--e4); display: grid; gap: var(--e2); }
+  .cat-barra { display: flex; flex-wrap: wrap; gap: var(--e3); align-items: end; justify-content: space-between; padding-bottom: var(--e4); border-bottom: 2px solid var(--tinta); }
+  .ordem { display: grid; gap: var(--e1); }
+  select { font: 400 var(--t-1)/1.2 var(--f-texto); min-height: 44px; padding: 0 var(--e3); background: var(--folha); color: var(--tinta); border: 1.5px solid var(--tinta); border-radius: 2px; }
+  .cat-corpo { display: grid; gap: var(--e5); padding-top: var(--e4); }
+  .filtros { display: grid; gap: var(--e4); align-content: start; }
+  .filtros h2 { font-size: var(--t-h4); }
+  .filtros-cab { display: flex; justify-content: space-between; align-items: center; gap: var(--e3); }
+  .marca-f { display: grid; gap: var(--e1); }
+  .grupo { border: 0; padding: 0; margin: 0; display: grid; gap: var(--e2); }
+  .chips { display: flex; flex-wrap: wrap; gap: var(--e2); }
+  .chip { min-height: 44px; padding: 0 var(--e3); font: 500 1.0625rem/1 var(--f-titulo); background: transparent; color: var(--tinta); border: 1.5px solid var(--tinta); border-radius: 2px; cursor: pointer; transition: background-color var(--m150) var(--ease-out), color var(--m150) var(--ease-out); }
+  .chip[aria-pressed='true'] { background: var(--tinta); color: var(--folha); }
+  .chip[aria-pressed='true']::before { content: '✓ '; }
+  .chip:hover { border-width: 2px; }
+  .chip[disabled] { opacity: 0.4; cursor: not-allowed; }
+  .limpar { justify-self: start; min-height: 44px; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; font: inherit; cursor: pointer; }
+  .contagem { font: 500 var(--t-h5)/1 var(--f-titulo); margin-bottom: var(--e4); }
+  .grade { display: grid; gap: var(--e4); grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 640px) { .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .vazio { display: grid; gap: var(--e3); justify-items: start; padding: var(--e5); border: 2px dashed var(--tinta); }
+  .fechar { display: none; }
+  @media (max-width: 1023.98px) {
+    .filtros { position: fixed; inset: auto 0 0 0; z-index: 40; max-height: 85dvh; overflow-y: auto; background: var(--folha); border-top: 2px solid var(--tinta); padding: var(--e4) var(--margem) var(--e6); transform: translateY(100%); visibility: hidden; transition: transform var(--m200) var(--ease-out), visibility 0s linear var(--m200); }
+    .filtros.aberto { transform: none; visibility: visible; transition: transform var(--m200) var(--ease-out); }
+    .fechar { display: inline-flex; }
+  }
+  @media (min-width: 1024px) {
+    [data-abrir] { display: none; }
+    .cat-corpo { grid-template-columns: 18rem minmax(0, 1fr); gap: var(--e6); }
+    .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1200px) { .grade { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (prefers-reduced-motion: reduce) { .filtros, .filtros.aberto, .chip { transition: none; } }
+</style>
+
+<script>
+  type Estado = Record<string, Set<string>>;
+  function iniciar() {
+    const raiz = document.querySelector('.cat');
+    if (!raiz) return;
+    const grade = raiz.querySelector<HTMLElement>('[data-grade]')!;
+    const cartoes = [...grade.querySelectorAll<HTMLElement>('.cartao')];
+    const grupos = [...raiz.querySelectorAll<HTMLFieldSetElement>('.grupo')];
+    const marca = raiz.querySelector<HTMLSelectElement>('#marca')!;
+    const ordem = raiz.querySelector<HTMLSelectElement>('#ordem')!;
+    const nEl = raiz.querySelector('[data-n]')!;
+    const vazio = raiz.querySelector<HTMLElement>('[data-vazio]')!;
+    const dica = raiz.querySelector('[data-dica]')!;
+    const painel = raiz.querySelector<HTMLElement>('#filtros')!;
+    const abrir = raiz.querySelector<HTMLButtonElement>('[data-abrir]')!;
+    const qtd = raiz.querySelector('[data-qtd-filtros]')!;
+    const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const estado: Estado = Object.fromEntries(grupos.map((g) => [g.dataset.grupo!, new Set<string>()]));
+    const campo = Object.fromEntries(grupos.map((g) => [g.dataset.grupo!, g.dataset.campo!]));
+
+    const lerURL = () => {
+      const q = new URLSearchParams(location.search);
+      for (const g of Object.keys(estado)) estado[g] = new Set((q.get(g) ?? '').split(',').filter(Boolean));
+      marca.value = q.get('marca') ?? '';
+      ordem.value = q.get('ordem') ?? 'nota';
+    };
+    const gravarURL = () => {
+      const q = new URLSearchParams();
+      for (const [g, s] of Object.entries(estado)) if (s.size) q.set(g, [...s].join(','));
+      if (marca.value) q.set('marca', marca.value);
+      if (ordem.value !== 'nota') q.set('ordem', ordem.value);
+      const s = q.toString();
+      history.replaceState(history.state, '', s ? `?${s}` : location.pathname);
+    };
+    const valores = (el: HTMLElement, c: string) => (c === 'ocasioes' ? el.dataset.ocasioes!.split('|') : [el.dataset[c]!]);
+    const passa = (el: HTMLElement, ignorar?: string) => {
+      if (marca.value && el.dataset.marca !== marca.value) return false;
+      for (const [g, s] of Object.entries(estado)) {
+        if (g === ignorar || !s.size) continue;
+        if (!valores(el, campo[g]).some((v) => s.has(v))) return false;
+      }
+      return true;
+    };
+    const chave: Record<string, (e: HTMLElement) => number | string> = {
+      nota: (e) => -Number(e.dataset.nota), forca: (e) => -Number(e.dataset.forcaI), mm: (e) => -Number(e.dataset.mm), bitola: (e) => -Number(e.dataset.bitola), preco: (e) => Number(e.dataset.preco), marca: (e) => e.dataset.marca!,
+    };
+
+    const aplicar = (animar = true) => {
+      const antes = new Map(cartoes.map((c) => [c, c.getBoundingClientRect()]));
+      const k = chave[ordem.value] ?? chave.nota;
+      const ordenados = [...cartoes].sort((a, b) => { const x = k(a), y = k(b); return x < y ? -1 : x > y ? 1 : 0; });
+      ordenados.forEach((c) => grade.appendChild(c));
+      let n = 0;
+      for (const c of cartoes) { const ok = passa(c); c.hidden = !ok; if (ok) n++; }
+      nEl.textContent = String(n);
+      raiz.querySelector('.contagem')!.lastChild!.textContent = n === 1 ? ' charuto' : ' charutos';
+      vazio.hidden = n > 0;
+      if (!n) dica.textContent = sugestao();
+      // Chips sem resultado ficam desabilitados, com o motivo no rótulo
+      for (const g of grupos) {
+        for (const b of g.querySelectorAll<HTMLButtonElement>('.chip')) {
+          const v = b.dataset.v!, gid = g.dataset.grupo!;
+          const on = estado[gid].has(v);
+          b.setAttribute('aria-pressed', String(on));
+          const tem = cartoes.some((c) => passa(c, gid) && valores(c, campo[gid]).includes(v));
+          b.disabled = !on && !tem;
+        }
+      }
+      const total = Object.values(estado).reduce((s, x) => s + x.size, 0) + (marca.value ? 1 : 0);
+      qtd.textContent = total ? `(${total})` : '';
+      gravarURL();
+      if (!animar || reduzido) return;
+      for (const c of cartoes) {
+        if (c.hidden) continue;
+        const a = antes.get(c)!, d = c.getBoundingClientRect();
+        if (!a.width) { c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150, easing: 'ease-out' }); continue; }
+        const dx = a.left - d.left, dy = a.top - d.top;
+        if (dx || dy) c.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], { duration: 200, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' });
+      }
+    };
+    const sugestao = () => {
+      let melhor = '', mais = 0;
+      for (const s of Object.values(estado)) for (const v of [...s]) {
+        s.delete(v); const n = cartoes.filter((c) => passa(c)).length; s.add(v);
+        if (n > mais) { mais = n; melhor = v; }
+      }
+      const rotulo = raiz.querySelector(`.chip[data-v="${CSS.escape(melhor)}"]`)?.textContent?.trim() ?? melhor;
+      return melhor ? `Tire "${rotulo}" para ver ${mais} ${mais === 1 ? 'charuto' : 'charutos'}.` : 'Tente outra marca.';
+    };
+
+    for (const g of grupos) g.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.chip');
+      if (!b || b.disabled) return;
+      const s = estado[g.dataset.grupo!];
+      s.has(b.dataset.v!) ? s.delete(b.dataset.v!) : s.add(b.dataset.v!);
+      aplicar();
+    });
+    marca.addEventListener('change', () => aplicar());
+    ordem.addEventListener('change', () => aplicar());
+    raiz.querySelectorAll('[data-limpar]').forEach((b) => b.addEventListener('click', () => { for (const s of Object.values(estado)) s.clear(); marca.value = ''; aplicar(); }));
+    const fechar = () => { painel.classList.remove('aberto'); abrir.setAttribute('aria-expanded', 'false'); abrir.focus(); };
+    abrir.addEventListener('click', () => { painel.classList.add('aberto'); abrir.setAttribute('aria-expanded', 'true'); painel.querySelector<HTMLElement>('.chip, select')?.focus(); });
+    raiz.querySelector('[data-fechar]')!.addEventListener('click', fechar);
+    painel.addEventListener('keydown', (e) => { if (e.key === 'Escape' && painel.classList.contains('aberto')) fechar(); });
+    lerURL();
+    aplicar(false);
+  }
+  document.addEventListener('astro:page-load', iniciar);
+</script>

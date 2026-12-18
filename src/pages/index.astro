@@ -1,0 +1,140 @@
+---
+import Base from '../layouts/Base.astro';
+import Prancha from '../components/Prancha.astro';
+import Cartao from '../components/Cartao.astro';
+import glossario from '../data/glossario.json';
+import { todos, forma, tomCapa, nomeCompleto, PAISES } from '../lib';
+
+// Destaque e verbete mudam a cada semana de build
+const semana = Math.floor(Date.now() / (7 * 864e5));
+const comNota = todos.filter((c) => c.notaCinzas && c.criteriosAvaliados >= 3);
+const destaque = comNota[semana % comNota.length];
+const verbete = glossario[semana % glossario.length];
+const perfis = [
+  { href: '/perfis#iniciante', t: 'Iniciante', d: 'Suaves, curtos e baratos. Para descobrir se você gosta sem gastar uma tarde.' },
+  { href: '/perfis#intermediario', t: 'Intermediário', d: 'Força média. Para comparar capas, países e formatos.' },
+  { href: '/perfis#avancado', t: 'Avançado', d: 'Muito ligero, figurados e charutos que mudam no meio.' },
+];
+const porPais = PAISES.map((p) => ({ ...p, n: todos.filter((c) => c.paisSlug === p.slug).length }));
+---
+<Base titulo="Cinzas Nerd">
+  <section class="abre pagina">
+    <div class="abre-txt">
+      <h1>Guia de campo do charuto</h1>
+      <p class="abre-lead">{todos.length} charutos de cinco países, medidos, desenhados em escala e anotados. Cada dado tem fonte. Quando não tem, a gente marca em amarelo e avisa.</p>
+      <div class="abre-acoes">
+        <a class="btn" href="/charutos">Ver os {todos.length} charutos</a>
+        <a class="btn sec" href="/perfis">Por onde começar</a>
+      </div>
+    </div>
+    <figure class="abre-prancha">
+      <div class="fumaca-caixa">
+        <canvas class="fumaca" aria-hidden="true"></canvas>
+        <Prancha mm={destaque.comprimentoMm} bitola={destaque.bitola} forma={forma(destaque)} tom={tomCapa(destaque.capa)} chamadas nome={`pr-${destaque.id}`} />
+      </div>
+      <figcaption class="secundario">Prancha da semana: <a href={`/charutos/${destaque.id}`}>{nomeCompleto(destaque)}</a>, em escala real relativa.</figcaption>
+    </figure>
+  </section>
+
+  <section class="pagina bloco">
+    <h2>Por onde começar</h2>
+    <ul class="perfis">
+      {perfis.map((p) => <li><a href={p.href}><span class="perfil-t">{p.t}</span><span class="perfil-d">{p.d}</span></a></li>)}
+    </ul>
+  </section>
+
+  <section class="pagina bloco duas">
+    <div>
+      <h2>Ficha em destaque</h2>
+      <p class="secundario">{destaque.descricao.split('. ').slice(0, 2).join('. ')}.</p>
+    </div>
+    <Cartao c={destaque} />
+  </section>
+
+  <section class="pagina bloco">
+    <h2>De onde vêm</h2>
+    <ul class="paises">
+      {porPais.map((p) => <li><a href={`/charutos?origem=${p.slug}`}><span>{p.nome}</span><span class="paises-n">{p.n}</span></a></li>)}
+    </ul>
+  </section>
+
+  <section class="pagina bloco duas">
+    <div class="guias">
+      <h2>Guias</h2>
+      <p><a href="/guias/armazenamento">Armazenamento</a>: umidade, temperatura, umidor, mofo e o besouro do tabaco.</p>
+      <p><a href="/guias/degustacao">Degustação</a>: corte, acendimento, ritmo, harmonização e como apagar.</p>
+    </div>
+    <aside class="verbete" aria-labelledby="verbete-t">
+      <h2 id="verbete-t">Verbete da semana</h2>
+      <p><strong>{verbete.termo}.</strong> {verbete.def}</p>
+      <p class="secundario">{verbete.pratica}</p>
+      <a href="/glossario">Ver o glossário inteiro</a>
+    </aside>
+  </section>
+</Base>
+
+<style>
+  .abre { display: grid; gap: var(--e5); padding-block: var(--e6) var(--e5); }
+  .abre-txt { display: grid; gap: var(--e4); align-content: start; }
+  .abre-lead { font-size: 1.0625rem; max-width: 32rem; }
+  .abre-acoes { display: flex; flex-wrap: wrap; gap: var(--e3); }
+  .abre-acoes .btn { flex: 1 1 12rem; }
+  .abre-prancha { margin: 0; display: grid; gap: var(--e2); }
+  .fumaca-caixa { position: relative; padding-top: 40px; }
+  .fumaca { position: absolute; left: 0; right: 0; top: -20px; width: 100%; height: 160px; pointer-events: none; }
+  @media (min-width: 1024px) { .abre { grid-template-columns: minmax(0, 5fr) minmax(0, 5fr); align-items: center; padding-block: var(--e8); } }
+  .bloco { margin-top: var(--e7); display: grid; gap: var(--e4); }
+  .duas { grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 768px) { .duas { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: var(--e6); } }
+  .perfis { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--e3); }
+  @media (min-width: 768px) { .perfis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .perfis a { display: grid; gap: var(--e1); padding: var(--e4); border: 2px solid var(--tinta); color: inherit; text-decoration: none; height: 100%; }
+  .perfis a:hover { background: color-mix(in srgb, var(--claro) 12%, transparent); }
+  .perfil-t { font: 600 var(--t-h4)/1.1 var(--f-titulo); }
+  .perfil-d { font-size: var(--t-2); color: var(--tinta-2); }
+  .paises { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--tinta); }
+  .paises a { display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid var(--divisa); color: inherit; text-decoration: none; font: 500 var(--t-h5)/1 var(--f-titulo); }
+  .paises a:hover { color: var(--link); }
+  .paises-n { font-weight: 600; }
+  .guias { display: grid; gap: var(--e3); }
+  .verbete { background: var(--folha); border: 2px solid var(--tinta); padding: var(--e4); display: grid; gap: var(--e3); }
+  .verbete h2 { font-size: var(--t-h4); }
+</style>
+
+<script>
+  // Fumaça: três fios de tinta que sobem da brasa. Roda 8 s e para; toque na prancha para soltar de novo.
+  function fumaca() {
+    const cv = document.querySelector<HTMLCanvasElement>('.fumaca');
+    if (!cv || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = cv.getContext('2d');
+    if (!ctx) return;
+    const caixa = cv.parentElement!;
+    let w = 0, h = 0, dpr = Math.min(2, devicePixelRatio || 1), fim = 0, raf = 0, visivel = true;
+    const cor = getComputedStyle(caixa).color || '#1E2B20';
+    const medir = () => { w = cv.clientWidth; h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    medir();
+    const ro = new ResizeObserver(medir); ro.observe(cv);
+    const fios = [0, 1, 2].map((i) => ({ fase: i * 2.1, amp: 6 + i * 3, vel: 0.6 + i * 0.15, larg: 1.4 - i * 0.3 }));
+    const desenhar = (t: number) => {
+      ctx.clearRect(0, 0, w, h);
+      const x0 = w * 0.08, y0 = h - 6;
+      const restante = Math.max(0, Math.min(1, (fim - t) / 1500));
+      fios.forEach((f) => {
+        ctx.beginPath();
+        for (let y = 0; y <= h - 10; y += 4) {
+          const p = y / h;
+          const x = x0 + Math.sin(p * 6 + t / 900 * f.vel + f.fase) * f.amp * (0.3 + p) + p * 24;
+          y === 0 ? ctx.moveTo(x, y0 - y) : ctx.lineTo(x, y0 - y);
+        }
+        ctx.strokeStyle = cor; ctx.globalAlpha = 0.35 * restante; ctx.lineWidth = f.larg; ctx.stroke();
+      });
+      if (t < fim && visivel) raf = requestAnimationFrame(desenhar); else if (t >= fim) ctx.clearRect(0, 0, w, h);
+    };
+    const soltar = () => { fim = performance.now() + 8000; cancelAnimationFrame(raf); raf = requestAnimationFrame(desenhar); };
+    new IntersectionObserver(([e]) => { visivel = e.isIntersecting; if (visivel && performance.now() < fim) raf = requestAnimationFrame(desenhar); }).observe(cv);
+    caixa.addEventListener('pointerdown', soltar);
+    soltar();
+    document.addEventListener('astro:before-swap', () => { cancelAnimationFrame(raf); ro.disconnect(); }, { once: true });
+  }
+  document.addEventListener('astro:page-load', fumaca);
+</script>

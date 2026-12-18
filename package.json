@@ -1,0 +1,22 @@
+{
+  "name": "cinzas-nerd",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dados": "node scripts/build-data.mjs",
+    "dev": "npm run dados && astro dev",
+    "build": "npm run dados && astro build",
+    "preview": "astro preview",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/literata": "^5.3.1",
+    "astro": "^7.5.2"
+  },
+  "type": "module",
+  "private": true
+}

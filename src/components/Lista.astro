@@ -1,0 +1,16 @@
+---
+import Cartao from './Cartao.astro';
+import type { Charuto } from '../lib';
+interface Props { itens: { c: Charuto; porque: string }[] }
+const { itens } = Astro.props;
+---
+<ul class="lista">
+  {itens.map(({ c, porque }) => <li><Cartao c={c} /><p class="porque">{porque}</p></li>)}
+</ul>
+<style>
+  .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--e5); }
+  @media (min-width: 768px) { .lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1200px) { .lista { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .lista li { display: grid; gap: var(--e2); align-content: start; }
+  .porque { font-size: var(--t-2); color: var(--tinta-2); }
+</style>

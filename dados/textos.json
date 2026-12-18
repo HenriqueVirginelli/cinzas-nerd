@@ -1,0 +1,137 @@
+{
+"cohiba-siglo-vi": {
+ "descricao": "O maior da linha Siglo e, para muita gente, o charuto que a Cohiba põe na vitrine quando quer impressionar. A bitola 52 dá espaço para a fumaça encorpar sem pesar. A Cigar Aficionado descreve nozes e espresso no começo, açúcar mascavo e frutas vermelhas secas no meio e chocolate no fim. É charuto para quando você tem tempo e não vai ser interrompido.",
+ "como_apreciar": "Corte reto, sem economizar: a cabeça larga pede tiragem aberta. Vai bem depois do jantar, com café forte ou um rum envelhecido.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [9, "A revisão cita quatro fases de sabor bem distintas, do espresso ao chocolate.", "cigaraficionado"], "custo_beneficio": [6, "Um dos mais caros do catálogo. A qualidade justifica, mas o preço pesa.", "preco"]}
+},
+"cohiba-robustos": {
+ "descricao": "O robusto que ajudou a fixar o formato como padrão do mundo. A Cigar Aficionado colocou ele em 4º lugar no ranking de 2019 e resumiu assim: poderoso e saboroso. Carvalho, baunilha e amêndoa são as notas citadas. Curto o bastante para caber numa noite de semana, intenso o bastante para você lembrar dele no dia seguinte.",
+ "como_apreciar": "Corte reto. Fume devagar, porque a força média-forte chega rápido em bitola 50. Café sem açúcar ou um uísque de malte combinam.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [7.5, "Três notas citadas, com a revisão destacando intensidade mais do que evolução.", "cigaraficionado"], "custo_beneficio": [6, "Caro para um robusto. Há cubanos do mesmo tamanho por menos.", "preco"]}
+},
+"montecristo-no-2": {
+ "descricao": "A pirâmide mais famosa do mundo. A ponta afunilada concentra a fumaça e faz o sabor chegar mais denso. A revisão mais recente da Cigar Aficionado reclama da queima, mas elogia o caminho: começa terroso e vai para chocolate, uva-passa, mel e pasta de amêndoa, com couro no final.",
+ "como_apreciar": "Corte a ponta com cuidado, uns 3 mm. Cortar demais abre a tiragem e perde a graça do formato. Reserve uma hora e meia.",
+ "aval": {"construcao": [8, "Tiragem fácil, segundo a revisão.", "cigaraficionado"], "queima": [6, "A revisão descreve queima irregular, com a capa enrugando.", "cigaraficionado"], "complexidade": [9, "Abre terroso e passa por cinco notas até o couro do fim.", "cigaraficionado"], "custo_beneficio": [7.5, "Preço de cubano médio para um dos figurados mais conhecidos.", "preco"]}
+},
+"montecristo-no-4": {
+ "descricao": "Durante décadas, o charuto cubano mais vendido do mundo. É uma petit corona: fino, curto, direto. Pimenta-do-reino e café cremoso em equilíbrio, sem drama. Bom para descobrir se você gosta de charuto cubano sem gastar uma tarde inteira.",
+ "como_apreciar": "Corte reto. Funciona depois do almoço, com um café coado. Fume devagar, porque bitola fina esquenta rápido.",
+ "aval": {"construcao": [8.5, "Tiragem uniforme, segundo a revisão.", "cigaraficionado"], "queima": [8.5, "Queima uniforme, segundo a revisão.", "cigaraficionado"], "complexidade": [7, "Perfil equilibrado e direto, sem muitas mudanças.", "cigaraficionado"], "custo_beneficio": [7, "Barato entre os cubanos, mas é um charuto pequeno.", "preco"]}
+},
+"romeo-y-julieta-short-churchills": {
+ "descricao": "A Romeo y Julieta pegou o Churchill, seu formato clássico, e encurtou para tamanho de robusto. A fumaça é cremosa e tem uma acidez que lembra fruta, com madeira, caramelo e um fundo de chá. É o cubano para quem acha cubano forte demais.",
+ "como_apreciar": "Corte reto. Combina com café e com chá preto. Bom para o meio da tarde.",
+ "aval": {"construcao": [8.5, "Tiragem firme, segundo a revisão.", "cigaraficionado"], "queima": [8.5, "Queima uniforme, segundo a revisão.", "cigaraficionado"], "complexidade": [7.5, "Cinco notas, com a cremosidade dominando.", "cigaraficionado"], "custo_beneficio": [7.5, "Preço médio de cubano, vendido mais em caixa.", "preco"]}
+},
+"partagas-serie-d-no-4": {
+ "descricao": "A Partagás tem fama de forte, mas este robusto é mais elegante do que bruto. A revisão fala em casca de laranja, couro, um toque mineral e baunilha logo nas primeiras tragadas, com final de avelã e mel. Um dos robustos cubanos mais citados em listas de melhores do ano.",
+ "como_apreciar": "Corte reto. Fim de tarde, com café ou um conhaque.",
+ "aval": {"construcao": [8.5, "Capa lisa com três costuras bem feitas, segundo a revisão.", "cigaraficionado"], "queima": null, "complexidade": [9, "Sete notas, com abertura e final bem diferentes.", "cigaraficionado"], "custo_beneficio": [8, "Preço médio para um dos robustos cubanos mais bem avaliados.", "preco"]}
+},
+"h-upmann-magnum-50": {
+ "descricao": "Começou como edição limitada em 2005 e entrou na linha regular em 2008. É doce e terroso, com uma salinidade que a revisão faz questão de destacar. A força começa suave e cresce no último terço, então ele engana: parece fácil e termina sério.",
+ "como_apreciar": "Corte reto. Conte quase uma hora. Se for iniciante, apague no último terço sem culpa.",
+ "aval": {"construcao": [8.5, "Tiragem uniforme, segundo a revisão.", "cigaraficionado"], "queima": [8.5, "Queima uniforme, segundo a revisão.", "cigaraficionado"], "complexidade": [8, "Muda de força ao longo do charuto e tem notas pouco comuns, como sal.", "cigarslover"], "custo_beneficio": [7.5, "Preço médio, tamanho grande.", "preco"]}
+},
+"hoyo-de-monterrey-epicure-no-2": {
+ "descricao": "O robusto delicado de Cuba. A Cigar Aficionado usa as palavras sutil mas não fraco, e é isso: nozes tostadas, cedro e um floral doce, sem nada que agrida. Ótimo para quem está começando com cubanos e quer entender o que é complexidade sem levar uma pancada.",
+ "como_apreciar": "Corte reto. De manhã ou depois do almoço, com café. Evite destilados fortes, que apagam a sutileza.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [8.5, "Muitas notas delicadas, destacadas na revisão como o ponto forte.", "cigaraficionado"], "custo_beneficio": [8, "Preço médio para um charuto do top 10 da Cigar Aficionado em 2016.", "preco"]}
+},
+"bolivar-belicosos-finos": {
+ "descricao": "Bolívar é a marca cubana dos fortes, e o Belicoso Fino é a porta de entrada mais refinada dela. Ponta afunilada, sabor de nozes, mel, caramelo e cacau. A revisão elogia tiragem e queima, coisa rara de ler sobre figurados.",
+ "como_apreciar": "Corte a ponta pequena. Depois do jantar, com café forte ou rum.",
+ "aval": {"construcao": [9, "A revisão elogia a tiragem.", "cigaraficionado"], "queima": [9, "A revisão elogia a queima.", "cigaraficionado"], "complexidade": [8.5, "Nove notas citadas entre fontes.", "cigaraficionado"], "custo_beneficio": [8, "Preço médio, vendido em caixa, com nota alta e construção elogiada.", "preco"]}
+},
+"arturo-fuente-hemingway-short-story": {
+ "descricao": "Um perfecto pequeno: ponta fechada nos dois lados e barriga no meio. O formato é difícil de enrolar e mesmo assim queima reto. Tostado, pasta de amêndoa, mel e creme. Cabe num intervalo de café, e é por isso que tanta gente leva um no bolso.",
+ "como_apreciar": "Corte só a cabeça. O pé fechado demora um pouco para pegar fogo, então toste com calma.",
+ "aval": {"construcao": [7.5, "Bem enrolado para o formato, mas alguns provadores acharam a tiragem aberta demais.", "cigaraficionado"], "queima": [8.5, "Queima uniforme apesar do formato irregular.", "cigaraficionado"], "complexidade": [7, "Perfil doce e coerente, sem grandes mudanças.", "cigaraficionado"], "custo_beneficio": null}
+},
+"davidoff-signature-2000": {
+ "descricao": "Uma corona clara e fina, do tipo que a Davidoff faz há décadas. Amêndoa, mel, biscoito e figo seco numa fumaça surpreendentemente densa para a bitola 43. É o charuto que muita gente indica para quem nunca fumou: suave sem ser sem graça.",
+ "como_apreciar": "Corte reto. De manhã, com café com leite ou chá.",
+ "aval": {"construcao": null, "queima": [8.5, "Queima uniforme, segundo a revisão.", "cigaraficionado"], "complexidade": [7.5, "Quatro notas em equilíbrio, sem grandes viradas.", "cigaraficionado"], "custo_beneficio": null}
+},
+"la-flor-dominicana-double-ligero-chisel": {
+ "descricao": "A cabeça é achatada em cunha, como um formão. Parece truque, mas funciona: a revisão diz que tira bem. Double Ligero quer dizer dose dupla da folha mais forte da planta. Terra, tostado, uva-passa e alcaçuz. Não é para estômago vazio.",
+ "como_apreciar": "Corte reto na cunha, sem tirar demais. Coma antes. Água com gás do lado ajuda.",
+ "aval": {"construcao": [8.5, "A cabeça em cunha tira bem, segundo a revisão.", "cigaraficionado"], "queima": null, "complexidade": [8, "Força alta com doçura de passa e alcaçuz no meio.", "cigaraficionado"], "custo_beneficio": null}
+},
+"ashton-vsg-robusto": {
+ "descricao": "VSG é Virgin Sun Grown: capa cultivada ao sol, mais grossa e oleosa. O resultado é um robusto forte, com terra, cedro, espresso e couro. A Cigar Country fala em enrolamento perfeito e queima lenta e fria, que é o que você quer num charuto dessa força.",
+ "como_apreciar": "Corte reto. Fim de semana, depois de comer. Uísque turfado ou café puro.",
+ "aval": {"construcao": [9, "Capa lisa, sem pontos moles, enrolamento elogiado.", "cigarcountry"], "queima": [8.5, "Queima lenta e fria.", "cigarcountry"], "complexidade": [8.5, "Oito notas citadas, perfil descrito como complexo e equilibrado.", "cigarcountry"], "custo_beneficio": null}
+},
+"la-aurora-1495-robusto": {
+ "descricao": "La Aurora é a fábrica de charutos mais antiga da República Dominicana, de 1903. O 1495 lembra o ano em que Colombo teria visto tabaco no Caribe. Precisa de alguns minutos para aquecer, e depois entrega especiarias, couro, amêndoa e cedro.",
+ "como_apreciar": "Corte reto e tenha paciência com o primeiro terço. Fim de tarde, com cerveja escura ou café.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [7.5, "Melhora depois de aquecer, com quatro notas principais.", "cigaraficionado"], "custo_beneficio": null}
+},
+"padron-1964-anniversary-exclusivo": {
+ "descricao": "Prensado em caixa, então a seção é quase quadrada e a fumaça sai mais densa do que o tamanho sugere. Todo o tabaco é da Nicarágua. Cacau, baunilha e café torrado escuro, com uma cinza que descama. É um dos charutos mais respeitados fora de Cuba.",
+ "como_apreciar": "Corte reto. Ocasião especial, depois do jantar, com espresso.",
+ "aval": {"construcao": [8.5, "Tiragem rica e fumaça densa, segundo a revisão.", "cigaraficionado"], "queima": [7, "A cinza descama, o que a revisão registra.", "cigaraficionado"], "complexidade": [8.5, "Seis notas, com base doce que sustenta o café.", "cigaraficionado"], "custo_beneficio": null}
+},
+"oliva-serie-v-melanio-robusto": {
+ "descricao": "A linha Melanio foi eleita charuto do ano pela Cigar Aficionado em 2014. Capa Sumatra do Equador sobre tabaco nicaraguense: pimenta, pão fresco, cacau amargo e café cremoso. Força média-forte que não atropela.",
+ "como_apreciar": "Corte reto. Depois do jantar. Combina com rum envelhecido.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [8, "Sete notas citadas, com pimenta e cacau em contraste.", "cigarsinternational"], "custo_beneficio": null}
+},
+"my-father-le-bijou-1922-torpedo": {
+ "descricao": "Capa escura, cor de ferrugem, e um começo que é pura força: terra e café. Com o tempo ele amansa e vira caramelo, com final de carvalho. É um charuto que muda de personalidade no meio, e é essa virada que faz ele valer a pena.",
+ "como_apreciar": "Corte a ponta pequena. Fume devagar no primeiro terço. Bom para um fim de semana longo.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [8.5, "A revisão descreve uma mudança clara de força e sabor ao longo do charuto.", "cigaraficionado"], "custo_beneficio": null}
+},
+"joya-de-nicaragua-antano-1970-gran-consul": {
+ "descricao": "Bitola 60 e comprimento curto: parece um toco. A Joya de Nicarágua é a fábrica mais antiga do país, e o Antaño é a linha mais forte dela, cheia de ligero. Abre picante e depois fica rico e macio. Charuto para quem já sabe o que está fazendo.",
+ "como_apreciar": "Use corte em V ou perfurador para não abrir demais a cabeça larga. Coma antes. Água do lado.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [7, "Perfil intenso, com poucas notas citadas.", "cigarsinternational"], "custo_beneficio": null}
+},
+"perdomo-reserve-10th-anniversary-champagne-epicure": {
+ "descricao": "Capa Connecticut, clara e suave, e um perfil cremoso com café e mel. É o tipo de charuto que acompanha uma manhã de sábado sem pedir atenção. Ainda não lemos uma revisão especializada dele, por isso a nota está incompleta.",
+ "como_apreciar": "Corte reto. Café da manhã com café com leite.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"camacho-corojo-robusto": {
+ "descricao": "Corojo é uma semente cubana antiga, picante, que a Camacho cultiva em Honduras e usa nas três camadas. O resultado é forte e cheio de pimenta, com chocolate, café com leite e alcaçuz no meio. Não é sutil e não tenta ser.",
+ "como_apreciar": "Corte reto. Depois do jantar, com café forte.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"rocky-patel-vintage-1992-robusto": {
+ "descricao": "A capa Sumatra é envelhecida por anos antes de virar charuto, e o 1992 do nome é a safra. Corpo médio, cremoso, com nozes, café e terra. Um robusto hondurenho bem comportado, bom para o fim de tarde.",
+ "como_apreciar": "Corte reto. Fim de tarde, com cerveja ou café.",
+ "aval": {"construcao": null, "queima": null, "complexidade": [7, "Quatro notas, perfil estável.", "cigarsinternational"], "custo_beneficio": null}
+},
+"alec-bradley-prensado-robusto": {
+ "descricao": "Prensado em caixa e montado com Corojo de Trojes, uma região hondurenha na fronteira com a Nicarágua. Tostado, café e uma nota de pimentão vermelho doce que não aparece em quase nenhum outro charuto. A linha foi charuto do ano da Cigar Aficionado em 2011.",
+ "como_apreciar": "Corte reto. Depois do jantar.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"punch-clasico-rothschild": {
+ "descricao": "Atenção: este é o Punch feito em Honduras, não o cubano de mesmo nome. As duas marcas seguiram caminhos separados depois da revolução. O Rothschild é curto e grosso, terroso e doce, com um pouco de pimenta.",
+ "como_apreciar": "Corte reto. Cabe num intervalo de café.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"dona-flor-selecao-robusto": {
+ "descricao": "Feito no Recôncavo Baiano com tabaco Mata Fina, a folha brasileira mais conhecida lá fora. Suave, terroso, com canela e um toque de pimenta no fim. Custa uma fração de um cubano e é o jeito mais barato de começar.",
+ "como_apreciar": "Corte reto. Depois do almoço, com um cafezinho.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"alonso-menendez-robusto": {
+ "descricao": "A família Menendez fazia charutos em Cuba antes de 1959 e veio produzir na Bahia. O robusto tem cacau, couro e madeira, com um amargor amadeirado no fim. Um pouco mais firme que as vitolas menores da marca.",
+ "como_apreciar": "Corte reto. Depois do almoço.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"leite-alves-arapiraca-robusto": {
+ "descricao": "Leite & Alves é uma das casas de charuto mais antigas da Bahia. Esta linha leva tabaco de Arapiraca, em Alagoas, na capa e na tripa, com capote Mata Fina. Usuários falam em pimenta, madeira, café e chocolate. Ainda falta uma revisão especializada.",
+ "como_apreciar": "Corte reto. Fim de semana, com café.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+},
+"dannemann-artist-line-robusto": {
+ "descricao": "A Dannemann foi fundada em 1873 em São Félix, na Bahia, por um alemão. A Artist Line tem capa escura, quase preta. Os dados técnicos ainda estão quase todos a verificar, então a ficha está mais curta do que deveria.",
+ "como_apreciar": "Corte reto. Depois do almoço.",
+ "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
+}
+}

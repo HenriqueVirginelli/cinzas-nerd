@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import glossario from '../data/glossario.json';
+import { porId, nomeCompleto, ancora } from '../lib';
+const itens = [...glossario].sort((a, b) => a.termo.localeCompare(b.termo, 'pt-BR'));
+const letras = [...new Set(itens.map((g) => g.termo[0].toUpperCase()))];
+---
+<Base titulo="Glossário" descricao="Glossário nerd de charutos: capa, capote, tripa, ligero, vitola e mais.">
+  <div class="pagina gl">
+    <header class="gl-cab">
+      <h1>Glossário</h1>
+      <p class="secundario texto">{itens.length} verbetes para entender uma ficha técnica sem precisar fingir.</p>
+      <nav class="letras" aria-label="Letras">{letras.map((l) => <a href={`#letra-${l}`}>{l}</a>)}</nav>
+    </header>
+    <dl class="verbetes">
+      {itens.map((g, i) => {
+        const nova = i === 0 || itens[i - 1].termo[0].toUpperCase() !== g.termo[0].toUpperCase();
+        const ver = ((g as any).ver ?? []).map((id: string) => porId(id)).filter(Boolean);
+        return (
+          <div class="vb" id={ancora(g.termo)}>
+            <dt id={nova ? `letra-${g.termo[0].toUpperCase()}` : undefined}>{g.termo}</dt>
+            <dd>
+              <p>{g.def}</p>
+              <p class="secundario"><strong>Na prática:</strong> {g.pratica}</p>
+              {ver.length > 0 && <p class="meta">Exemplos: {ver.map((c: any, j: number) => <>{j > 0 && ', '}<a href={`/charutos/${c.id}`}>{nomeCompleto(c)}</a></>)}</p>}
+            </dd>
+          </div>
+        );
+      })}
+    </dl>
+  </div>
+</Base>
+<style>
+  .gl { display: grid; gap: var(--e5); padding-top: var(--e6); }
+  .gl-cab { display: grid; gap: var(--e4); }
+  .letras { display: flex; flex-wrap: wrap; gap: var(--e1); }
+  .letras a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid var(--tinta); color: var(--tinta); text-decoration: none; font: 500 var(--t-h5)/1 var(--f-titulo); }
+  .verbetes { margin: 0; display: grid; gap: 0; border-top: 2px solid var(--tinta); }
+  @media (min-width: 900px) { .verbetes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--e6); } }
+  .vb { padding: var(--e4) 0; border-bottom: 1px solid var(--divisa); scroll-margin-top: var(--e5); }
+  .vb:target { background: color-mix(in srgb, var(--marca-texto) 35%, transparent); }
+  .vb dt { font: 600 var(--t-h4)/1.1 var(--f-titulo); margin-bottom: var(--e2); }
+  .vb dd { margin: 0; display: grid; gap: var(--e2); max-width: 34rem; }
+  .meta a { font-size: inherit; }
+</style>

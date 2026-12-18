@@ -1,0 +1,48 @@
+---
+import Guia from '../../layouts/Guia.astro';
+const secoes = [{ id: 'corte', t: 'Corte' }, { id: 'acender', t: 'Acendimento' }, { id: 'ritmo', t: 'Ritmo e retro-olfação' }, { id: 'tercos', t: 'Os três terços' }, { id: 'cinza', t: 'A cinza' }, { id: 'harmonizar', t: 'Harmonização' }, { id: 'apagar', t: 'Como apagar' }];
+---
+<Guia titulo="Guia de degustação" descricao="Corte, acendimento, ritmo, harmonização e o ritual inteiro, sem frescura." secoes={secoes}>
+  <h2 id="corte">Corte</h2>
+  <p>O objetivo é abrir a cabeça sem desmontar a capa. Corte acima da linha onde o capucho (a tampinha de folha) encontra a capa, geralmente de 2 a 3 mm.</p>
+  <ul>
+    <li><strong>Reto:</strong> o padrão. Funciona em quase tudo.</li>
+    <li><strong>Em V:</strong> abre uma fenda funda. Bom para bitolas grossas, como o <a href="/charutos/joya-de-nicaragua-antano-1970-gran-consul">Antaño Gran Consul</a>.</li>
+    <li><strong>Perfurador:</strong> faz um furo redondo. Concentra a fumaça. Ruim para charutos finos.</li>
+  </ul>
+  <p>Em torpedos e pirâmides, corte pouco: a ponta é o que dá graça ao formato.</p>
+
+  <h2 id="acender">Acendimento</h2>
+  <ol>
+    <li>Segure o charuto a uns 2 cm acima da chama, sem encostar.</li>
+    <li>Gire devagar para tostar o pé por igual, até a borda ficar preta e brilhando.</li>
+    <li>Só então leve à boca e puxe devagar enquanto gira, mantendo a chama perto do pé.</li>
+    <li>Sopre o pé de leve para conferir se a brasa está uniforme.</li>
+  </ol>
+  <p>Fósforo de cedro ou isqueiro de chama suave (butano) são os melhores. Evite fluido de isqueiro comum e velas: passam cheiro.</p>
+
+  <h2 id="ritmo">Ritmo e retro-olfação</h2>
+  <p>Uma puxada por minuto, mais ou menos. Mais rápido que isso, o charuto esquenta e amarga. Mais devagar, apaga. Não trague: a fumaça fica na boca.</p>
+  <p>Para sentir as notas de verdade, solte um pouco da fumaça pelo nariz. Comece com pouco. Pimenta no nariz arde.</p>
+
+  <h2 id="tercos">Os três terços</h2>
+  <p>É costume dividir o charuto em três partes. O primeiro terço costuma ser mais leve, o segundo é onde o blend se mostra e o último esquenta e fica mais intenso. Um bom charuto muda entre eles. Se você chegou ao último terço e está amargo, pode parar.</p>
+
+  <h2 id="cinza">A cinza</h2>
+  <p>Deixe a cinza crescer, mas não brinque com ela: uns 2 a 3 cm já está bom. Para tirar, encoste no cinzeiro e role de leve, sem bater. Cinza firme e clara é sinal de boa construção. Cinza que descama não é defeito grave.</p>
+
+  <h2 id="harmonizar">Harmonização</h2>
+  <ul>
+    <li><strong>Café:</strong> combina com quase tudo. Espresso com charutos fortes, coado com suaves.</li>
+    <li><strong>Rum envelhecido:</strong> a doçura casa com maduros e cubanos.</li>
+    <li><strong>Uísque:</strong> malte de Speyside com charutos médios. Turfado só com charutos fortes, senão um apaga o outro.</li>
+    <li><strong>Cachaça envelhecida:</strong> em madeira brasileira, com os charutos da Bahia. Combinação da casa.</li>
+    <li><strong>Chocolate amargo:</strong> com maduros.</li>
+    <li><strong>Água com gás:</strong> sempre por perto. Limpa a boca entre as puxadas.</li>
+  </ul>
+
+  <h2 id="apagar">Como apagar</h2>
+  <p>Não esmague. Deixe o charuto no cinzeiro e ele apaga sozinho em poucos minutos, sem soltar o cheiro forte de charuto esmagado.</p>
+
+  <Fragment slot="fontes"><h2>Fontes</h2><p>Este guia junta práticas comuns e consensuais entre fabricantes e revistas especializadas. A lista de referências está em <a href="/fontes">Fontes e "a verificar"</a>.</p></Fragment>
+</Guia>
