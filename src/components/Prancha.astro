@@ -1,7 +1,7 @@
 ---
 import { diametroMm, type Forma } from '../lib';
-interface Props { mm: number; bitola: number; tipo?: string; forma?: Forma; capa?: string | null; tom?: 'escura' | 'clara' | 'media'; chamadas?: boolean; sombra?: boolean; queima?: boolean; nome?: string; rotulo?: string; }
-const { mm, bitola, forma = 'parejo', tom = 'media', chamadas = false, queima = false, nome, rotulo } = Astro.props;
+interface Props { mm: number; bitola: number; tipo?: string; forma?: Forma; capa?: string | null; tom?: 'escura' | 'clara' | 'media'; chamadas?: boolean; sombra?: boolean; queima?: boolean; vivo?: boolean; nome?: string; rotulo?: string; }
+const { mm, bitola, forma = 'parejo', tom = 'media', chamadas = false, queima = false, vivo = false, nome, rotulo } = Astro.props;
 
 // Escala única do site: 2 px por mm. O maior charuto (160 mm) ocupa 320 px.
 const K = 2, X0 = 20, CY = 70;
@@ -32,11 +32,11 @@ const queimaMax = Math.max(0, anelX - X0 - 18);
 const aneis = Array.from({ length: Math.floor(queimaMax / 9) }, (_, i) => X0 + 6 + i * 9);
 const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola ${bitola}, cerca de ${diametroMm(bitola).toLocaleString('pt-BR')} mm de diâmetro.`;
 ---
-<svg class="prancha" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={descricao} style={nome ? `view-transition-name: ${nome}` : undefined}>
+<svg class:list={["prancha", { "com-chamadas": chamadas }]} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={descricao} style={nome ? `view-transition-name: ${nome}` : undefined}>
   <defs><clipPath id={idc}><path d={d} /></clipPath></defs>
   <g class="regua" stroke="currentColor" stroke-width="1">
-    <path d={`M${X0} 22 H${X1}`} />
-    {ticks.map((x, i) => <path d={`M${x} 22 v${i % 5 === 0 ? 7 : 4}`} />)}
+    <path class="regua-linha" pathLength="1" d={`M${X0} 22 H${X1}`} />
+    {ticks.map((x, i) => <path class="regua-tique" style={`--i: ${i}`} d={`M${x} 22 v${i % 5 === 0 ? 7 : 4}`} />)}
   </g>
   <text x={X0} y="14" class="pr-t">0</text>
   <text x={X1} y="14" class="pr-t" text-anchor="end">{mm} mm</text>
@@ -64,15 +64,23 @@ const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola
     </g>
   )}
   {pe === 0 && <ellipse class={queima ? 'pr-pe' : undefined} cx={X0} cy={CY} rx="4" ry={r} fill={cores[2]} />}
+  {vivo && (
+    <g class="pr-vivo" aria-hidden="true">
+      <ellipse class="pr-acesa-luz" cx={X0} cy={CY} rx="9" ry={r + 4} fill="#E0703A" />
+      <ellipse class="pr-acesa" cx={X0 + (pe ? 2 : 0)} cy={CY} rx={pe ? 2.5 : 4.5} ry={pe ? r * 0.35 : r} fill="#E0703A" />
+      <ellipse class="pr-acesa" cx={X0 + (pe ? 2 : 0)} cy={CY} rx={pe ? 1.2 : 2.2} ry={pe ? r * 0.2 : r * 0.6} fill="#F7B24A" />
+      <path class="pr-fio" pathLength="1" d={`M${X0 - 1} ${CY - r * 0.4} c -8 -8 6 -14 -2 -24 s 5 -14 -4 -22 s 4 -10 -1 -16`} stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round" />
+    </g>
+  )}
   <g class="cota" stroke="currentColor" stroke-width="1">
     <path d={`M${X1 + 14} ${top} v${r * 2} M${X1 + 10} ${top} h8 M${X1 + 10} ${bot} h8`} />
   </g>
   {chamadas ? (
     <g class="chamadas" stroke="currentColor" stroke-width="1" fill="none">
-      <path d={`M${X0 + L * 0.28} ${bot - 2} V${bot + 34} H${X0 + 6}`} />
-      <path d={`M${X0 + 2} ${CY + r * 0.4} V${bot + 84} H${X0 + 18}`} />
-      <path d={`M${X0 + L * 0.5} ${CY} V${bot + 58} H${X0 + L * 0.5 - 14}`} />
-      <path d={`M${anelX + 8} ${bot + 2} V${bot + 34} H${anelX + 26}`} />
+      <path pathLength="1" d={`M${X0 + L * 0.28} ${bot - 2} V${bot + 34} H${X0 + 6}`} />
+      <path pathLength="1" d={`M${X0 + 2} ${CY + r * 0.4} V${bot + 84} H${X0 + 18}`} />
+      <path pathLength="1" d={`M${X0 + L * 0.5} ${CY} V${bot + 58} H${X0 + L * 0.5 - 14}`} />
+      <path pathLength="1" d={`M${anelX + 8} ${bot + 2} V${bot + 34} H${anelX + 26}`} />
     </g>
   ) : null}
   {chamadas ? (
@@ -93,6 +101,35 @@ const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola
   .pr-t { font: 500 14px var(--f-titulo); fill: currentColor; }
   text.pr-t { fill: var(--tinta); }
   .pr-queima { display: none; }
+  .pr-vivo { display: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    /* Ficha: a régua e as chamadas se desenham quando a prancha aparece */
+    .com-chamadas .regua-linha, .chamadas path { stroke-dasharray: 1; animation: pr-traco 600ms var(--ease-out) 150ms both; }
+    .chamadas path { animation-delay: 450ms; }
+    .com-chamadas .regua-tique { animation: pr-surge 150ms var(--ease-out) both; animation-delay: calc(150ms + var(--i) * 25ms); }
+    /* Cartões: o pé acende e solta um fio de fumaça */
+    .pr-vivo { display: inline; }
+    .pr-acesa, .pr-acesa-luz { opacity: 0; transition: opacity var(--m300) var(--ease-out); }
+    .pr-acesa-luz { filter: blur(4px); }
+    .pr-fio { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0.6; transition: stroke-dashoffset 900ms var(--ease-out); }
+    @media (hover: hover) {
+      :global(.cartao-link:hover) .pr-acesa, :global(.cartao-link:focus-visible) .pr-acesa { opacity: 1; }
+      :global(.cartao-link:hover) .pr-acesa-luz, :global(.cartao-link:focus-visible) .pr-acesa-luz { opacity: 0.45; animation: pr-brilho 1.6s ease-in-out 300ms 2 alternate; }
+      :global(.cartao-link:hover) .pr-fio, :global(.cartao-link:focus-visible) .pr-fio { stroke-dashoffset: 0; }
+    }
+    /* No celular não há hover: o charuto acende quando o cartão passa pelo meio da tela */
+    @media (hover: none) {
+      @supports (animation-timeline: view()) {
+        .pr-acesa { animation: pr-surge linear both; animation-timeline: var(--tl-vista); animation-range: contain 10% contain 40%; }
+        .pr-acesa-luz { animation: pr-meia linear both; animation-timeline: var(--tl-vista); animation-range: contain 10% contain 40%; }
+        .pr-fio { animation: pr-traco linear both; animation-timeline: var(--tl-vista); animation-range: contain 20% contain 60%; }
+      }
+    }
+  }
+  @keyframes pr-traco { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes pr-surge { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes pr-meia { from { opacity: 0; } to { opacity: 0.45; } }
+  @keyframes pr-brilho { to { opacity: 0.15; } }
   @supports (animation-timeline: scroll()) {
     @media (prefers-reduced-motion: no-preference) {
       .pr-queima { display: inline; }

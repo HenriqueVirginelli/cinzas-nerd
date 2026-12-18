@@ -5,7 +5,7 @@ import Atributos from '../../components/Atributos.astro';
 import AVerificar from '../../components/AVerificar.astro';
 import Cartao from '../../components/Cartao.astro';
 import glossario from '../../data/glossario.json';
-import { todos, forma, tomCapa, nomeCompleto, brl, virgula, dataBR, pol, diametroMm, ancora, type Charuto } from '../../lib';
+import { linhaNome, todos, forma, tomCapa, nomeCompleto, brl, virgula, dataBR, pol, diametroMm, ancora, type Charuto } from '../../lib';
 
 export function getStaticPaths() { return todos.map((c) => ({ params: { id: c.id }, props: { c } })); }
 const { c } = Astro.props as { c: Charuto };
@@ -39,7 +39,7 @@ const guardar = [
   <article class="pagina ficha">
     <nav class="trilha" aria-label="Você está em"><a href="/charutos">Charutos</a> <span aria-hidden="true">/</span> <span>{c.marca}</span></nav>
     <header class="ficha-cab">
-      <p class="ficha-marca">{c.marca}{c.linha && !c.vitola.includes(c.linha) ? `, ${c.linha}` : ''}</p>
+      <p class="ficha-marca">{c.marca}{linhaNome(c) ? `, ${linhaNome(c)}` : ''}</p>
       <h1>{c.vitola}</h1>
       <p class="secundario">{c.pais}{c.forca ? `, força ${c.forca}` : ''}{c.nivel ? `, para ${c.nivel === 'avançado' ? 'quem já é avançado' : c.nivel === 'iniciante' ? 'iniciantes' : 'quem já passou do primeiro'}` : ''}</p>
     </header>

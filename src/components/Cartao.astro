@@ -1,27 +1,34 @@
 ---
 import Prancha from './Prancha.astro';
-import { forma, tomCapa, virgula, type Charuto } from '../lib';
+import { forma, tomCapa, virgula, linhaNome, marcaCurta, type Charuto } from '../lib';
 interface Props { c: Charuto; nomear?: boolean }
 const { c, nomear = true } = Astro.props;
+const linha = linhaNome(c);
 ---
 <article class="cartao" data-id={c.id} data-pais={c.paisSlug} data-forca={c.forca ?? 'sem'} data-tipo={c.tipo} data-faixa={c.preco?.faixa ?? 'sem'} data-nivel={c.nivel ?? 'sem'} data-ocasioes={c.ocasioes.join('|')} data-marca={c.marca} data-nota={c.notaCinzas ?? -1} data-mm={c.comprimentoMm} data-bitola={c.bitola} data-preco={c.preco?.valor ?? 99999} data-forca-i={c.forcaIndice ?? 0}>
   <a href={`/charutos/${c.id}`} class="cartao-link">
-    <Prancha mm={c.comprimentoMm} bitola={c.bitola} forma={forma(c)} tom={tomCapa(c.capa)} nome={nomear ? `pr-${c.id}` : undefined} />
+    <Prancha mm={c.comprimentoMm} bitola={c.bitola} forma={forma(c)} tom={tomCapa(c.capa)} nome={nomear ? `pr-${c.id}` : undefined} vivo />
     <div class="cartao-cab">
-      <h3><span class="cartao-marca">{c.marca}</span> {c.vitola}</h3>
-      <span class="cartao-nota" aria-label={c.notaCinzas ? `Nota Cinzas ${virgula(c.notaCinzas)}` : 'Sem Nota Cinzas'}>{c.notaCinzas ? virgula(c.notaCinzas) : '–'}</span>
+      <h3><span class="cartao-marca">{marcaCurta(c)}{linha && <> <span class="cartao-linha">{linha}</span></>}</span> {c.vitola}</h3>
+      {c.notaCinzas
+        ? <p class="cartao-nota"><span class="cartao-nota-r">Nota</span> {virgula(c.notaCinzas)}</p>
+        : <p class="cartao-nota sem"><span class="cartao-nota-r">Sem nota</span></p>}
     </div>
     <p class="cartao-meta">{c.pais}, {c.tipo === 'outro' ? c.vitolaDescricao : c.tipo}, {c.forca ? `força ${c.forca}` : 'força a verificar'}</p>
   </a>
 </article>
 
 <style>
-  .cartao { background: var(--folha); border: 2px solid var(--tinta); }
-  .cartao-link { display: grid; gap: var(--e2); padding: var(--e3) var(--e4) var(--e4); color: inherit; text-decoration: none; min-height: 100%; }
-  .cartao-link:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
-  .cartao-cab { display: flex; align-items: baseline; justify-content: space-between; gap: var(--e3); }
+  .cartao { background: var(--folha); border: 2px solid var(--tinta); height: 100%; }
+  .cartao-link { display: grid; grid-template-rows: auto auto 1fr; align-content: start; gap: var(--e2); padding: var(--e3) var(--e4) var(--e4); color: inherit; text-decoration: none; height: 100%; }
+  .cartao-link:hover h3, .cartao-link:focus-visible h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .cartao-cab { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--e3); border-top: 1px solid var(--divisa); padding-top: var(--e3); }
   .cartao h3 { font-size: var(--t-h5); line-height: 1.15; }
   .cartao-marca { display: block; font-weight: 500; font-size: var(--t-1); color: var(--tinta-2); }
-  .cartao-nota { font: 600 var(--t-h4)/1 var(--f-titulo); }
-  .cartao-meta { font-size: var(--t-2); color: var(--tinta-2); }
+  .cartao-linha { color: var(--tinta-2); }
+  .cartao-nota { display: grid; justify-items: end; font: 600 var(--t-h4)/1 var(--f-titulo); flex: none; }
+  .cartao-nota-r { font: 500 var(--t-meta)/1.2 var(--f-titulo); color: var(--tinta-2); }
+  .cartao-nota.sem .cartao-nota-r { font-size: var(--t-2); }
+  .cartao-meta { font-size: var(--t-2); color: var(--tinta-2); align-self: end; }
+  .cartao :global(.prancha .pr-t) { font-size: 17px; }
 </style>

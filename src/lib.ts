@@ -32,7 +32,10 @@ export function tomCapa(capa: string | null): 'escura' | 'clara' | 'media' {
   return 'media';
 }
 
-export const nomeCompleto = (c: Charuto) => `${c.marca} ${c.linha && !c.vitola.includes(c.linha) ? c.linha + ' ' : ''}${c.vitola}`.replace(/\s+/g, ' ').trim();
+// Linha que entra no nome: descrições como "linha principal" ou "Línea Clásica" ficam de fora
+export const linhaNome = (c: Charuto) => (c.linha && !/^(linha|línea|produção|a verificar)/i.test(c.linha) && !c.vitola.includes(c.linha) ? c.linha : '');
+export const marcaCurta = (c: Charuto) => c.marca.replace(/\s*\(.*\)\s*/, '');
+export const nomeCompleto = (c: Charuto) => `${marcaCurta(c)} ${linhaNome(c)} ${c.vitola}`.replace(/\s+/g, ' ').trim();
 export const brl = (v: number) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 export const virgula = (n: number) => n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 export const dataBR = (iso: string) => { const [a, m, d] = iso.split('-').map(Number); return new Date(a, m - 1, d).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }); };
