@@ -20,6 +20,7 @@ const nav = [
   { href: '/perfis', rotulo: 'Por onde começar' },
   { href: '/guias/armazenamento', rotulo: 'Guias' },
   { href: '/glossario', rotulo: 'Glossário' },
+  { href: '/fontes', rotulo: 'Fontes' },
 ];
 const ativo = (h: string) => atual === h || atual.startsWith(h + '/') || (h.startsWith('/guias') && atual.startsWith('/guias'));
 ---
@@ -71,7 +72,7 @@ const ativo = (h: string) => atual === h || atual.startsWith(h + '/') || (h.star
         <p class="secundario">Cinzas Nerd é um projeto pessoal e editorial. Não vendemos, não recebemos de fabricantes ou lojas e não fazemos propaganda. Nomes de marcas pertencem aos donos e aparecem só para identificar o produto. As ilustrações são nossas.</p>
         <ul class="rodape-links">
           <li><a href="/como-avaliamos">Como avaliamos</a></li>
-          <li><a href="/fontes">Fontes e "a verificar"</a></li>
+          <li><a href="/fontes#a-verificar">O que falta verificar</a></li>
           <li><a href="/guias/degustacao">Guia de degustação</a></li>
           <li><a href="/ocasioes">Por ocasião</a></li>
           <li><a href="/sobre">Sobre e aviso legal</a></li>
@@ -80,7 +81,7 @@ const ativo = (h: string) => atual === h || atual.startsWith(h + '/') || (h.star
     </footer>
   </div>
   <div id="av-pop" popover class="av-pop">
-    <p><strong>A verificar.</strong> Não achamos uma fonte confiável para este dado, então preferimos não chutar. A lista completa do que falta está em <a href="/fontes">Fontes</a>.</p>
+    <p><strong>A verificar.</strong> Não achamos uma fonte confiável para este dado, então preferimos não chutar. A lista completa do que falta está na aba <a href="/fontes#a-verificar">Fontes</a>.</p>
     <button class="btn sec" type="button" popovertarget="av-pop" popovertargetaction="hide">Fechar</button>
   </div>
   <script>

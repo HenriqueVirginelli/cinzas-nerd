@@ -21,7 +21,6 @@ const linhas: { k: string; v: string | null; f?: string[] }[] = [
   { k: 'Corpo', v: c.corpo, f: c.fontesCampo.corpo },
   { k: 'Tempo de fumo', v: c.tempo ? `${c.tempo.min === c.tempo.max ? 'cerca de ' + c.tempo.min : c.tempo.min + ' a ' + c.tempo.max} minutos` : null, f: c.fontesCampo.tempo },
 ];
-const host = (u: string) => new URL(u).hostname.replace(/^www\.|^origin\./, '');
 const termos = new Map(glossario.map((g) => [g.termo.toLowerCase(), g]));
 const verbetesLigados = glossario.filter((g) => (g as any).ver?.includes(c.id));
 const parecidos = todos
@@ -58,7 +57,7 @@ const guardar = [
             {linhas.map((l) => (
               <tr>
                 <th scope="row">{l.k}</th>
-                <td>{l.v ? <>{l.v}{l.f && l.f.length > 0 && <a class="fonte" href={l.f[0]} rel="noopener noreferrer" aria-label={`Fonte de ${l.k.toLowerCase()}: ${host(l.f[0])}`}><sup>fonte</sup></a>}</> : <AVerificar campo={l.k} />}</td>
+                <td>{l.v ? <>{l.v}</> : <AVerificar campo={l.k} />}</td>
               </tr>
             ))}
           </tbody>
@@ -94,9 +93,8 @@ const guardar = [
     </div>
 
     <section class="caixa fontes" aria-labelledby="t-fontes">
-      <h2 id="t-fontes">Fontes</h2>
-      <ul>{c.fontes.filter((u) => !c.fontesCampo.preco.includes(u)).map((u) => <li><a href={u} rel="noopener noreferrer">{host(u)}</a></li>)}</ul>
-      {c.divergencias.length > 0 && <><h3>Onde as fontes discordam</h3><ul>{c.divergencias.map((d) => <li>{d}</li>)}</ul></>}
+      <h2 id="t-fontes">De onde vêm estes dados</h2>
+      <p>Cada dado desta ficha tem fonte. Elas ficam todas juntas na aba <a href={`/fontes#${c.id}`}>Fontes</a>{c.divergencias.length > 0 ? ', com os pontos em que discordam' : ''}.</p>
       {verbetesLigados.length > 0 && <p class="secundario">No glossário: {verbetesLigados.map((g, i) => <>{i > 0 && ', '}<a href={`/glossario#${ancora(g.termo)}`}>{g.termo}</a></>)}.</p>}
     </section>
 
@@ -122,8 +120,6 @@ const guardar = [
   .caixa > h2, .caixa > p, .caixa > div, .caixa > ul, .caixa > h3 { padding-inline: var(--e4); }
   .caixa h2 { font-size: var(--t-h4); }
   .caixa .tabela td { font-size: var(--t-1); }
-  .fonte { margin-left: 4px; font-size: var(--t-meta); display: inline-block; padding: 4px; }
-  .fonte sup { vertical-align: super; font-size: inherit; }
   .lead { font-size: 1.0625rem; }
   .notas { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: var(--e2); }
   .notas li { border: 1px solid var(--tinta); padding: 4px 10px; font-size: var(--t-2); }
@@ -131,8 +127,7 @@ const guardar = [
   .nota-grande { font: 600 var(--t-h2)/1 var(--f-titulo); }
   .nota-base { margin-top: calc(var(--e2) * -1); }
   .caixa .atributos { padding: 0 var(--e4) var(--e3); }
-  .fontes ul { padding-left: calc(var(--e4) + 1.2em); }
-  .fontes li { font-size: var(--t-2); overflow-wrap: anywhere; }
+  .fontes { display: grid; gap: var(--e3); }
   .ficha-adv { margin: 0; }
   .parecidos { display: grid; gap: var(--e4); }
   .par-grade { display: grid; gap: var(--e4); }

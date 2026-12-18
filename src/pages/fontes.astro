@@ -11,17 +11,65 @@ const lei = [
   ['Lei nº 15.211/2025 (ECA Digital)', 'https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.pdf'],
   ['Decreto nº 12.880/2026 (regulamenta o ECA Digital)', 'https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/decreto/D12880.htm'],
 ];
+const host = (u: string) => new URL(u).hostname.replace(/^www\.|^origin\./, '');
+const ROTULOS: [string, string][] = [['medidas', 'Medidas e formato'], ['regiao', 'Origem'], ['capa', 'Capa'], ['capote', 'Capote'], ['tripa', 'Tripa'], ['forca', 'Força'], ['corpo', 'Corpo'], ['notas', 'Notas de sabor'], ['tempo', 'Tempo de fumo']];
+const porCharuto = todos.map((c) => {
+  const preco = new Set(c.fontesCampo.preco);
+  const linhas = ROTULOS.map(([k, t]) => ({ t, u: ((c.fontesCampo as any)[k] as string[]).filter((u) => !preco.has(u)) })).filter((l) => l.u.length);
+  const aval = [...new Set(Object.values(c.avaliacao).map((a: any) => a?.fonte).filter(Boolean))] as string[];
+  if (aval.length) linhas.push({ t: 'Avaliação', u: aval });
+  const usadas = new Set(linhas.flatMap((l) => l.u));
+  const outras = c.fontes.filter((u) => !usadas.has(u) && !preco.has(u));
+  if (outras.length) linhas.push({ t: 'Outras', u: outras });
+  return { c, linhas };
+});
+const guias = [
+  ['Umidade e temperatura (guia de armazenamento)', 'A Cigar Aficionado recomenda cerca de 70% e 21 °C. O limite de baixo da faixa, 65% e 16 °C, ainda está a verificar.', 'https://www.cigaraficionado.com/article/top-10-most-asked-questions-about-cigars-15158'],
+  ['Besouro do tabaco (guia de armazenamento)', 'Os ovos eclodem acima de uns 22 °C com umidade acima de 72%.', 'https://www.cigaraficionado.com/article/fighting-tobacco-beetles-1246'],
+  ['Teste do sal (guia de armazenamento)', 'O higrômetro deve marcar 75% depois de mais de 8 horas no saco fechado com sal úmido. Fonte: guia da Cigars International.', ''],
+  ['Método de congelamento (guia de armazenamento)', 'A verificar.', ''],
+  ['Guia de degustação', 'Junta práticas comuns entre fabricantes e revistas especializadas. Ainda sem referência por passo.', ''],
+];
+const editoriais = [
+  ['La Aurora foi fundada em 1903', 'https://www.cigaraficionado.com/article/la-aurora-celebrates-120-years-of-excellence'],
+  ['Joya de Nicarágua é a marca de charutos mais antiga do país', 'https://www.cigaraficionado.com/article/a-half-century-of-joya'],
+  ['Dannemann foi fundada em 1872 em São Félix, Bahia', 'https://dannemann-group.com/our-company/'],
+  ['Oliva Serie V Melanio Figurado, charuto do ano 2014, e Alec Bradley Prensado Churchill, charuto do ano 2011', 'https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection'],
+  ['Montecristo No. 4 entre os cubanos mais vendidos', 'https://www.cgarsltd.co.uk/montecristo-cigar-single-p-508.html'],
+];
 ---
-<Base titulo="Fontes e a verificar" descricao="Todas as fontes do Cinzas Nerd e a lista do que ainda não foi confirmado.">
+<Base titulo="Fontes" descricao="Todas as fontes do Cinzas Nerd e a lista do que ainda não foi confirmado.">
   <article class="pagina fo">
-    <h1>Fontes e "a verificar"</h1>
-    <p class="texto">Cada ficha cita a fonte de cada dado. Aqui está o resumo, e a lista honesta do que ainda falta: <strong>{total} campos em {pend.length} charutos</strong>. Pesquisa feita em dezembro de 2026.</p>
+    <h1>Fontes</h1>
+    <p class="texto">Todas as fontes do site ficam aqui, separadas do texto: por charuto, por guia, pelos fatos que citamos e pela legislação. No fim, a lista honesta do que ainda falta: <strong>{total} campos em {pend.length} charutos</strong>. Pesquisa feita em dezembro de 2026.</p>
+    <nav class="fo-ind" aria-label="Nesta página"><a href="#charutos">Charutos</a><a href="#guias">Guias</a><a href="#fatos">Fatos citados</a><a href="#legislacao">Legislação</a><a href="#a-verificar">A verificar</a></nav>
 
-    <section class="fo-sec"><h2>Sites consultados</h2><ul class="hosts">{hosts.map((h) => <li>{h}</li>)}</ul></section>
+    <section class="fo-sec" id="charutos" aria-labelledby="t-charutos">
+      <h2 id="t-charutos">Charutos</h2>
+      {porCharuto.map(({ c, linhas }) => (
+        <section class="fo-ch" id={c.id} aria-labelledby={`t-${c.id}`}>
+          <h3 id={`t-${c.id}`}><a href={`/charutos/${c.id}`}>{nomeCompleto(c)}</a></h3>
+          <dl class="fo-dl">{linhas.map((l) => <><dt>{l.t}</dt><dd>{l.u.map((u, i) => <>{i > 0 && ', '}<a href={u} rel="noopener noreferrer">{host(u)}</a></>)}</dd></>)}</dl>
+          {c.divergencias.length > 0 && <><h4>Onde as fontes discordam</h4><ul>{c.divergencias.map((d) => <li>{d}</li>)}</ul></>}
+        </section>
+      ))}
+    </section>
 
-    <section class="fo-sec"><h2>Legislação</h2><ul>{lei.map(([t, u]) => <li><a href={u} rel="noopener noreferrer">{t}</a></li>)}</ul></section>
+    <section class="fo-sec" id="guias" aria-labelledby="t-guias">
+      <h2 id="t-guias">Guias</h2>
+      <ul>{guias.map(([t, d, u]) => <li><strong>{t}.</strong> {d}{u && <> <a href={u} rel="noopener noreferrer">{host(u)}</a></>}</li>)}</ul>
+    </section>
 
-    <section class="fo-sec">
+    <section class="fo-sec" id="fatos" aria-labelledby="t-fatos">
+      <h2 id="t-fatos">Fatos citados nas fichas</h2>
+      <ul>{editoriais.map(([t, u]) => <li>{t}. <a href={u} rel="noopener noreferrer">{host(u)}</a></li>)}</ul>
+    </section>
+
+    <section class="fo-sec"><h2>Todos os sites consultados</h2><ul class="hosts">{hosts.map((h) => <li>{h}</li>)}</ul></section>
+
+    <section class="fo-sec" id="legislacao"><h2>Legislação</h2><ul>{lei.map(([t, u]) => <li><a href={u} rel="noopener noreferrer">{t}</a></li>)}</ul></section>
+
+    <section class="fo-sec" id="a-verificar">
       <h2>A verificar, por charuto</h2>
       <div class="scroll">
         <table class="tabela">
@@ -39,4 +87,14 @@ const lei = [
   .hosts { columns: 2; padding-left: 1.2em; }
   .scroll { overflow-x: auto; }
   .fo .tabela th { width: 45%; }
+  .fo-ind { display: flex; flex-wrap: wrap; gap: 0 var(--e4); }
+  .fo-ind a { display: inline-flex; align-items: center; min-height: 44px; font: 500 var(--t-1)/1 var(--f-titulo); }
+  .fo-ch { display: grid; gap: var(--e2); padding-block: var(--e4); border-top: 1px solid var(--divisa); scroll-margin-top: var(--e4); }
+  .fo-ch h3 { font-size: var(--t-h5); }
+  .fo-ch h4 { font: 500 var(--t-1)/1.3 var(--f-titulo); color: var(--tinta-2); }
+  .fo-ch ul { margin: 0; padding-left: 1.2em; font-size: var(--t-2); }
+  .fo-dl { display: grid; grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); gap: var(--e1) var(--e4); margin: 0; font-size: var(--t-2); }
+  .fo-dl dt { font: 500 var(--t-2)/1.5 var(--f-titulo); color: var(--tinta-2); }
+  .fo-dl dd { margin: 0; overflow-wrap: anywhere; }
+  .fo-dl a { display: inline-block; padding-block: 6px; }
 </style>

@@ -3,7 +3,6 @@ import { CRITERIOS, virgula, type Charuto } from '../lib';
 interface Props { c: Charuto; detalhes?: boolean }
 const { c, detalhes = false } = Astro.props;
 const linhas = Object.entries(CRITERIOS).map(([k, nome]) => ({ k, nome, a: (c.avaliacao as any)[k] as null | { nota: number; justificativa: string; fonte: string | null } }));
-const fonteNome = (u: string) => new URL(u).hostname.replace(/^www\.|^origin\./, '');
 ---
 <div class="atributos">
   {linhas.map(({ nome, a }) => (
@@ -17,7 +16,7 @@ const fonteNome = (u: string) => new URL(u).hostname.replace(/^www\.|^origin\./,
         ) : <span class="attr-sem">sem dados</span>}
         <span class="attr-n">{a ? virgula(a.nota) : '–'}</span>
       </div>
-      {detalhes && a && <p class="attr-j">{a.justificativa}{a.fonte && <> <a href={a.fonte} rel="noopener noreferrer">Fonte: {fonteNome(a.fonte)}</a></>}{!a.fonte && ' Cálculo nosso, sobre o preço de referência.'}</p>}
+      {detalhes && a && <p class="attr-j">{a.justificativa}{!a.fonte && ' Cálculo nosso, sobre o preço de referência.'}</p>}
       {detalhes && !a && <p class="attr-j">Não achamos uma revisão que fale disso. O critério fica fora da média.</p>}
     </div>
   ))}
