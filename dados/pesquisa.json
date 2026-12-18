@@ -2,7 +2,7 @@
   {
     "id": "cohiba-siglo-vi",
     "marca": "Cohiba",
-    "linha": "Siglo (Línea 1492: nome da linha a verificar)",
+    "linha": "Línea 1492 (série Siglo)",
     "vitola": {
       "nome": "Siglo VI",
       "tipo": "toro / robusto extra (vitola de galera Cañonazo)"
@@ -13,8 +13,8 @@
     "comprimento_pol": 5.91,
     "bitola": 52,
     "capa": "Cuba",
-    "capote": "a verificar",
-    "tripa": "a verificar",
+    "capote": "Cuba (Vuelta Abajo)",
+    "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -28,7 +28,7 @@
       "grama",
       "especiarias"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 50 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "R$ 305,00 (unidade)",
       "loja": "Comprar Charutos",
@@ -44,7 +44,8 @@
     "resumo_avaliacoes": "Cigar Aficionado: 93 pts, nº 8 do Top 25 de 2021 (ed. 01/01/2022). Descreve fumaça de nozes com espresso, açúcar mascavo e frutas vermelhas secas, final de chocolate; chama de tamanho-bandeira da Cohiba. A nota não comenta construção/queima. Fonte: https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
     "divergencias": [
       "Força: Cigar Aficionado = média-forte; Habanos (post de 2004) fala em 'sabor médio'; James Fox lista corpo médio.",
-      "Habanos chama de 'Cañonazo'; James Fox chama o formato de 'Robusto Extra'; CA classifica como Toro."
+      "Habanos chama de 'Cañonazo'; James Fox chama o formato de 'Robusto Extra'; CA classifica como Toro.",
+      "Força: C.Gars Ltd descreve 'Medium to Full' no texto, mas o ícone de especificação da mesma página marca 'Medium'."
     ],
     "fontes": {
       "vitola_dimensoes": [
@@ -58,7 +59,13 @@
         "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
         "https://jamesfox.ie/products/cohiba-siglo-vi"
       ],
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/cohiba-siglo-cigar-single-p-433.html",
+      "capote_tripa": [
+        "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi",
+        "https://habanos.com/en/tag/siglo-vi-en"
+      ],
+      "linha": "https://www.cgarsltd.co.uk/cohiba-siglo-cigar-single-p-433.html"
     }
   },
   {
@@ -75,8 +82,8 @@
     "comprimento_pol": 4.88,
     "bitola": 50,
     "capa": "Cuba",
-    "capote": "a verificar",
-    "tripa": "a verificar",
+    "capote": "Cuba (Vuelta Abajo)",
+    "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -84,7 +91,7 @@
       "baunilha",
       "amêndoas"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 45 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "R$ 250,00 (unidade)",
       "loja": "Comprar Charutos",
@@ -104,7 +111,12 @@
         "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto"
       ],
       "capa_forca_notas_avaliacao_regiao": "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/cohiba-robustos-cigar-single-p-426.html",
+      "capote_tripa": [
+        "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
+        "https://www.cgarsltd.co.uk/cohiba-robustos-cigar-single-p-426.html"
+      ]
     }
   },
   {
@@ -116,13 +128,13 @@
       "tipo": "torpedo / pirâmide (vitola de galera Pirámide)"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (capote e tripa, segundo C.Gars Ltd; a Habanos S.A. descreve Vuelta Abajo como principal fonte de tabaco dos Habanos)",
     "comprimento_mm": 156,
     "comprimento_pol": 6.14,
     "bitola": 52,
     "capa": "Cuba",
-    "capote": "a verificar",
-    "tripa": "a verificar",
+    "capote": "Cuba (Vuelta Abajo)",
+    "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -135,7 +147,7 @@
       "especiarias",
       "madeira"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 60 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "R$ 190,00 (unidade)",
       "loja": "Comprar Charutos",
@@ -147,7 +159,7 @@
       "depois do jantar"
     ],
     "nivel": "intermediário",
-    "resumo_avaliacoes": "Cigar Aficionado: 93 pts (ed. 01/06/2026). Queima irregular ('bumpy, blistered'), tiragem fácil; abre terroso e evolui para chocolate, uva-passa, mel e pasta de amêndoa, final de couro. Fonte: https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado",
+    "resumo_avaliacoes": "Cigar Aficionado: 93 pts (ed. 01/06/2026). Queima irregular ('bumpy, blistered'), tiragem fácil; abre terroso e evolui para chocolate, uva-passa, mel e pasta de amêndoa, final de couro. Fonte: https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado A CA elegeu o Montecristo No. 2 Cigar of the Year de 2013 (lista 'Cigar of the Year Collection').",
     "divergencias": [],
     "fontes": {
       "vitola_dimensoes": [
@@ -160,7 +172,17 @@
         "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado",
         "https://jamesfox.ie/products/montecristo-no-2"
       ],
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-506.html",
+      "capote_tripa": [
+        "https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado",
+        "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-506.html"
+      ],
+      "regiao": [
+        "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-506.html",
+        "https://www.habanos.com/en/tobacco-paradise/"
+      ],
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection"
     }
   },
   {
@@ -172,13 +194,13 @@
       "tipo": "petit corona (vitola de galera Mareva)"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (capote e tripa, segundo C.Gars Ltd; a Habanos S.A. descreve Vuelta Abajo como principal fonte de tabaco dos Habanos)",
     "comprimento_mm": 129,
     "comprimento_pol": 5.08,
     "bitola": 42,
     "capa": "Cuba",
-    "capote": "a verificar",
-    "tripa": "a verificar",
+    "capote": "Cuba (Vuelta Abajo)",
+    "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média-forte",
     "corpo": "médio (CA: 'medium-bodied balance')",
     "notas_sabor": [
@@ -188,7 +210,7 @@
       "madeira fresca",
       "especiarias"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 30 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "R$ 180,00 (unidade) na Comprar Charutos; R$ 198,00 (R$ 178,20 à vista) na Charutos e Tabacos",
       "loja": "Comprar Charutos / Charutos e Tabacos",
@@ -222,6 +244,15 @@
       "preco": [
         "https://comprarcharutos.com.br/index.php/charuto-cubano-montecristo.html",
         "https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade"
+      ],
+      "tempo_fumo": "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-508.html",
+      "capote_tripa": [
+        "https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona",
+        "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-508.html"
+      ],
+      "regiao": [
+        "https://www.cgarsltd.co.uk/montecristo-cigar-single-p-508.html",
+        "https://www.habanos.com/en/tobacco-paradise/"
       ]
     }
   },
@@ -234,13 +265,13 @@
       "tipo": "robusto"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (capote e tripa, segundo C.Gars Ltd; a Habanos S.A. descreve Vuelta Abajo como principal fonte de tabaco dos Habanos)",
     "comprimento_mm": 124,
     "comprimento_pol": 4.88,
     "bitola": 50,
     "capa": "Cuba",
-    "capote": "a verificar",
-    "tripa": "a verificar",
+    "capote": "Cuba (Vuelta Abajo)",
+    "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -251,7 +282,7 @@
       "caramelo",
       "chá"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 45 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "≈ R$ 171,96 por unidade (derivado da caixa com 25 a R$ 4.299,00; unidade avulsa não listada)",
       "loja": "Comprar Charutos",
@@ -271,7 +302,16 @@
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill",
       "top25_2017": "https://www.cigaraficionado.com/top25cigar/romeo-y-julieta-short-churchill-2017",
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-romeo-y-julieta.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-romeo-y-julieta.html",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/romeo-julieta-short-churchill-cigar-single-p-388.html",
+      "capote_tripa": [
+        "https://www.cigaraficionado.com/ratings/19149/name/romeo-y-julieta-short-churchill",
+        "https://www.cgarsltd.co.uk/romeo-julieta-short-churchill-cigar-single-p-388.html"
+      ],
+      "regiao": [
+        "https://www.cgarsltd.co.uk/romeo-julieta-short-churchill-cigar-single-p-388.html",
+        "https://www.habanos.com/en/tobacco-paradise/"
+      ]
     }
   },
   {
@@ -283,13 +323,13 @@
       "tipo": "robusto"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (capote e tripa, segundo C.Gars Ltd; a Habanos S.A. descreve Vuelta Abajo como principal fonte de tabaco dos Habanos)",
     "comprimento_mm": 124,
     "comprimento_pol": 4.88,
     "bitola": 50,
     "capa": "Cuba",
-    "capote": "a verificar",
-    "tripa": "a verificar",
+    "capote": "Cuba (Vuelta Abajo)",
+    "tripa": "Cuba (Vuelta Abajo)",
     "forca": "média",
     "corpo": "a verificar",
     "notas_sabor": [
@@ -301,7 +341,7 @@
       "avelã",
       "mel"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 45 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "R$ 179,00 (unidade)",
       "loja": "Comprar Charutos",
@@ -316,11 +356,21 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Insider/Cigar Aficionado: 94 pts (11/05/2021); capa plana com três costuras; sabores imediatos de casca de laranja, couro, mineral e baunilha sobre núcleo amadeirado, final de avelã e mel. Também no Top 25 de 2021 da CA (página não lida). Fonte: https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto",
     "divergencias": [
-      "A Partagás é tradicionalmente descrita como forte; a CA marcou este lote como 'Medium'. Confirmar com ficha oficial."
+      "A Partagás é tradicionalmente descrita como forte; a CA marcou este lote como 'Medium'. Confirmar com ficha oficial.",
+      "Força: C.Gars Ltd = 'Full' (forte); Cigar Aficionado = média."
     ],
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto",
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-partagas.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-partagas.html",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/partagas-serie-cigar-single-p-528.html",
+      "capote_tripa": [
+        "https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto",
+        "https://www.cgarsltd.co.uk/partagas-serie-cigar-single-p-528.html"
+      ],
+      "regiao": [
+        "https://www.cgarsltd.co.uk/partagas-serie-cigar-single-p-528.html",
+        "https://www.habanos.com/en/tobacco-paradise/"
+      ]
     }
   },
   {
@@ -448,7 +498,7 @@
       "tipo": "belicoso / figurado (vitola de galera Campana)"
     },
     "pais": "Cuba",
-    "regiao": "a verificar",
+    "regiao": "Vuelta Abajo (capote e tripa, segundo C.Gars Ltd; a Habanos S.A. descreve Vuelta Abajo como principal fonte de tabaco dos Habanos)",
     "comprimento_mm": 140,
     "comprimento_pol": 5.5,
     "bitola": 52,
@@ -468,7 +518,7 @@
       "café",
       "especiarias"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 45 (C.Gars Ltd)",
     "faixa_preco_brl": {
       "valor": "≈ R$ 180,00 por unidade (derivado da caixa com 25 a R$ 4.500,00; unidade avulsa não listada)",
       "loja": "Comprar Charutos",
@@ -482,7 +532,8 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 94 pts (ed. 01/02/2024, caixa jun/2023): ousado e refinado, nozes, mel, caramelo e cacau; elogia tiragem e queima. Também no Top 25 de 2015 e 2020 da CA (páginas não lidas). Fonte: https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado",
     "divergencias": [
-      "Força: CA = média-forte; James Fox = encorpado/forte ('Full body')."
+      "Força: CA = média-forte; James Fox = encorpado/forte ('Full body').",
+      "Força: C.Gars Ltd também = 'Full' (forte), como a James Fox; CA = média-forte."
     ],
     "fontes": {
       "dimensoes_vitola_galera": [
@@ -494,7 +545,12 @@
         "https://www.cigaraficionado.com/ratings/25022/name/bolivar-belicoso-fino-figurado",
         "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino"
       ],
-      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-bolivar.html"
+      "preco": "https://comprarcharutos.com.br/index.php/charuto-cubano-bolivar.html",
+      "tempo_fumo": "https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html",
+      "regiao": [
+        "https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html",
+        "https://www.habanos.com/en/tobacco-paradise/"
+      ]
     }
   },
   {
@@ -508,7 +564,7 @@
     "pais": "República Dominicana",
     "regiao": "a verificar",
     "comprimento_mm": 102,
-    "comprimento_pol": 4.0,
+    "comprimento_pol": 4,
     "bitola": 49,
     "capa": "Camarões (Cameroon)",
     "capote": "República Dominicana",
@@ -557,7 +613,7 @@
     "pais": "República Dominicana",
     "regiao": "a verificar",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 43,
     "capa": "Equador (CA); Cigars International lista 'Ecuador Connecticut e Ecuador Sungrown' para a linha",
     "capote": "República Dominicana",
@@ -607,7 +663,7 @@
     "pais": "República Dominicana",
     "regiao": "a verificar",
     "comprimento_mm": 152,
-    "comprimento_pol": 6.0,
+    "comprimento_pol": 6,
     "bitola": 54,
     "capa": "Equador Sumatra",
     "capote": "República Dominicana",
@@ -711,7 +767,7 @@
     "pais": "República Dominicana",
     "regiao": "a verificar",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Equador Habano",
     "capote": "Corojo dominicano",
@@ -805,7 +861,7 @@
     "pais": "Nicarágua",
     "regiao": "a verificar",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 52,
     "capa": "Equador Sumatra",
     "capote": "Nicarágua",
@@ -833,13 +889,15 @@
       "fim de semana"
     ],
     "nivel": "intermediário",
-    "resumo_avaliacoes": "Cigars International cita avaliação de 96 pts ('notas ricas de couro, café, caramelo e madeira') e 'nº 1 de 2014 / nº 8 de 2020', sem deixar claro se se refere ao Robusto ou a outra vitola da linha. Notas próprias da CA para o Robusto existem (ratings 23451, 19454) mas não foram lidas. Fonte: https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab",
+    "resumo_avaliacoes": "Cigar Aficionado: 91 pts (ed. 01/04/2022): robusto ousado e apimentado, bem feito; queima muito uniforme e tiragem aberta e fácil; final de folha fresca com toque amadeirado e acidulado. A CA também incluiu o Robusto no Top 25 de 2016 (página não lida). O Cigar of the Year de 2014 foi o Melanio Figurado, não o Robusto. Fonte: https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto",
     "divergencias": [
-      "Atribuição das distinções (96 pts, nº 1 de 2014) à vitola Robusto não confirmada — a verificar."
+      "Distinções citadas pela Cigars International: o nº 1 de 2014 da CA é o Serie V Melanio Figurado (lista 'Cigar of the Year Collection'), não o Robusto; os 96 pts provavelmente também se referem a outra vitola."
     ],
     "fontes": {
       "dimensoes_capa_capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/oliva-serie-v-melanio/1OD-PM.html?tab=review-tab",
-      "avaliacao_nao_lida": "https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto"
+      "avaliacao": "https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto",
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection",
+      "top25_2016_nao_lida": "https://www.cigaraficionado.com/top25cigar/oliva-serie-v-melanio-robusto-2016"
     }
   },
   {
@@ -882,14 +940,15 @@
       "depois do jantar"
     ],
     "nivel": "avançado",
-    "resumo_avaliacoes": "Cigar Aficionado: 90 pts (ed. 01/12/2019): capa de pátina cor de ferrugem; começa bem forte, terroso e com café, depois suaviza para caramelo e final de carvalho. Fonte: https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
+    "resumo_avaliacoes": "Cigar Aficionado: 90 pts (ed. 01/12/2019): capa de pátina cor de ferrugem; começa bem forte, terroso e com café, depois suaviza para caramelo e final de carvalho. Fonte: https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed A CA elegeu o My Father Le Bijou 1922 Torpedo Cigar of the Year de 2015 (lista 'Cigar of the Year Collection').",
     "divergencias": [
       "Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.",
       "Comprimento: CI 6.1\"; CA 6 1/8\"."
     ],
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
-      "capa_capote_tripa_notas": "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab"
+      "capa_capote_tripa_notas": "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab",
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection"
     }
   },
   {
@@ -906,7 +965,7 @@
     "comprimento_pol": 4.75,
     "bitola": 60,
     "capa": "Criollo nicaraguense",
-    "capote": "a verificar",
+    "capote": "Nicarágua (CA)",
     "tripa": "Nicarágua (com bastante ligero)",
     "forca": "forte",
     "corpo": "muito encorpado (Cigars International)",
@@ -928,14 +987,15 @@
       "depois do jantar"
     ],
     "nivel": "avançado",
-    "resumo_avaliacoes": "Cigars International descreve 'muscle cigar' muito encorpado, abertura picante que fica rica e macia; cita 91 pts (Cigar Insider) e 93 pts para a linha. Páginas da CA específicas do Gran Consul existem mas não foram lidas. Fonte: https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab",
+    "resumo_avaliacoes": "Cigar Insider/Cigar Aficionado: 92 pts (28/09/2021): belicoso curto e grosso; queima uniforme e boa tiragem; abre com couro e adoça para avelã, chocolate, mel e madeira, que voltam no final longo. Cigars International cita 91 pts (Cigar Insider) e 93 pts para a linha. Fonte: https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado",
     "divergencias": [
-      "Comprimento listado como 4.7\" na CI; convertido para 4 3/4\" (121 mm) — confirmar medida oficial.",
-      "Capa: a mesma página menciona capa Criollo nicaraguense e, na review da equipe, semente equatoriana cultivada na Nicarágua."
+      "Comprimento listado como 4.7\" na CI; a Cigar Aficionado dá 4 3/4\" x 60, o que confirma a conversão para 121 mm.",
+      "Capa: a mesma página menciona capa Criollo nicaraguense e, na review da equipe, semente equatoriana cultivada na Nicarágua.",
+      "Força: Cigars International = forte/muito encorpado; Cigar Aficionado = média-forte."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab",
-      "avaliacao_nao_lida": "https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado"
+      "capote_dimensoes_avaliacao": "https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado"
     }
   },
   {
@@ -949,7 +1009,7 @@
     "pais": "Nicarágua",
     "regiao": "a verificar",
     "comprimento_mm": 152,
-    "comprimento_pol": 6.0,
+    "comprimento_pol": 6,
     "bitola": 54,
     "capa": "Equador Connecticut",
     "capote": "Nicarágua",
@@ -993,7 +1053,7 @@
     "pais": "Honduras",
     "regiao": "Vale de Jamastrán",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Corojo (hondurenho, 5ª folha)",
     "capote": "Corojo hondurenho",
@@ -1020,13 +1080,15 @@
       "fim de semana"
     ],
     "nivel": "avançado",
-    "resumo_avaliacoes": "Cigars International cita 93 pts (fonte não nomeada; o texto fala em 'belicoso escuro', inconsistente com o Robusto). Ratings da CA para o Robusto (24516, 21770) existem mas não foram lidos. a verificar para construção/queima.",
+    "resumo_avaliacoes": "Cigar Aficionado: 88 pts (ed. 01/02/2020): capa brilhante; fumaça de couro com pimenta-do-reino, cacau e fundo terroso; queima irregular, mas boa tiragem; final picante e seco. Fonte: https://www.cigaraficionado.com/ratings/21770/name/camacho-corojo-robusto",
     "divergencias": [
-      "Citação de 93 pts na CI descreve um belicoso, não o Robusto."
+      "Citação de 93 pts na CI descreve um belicoso, não o Robusto.",
+      "Força: Cigars International = forte; Cigar Aficionado = média-forte."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab",
-      "avaliacao_nao_lida": "https://www.cigaraficionado.com/ratings/24516/name/camacho-corojo-robusto-robusto"
+      "avaliacao_nao_lida": "https://www.cigaraficionado.com/ratings/24516/name/camacho-corojo-robusto-robusto",
+      "avaliacao": "https://www.cigaraficionado.com/ratings/21770/name/camacho-corojo-robusto"
     }
   },
   {
@@ -1043,7 +1105,7 @@
     "comprimento_pol": 5.5,
     "bitola": 50,
     "capa": "Equador Sumatra (envelhecida 10 anos)",
-    "capote": "a verificar",
+    "capote": "Nicarágua (CA)",
     "tripa": "República Dominicana e Nicarágua",
     "forca": "média",
     "corpo": "médio",
@@ -1066,11 +1128,14 @@
       "fim de tarde"
     ],
     "nivel": "intermediário",
-    "resumo_avaliacoes": "Cigars International cita 91 pts: 'charuto grosso, de corpo médio, cheio de café e terra'. Construção/queima a verificar. Rating da CA (15735) localizado, não lido. Fonte: https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab",
-    "divergencias": [],
+    "resumo_avaliacoes": "Cigar Aficionado: 89 pts (ed. 01/08/2012): charuto escuro de construção uniforme, tiragem macia e queima regular; abre tostado e amadeirado, adoça com nota de nougat e mantém fundo terroso. Cigars International cita 91 pts ('corpo médio, café e terra'). Fonte: https://www.cigaraficionado.com/ratings/15735/name/rocky-patel-vintage-1992-robusto-toro",
+    "divergencias": [
+      "A CA classifica o Robusto (5 1/2 x 50) como 'Toro'; há também uma nota mais antiga da CA (rating 9280) não lida."
+    ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab",
-      "preco": "https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel"
+      "preco": "https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel",
+      "capote_avaliacao": "https://www.cigaraficionado.com/ratings/15735/name/rocky-patel-vintage-1992-robusto-toro"
     }
   },
   {
@@ -1084,7 +1149,7 @@
     "pais": "Honduras",
     "regiao": "Trojes (capa)",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Corojo hondurenho (Trojes)",
     "capote": "Nicarágua",
@@ -1109,13 +1174,15 @@
       "fim de semana"
     ],
     "nivel": "avançado",
-    "resumo_avaliacoes": "Cigars International cita 96 pts e 'Top Cigar of 2011' para a linha (vitola avaliada não especificada). Rating da CA para o Robusto (16988) localizado, não lido. Construção/queima a verificar. Fonte: https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab",
+    "resumo_avaliacoes": "Cigar Aficionado: 92 pts (ed. 01/01/2014), nº 24 do Top 25 de 2013: construção elogiada como à altura de quase qualquer charuto; capa prensada e oleosa de Trojes; cacau em pó e baunilha, com cedro e toque de frutas secas. Não comenta tiragem/queima. Fonte: https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto",
     "divergencias": [
-      "Distinção de 2011 pode referir-se a outra vitola da linha — a verificar."
+      "Distinção 'Top Cigar of 2011' citada pela Cigars International refere-se ao Prensado Churchill (Cigar of the Year 2011 da CA), não ao Robusto.",
+      "Força: Cigars International = forte; Cigar Aficionado = média-forte."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab",
-      "avaliacao_nao_lida": "https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto"
+      "avaliacao": "https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto",
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection"
     }
   },
   {
@@ -1134,7 +1201,7 @@
     "capa": "Equador Sumatra (natural); Connecticut Broadleaf na versão maduro",
     "capote": "Connecticut Broadleaf",
     "tripa": "República Dominicana, Honduras e Nicarágua",
-    "forca": "a verificar",
+    "forca": "média-forte",
     "corpo": "a verificar",
     "notas_sabor": [
       "terroso",
@@ -1152,13 +1219,15 @@
       "com café",
       "pausa curta"
     ],
-    "nivel": "intermediário (estimado; força não confirmada)",
+    "nivel": "intermediário (estimado)",
     "resumo_avaliacoes": "Cigars International cita 93 pts e 'nº 12 de 2018' (vitola não especificada); descreve blend denso, terroso e doce, 'suave com alguma picância'. Construção/queima a verificar. Fonte: https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab",
     "divergencias": [
-      "Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida."
+      "Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida.",
+      "Força: JR Cigars (Punch Rothschild, mesmo blend: capa Ecuador Sumatra EMS, capote Connecticut Broadleaf, tripa RD/Honduras/Nicarágua) = 'Medium - Full'; Cigars International ambígua."
     ],
     "fontes": {
-      "todos_os_campos": "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab"
+      "todos_os_campos": "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab",
+      "forca": "https://www.jrcigars.com/item/punch/rothschild/PUR.html"
     }
   },
   {
@@ -1219,7 +1288,7 @@
     "pais": "Brasil",
     "regiao": "Bahia (plantação próxima a Salvador)",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Mata Fina (Brasil)",
     "capote": "Brasil (tipo a verificar)",
@@ -1268,7 +1337,7 @@
     "pais": "Brasil",
     "regiao": "a verificar",
     "comprimento_mm": 127,
-    "comprimento_pol": 5.0,
+    "comprimento_pol": 5,
     "bitola": 50,
     "capa": "Arapiraca (Brasil)",
     "capote": "Mata Fina (Brasil)",

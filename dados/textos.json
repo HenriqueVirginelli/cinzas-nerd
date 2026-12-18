@@ -15,7 +15,7 @@
  "aval": {"construcao": [8, "Tiragem fácil, segundo a revisão.", "cigaraficionado"], "queima": [6, "A revisão descreve queima irregular, com a capa enrugando.", "cigaraficionado"], "complexidade": [9, "Abre terroso e passa por cinco notas até o couro do fim.", "cigaraficionado"], "custo_beneficio": [7.5, "Preço de cubano médio para um dos figurados mais conhecidos.", "preco"]}
 },
 "montecristo-no-4": {
- "descricao": "Durante décadas, o charuto cubano mais vendido do mundo. É uma petit corona: fino, curto, direto. Pimenta-do-reino e café cremoso em equilíbrio, sem drama. Bom para descobrir se você gosta de charuto cubano sem gastar uma tarde inteira.",
+ "descricao": "Por muito tempo, um dos charutos cubanos mais vendidos do mundo. É uma petit corona: fino, curto, direto. Pimenta-do-reino e café cremoso em equilíbrio, sem drama. Bom para descobrir se você gosta de charuto cubano sem gastar uma tarde inteira.",
  "como_apreciar": "Corte reto. Funciona depois do almoço, com um café coado. Fume devagar, porque bitola fina esquenta rápido.",
  "aval": {"construcao": [8.5, "Tiragem uniforme, segundo a revisão.", "cigaraficionado"], "queima": [8.5, "Queima uniforme, segundo a revisão.", "cigaraficionado"], "complexidade": [7, "Perfil equilibrado e direto, sem muitas mudanças.", "cigaraficionado"], "custo_beneficio": [7, "Barato entre os cubanos, mas é um charuto pequeno.", "preco"]}
 },
@@ -75,7 +75,7 @@
  "aval": {"construcao": [8.5, "Tiragem rica e fumaça densa, segundo a revisão.", "cigaraficionado"], "queima": [7, "A cinza descama, o que a revisão registra.", "cigaraficionado"], "complexidade": [8.5, "Seis notas, com base doce que sustenta o café.", "cigaraficionado"], "custo_beneficio": null}
 },
 "oliva-serie-v-melanio-robusto": {
- "descricao": "A linha Melanio foi eleita charuto do ano pela Cigar Aficionado em 2014. Capa Sumatra do Equador sobre tabaco nicaraguense: pimenta, pão fresco, cacau amargo e café cremoso. Força média-forte que não atropela.",
+ "descricao": "O Melanio Figurado, da mesma linha, foi eleito charuto do ano pela Cigar Aficionado em 2014. Capa Sumatra do Equador sobre tabaco nicaraguense: pimenta, pão fresco, cacau amargo e café cremoso. Força média-forte que não atropela.",
  "como_apreciar": "Corte reto. Depois do jantar. Combina com rum envelhecido.",
  "aval": {"construcao": null, "queima": null, "complexidade": [8, "Sete notas citadas, com pimenta e cacau em contraste.", "cigarsinternational"], "custo_beneficio": null}
 },
@@ -85,7 +85,7 @@
  "aval": {"construcao": null, "queima": null, "complexidade": [8.5, "A revisão descreve uma mudança clara de força e sabor ao longo do charuto.", "cigaraficionado"], "custo_beneficio": null}
 },
 "joya-de-nicaragua-antano-1970-gran-consul": {
- "descricao": "Bitola 60 e comprimento curto: parece um toco. A Joya de Nicarágua é a fábrica mais antiga do país, e o Antaño é a linha mais forte dela, cheia de ligero. Abre picante e depois fica rico e macio. Charuto para quem já sabe o que está fazendo.",
+ "descricao": "Bitola 60 e comprimento curto: parece um toco. A Joya de Nicarágua é a marca de charutos mais antiga do país, e o Antaño é a linha mais forte dela, cheia de ligero. Abre picante e depois fica rico e macio. Charuto para quem já sabe o que está fazendo.",
  "como_apreciar": "Use corte em V ou perfurador para não abrir demais a cabeça larga. Coma antes. Água do lado.",
  "aval": {"construcao": null, "queima": null, "complexidade": [7, "Perfil intenso, com poucas notas citadas.", "cigarsinternational"], "custo_beneficio": null}
 },
@@ -105,12 +105,12 @@
  "aval": {"construcao": null, "queima": null, "complexidade": [7, "Quatro notas, perfil estável.", "cigarsinternational"], "custo_beneficio": null}
 },
 "alec-bradley-prensado-robusto": {
- "descricao": "Prensado em caixa e montado com Corojo de Trojes, uma região hondurenha na fronteira com a Nicarágua. Tostado, café e uma nota de pimentão vermelho doce que não aparece em quase nenhum outro charuto. A linha foi charuto do ano da Cigar Aficionado em 2011.",
+ "descricao": "Prensado em caixa e montado com Corojo de Trojes, uma região hondurenha na fronteira com a Nicarágua. Tostado, café e uma nota de pimentão vermelho doce que não aparece em quase nenhum outro charuto. O Prensado Churchill, da mesma linha, foi charuto do ano da Cigar Aficionado em 2011.",
  "como_apreciar": "Corte reto. Depois do jantar.",
  "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
 },
 "punch-clasico-rothschild": {
- "descricao": "Atenção: este é o Punch feito em Honduras, não o cubano de mesmo nome. As duas marcas seguiram caminhos separados depois da revolução. O Rothschild é curto e grosso, terroso e doce, com um pouco de pimenta.",
+ "descricao": "Atenção: este é o Punch feito em Honduras, não o cubano de mesmo nome. São charutos diferentes, de fábricas e tabacos diferentes. O Rothschild é curto e grosso, terroso e doce, com um pouco de pimenta.",
  "como_apreciar": "Corte reto. Cabe num intervalo de café.",
  "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
 },
@@ -130,7 +130,7 @@
  "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
 },
 "dannemann-artist-line-robusto": {
- "descricao": "A Dannemann foi fundada em 1873 em São Félix, na Bahia, por um alemão. A Artist Line tem capa escura, quase preta. Os dados técnicos ainda estão quase todos a verificar, então a ficha está mais curta do que deveria.",
+ "descricao": "A Dannemann foi fundada em 1872 em São Félix, na Bahia, por um alemão. A Artist Line tem capa escura, quase preta. Os dados técnicos ainda estão quase todos a verificar, então a ficha está mais curta do que deveria.",
  "como_apreciar": "Corte reto. Depois do almoço.",
  "aval": {"construcao": null, "queima": null, "complexidade": null, "custo_beneficio": null}
 }

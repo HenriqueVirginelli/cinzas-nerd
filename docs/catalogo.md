@@ -51,28 +51,36 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 
 - **cohiba-siglo-vi**: Força: Cigar Aficionado = média-forte; Habanos (post de 2004) fala em 'sabor médio'; James Fox lista corpo médio.
 - **cohiba-siglo-vi**: Habanos chama de 'Cañonazo'; James Fox chama o formato de 'Robusto Extra'; CA classifica como Toro.
+- **cohiba-siglo-vi**: Força: C.Gars Ltd descreve 'Medium to Full' no texto, mas o ícone de especificação da mesma página marca 'Medium'.
 - **montecristo-no-4**: A ficha da Charutos e Tabacos traz 'Comprimento 140 mm' e, na mesma página, '129 mm x 16 mm'; Habanos e cubancigarwebsite dão 129 mm x 42.
 - **montecristo-no-4**: Preço diverge entre lojas (R$ 180 vs R$ 198).
 - **romeo-y-julieta-short-churchills**: Força: rótulo da CA aparece deslocado no layout da página (lido como 'Medium'); confirmar.
 - **partagas-serie-d-no-4**: A Partagás é tradicionalmente descrita como forte; a CA marcou este lote como 'Medium'. Confirmar com ficha oficial.
+- **partagas-serie-d-no-4**: Força: C.Gars Ltd = 'Full' (forte); Cigar Aficionado = média.
 - **h-upmann-magnum-50**: Comprimento: Cigars Lover 160 mm; C.Gars Ltd 6 1/4" (~159 mm); Cigar Aficionado 6 3/8" (~162 mm).
 - **h-upmann-magnum-50**: Lançado como Edición Limitada 2005 e regular desde 2008 (C.Gars Ltd).
 - **hoyo-de-monterrey-epicure-no-2**: Força: Cigar Aficionado = média; James Fox = suave.
 - **bolivar-belicosos-finos**: Força: CA = média-forte; James Fox = encorpado/forte ('Full body').
+- **bolivar-belicosos-finos**: Força: C.Gars Ltd também = 'Full' (forte), como a James Fox; CA = média-forte.
 - **arturo-fuente-hemingway-short-story**: Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média.
 - **davidoff-signature-2000**: Tipo exato de capa (Connecticut-seed vs sun grown equatoriana) não confirmado em fonte oficial; site Davidoff EUA retornou 404.
 - **la-flor-dominicana-double-ligero-chisel**: Força: Cigars International = Full (forte); Cigar Aficionado = média-forte.
 - **ashton-vsg-robusto**: Bitola: Cigars International e Neptune Cigar = 5 1/2 x 50; Cigar Country = 5 1/2 x 52.
 - **ashton-vsg-robusto**: Review da Halfwheel bloqueada (robots) — não lida.
 - **padron-1964-anniversary-exclusivo**: Força: CA = média-forte; Cigars International (perfil da linha) = Full.
-- **oliva-serie-v-melanio-robusto**: Atribuição das distinções (96 pts, nº 1 de 2014) à vitola Robusto não confirmada — a verificar.
+- **oliva-serie-v-melanio-robusto**: Distinções citadas pela Cigars International: o nº 1 de 2014 da CA é o Serie V Melanio Figurado (lista 'Cigar of the Year Collection'), não o Robusto; os 96 pts provavelmente também se referem a outra vitola.
 - **my-father-le-bijou-1922-torpedo**: Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.
 - **my-father-le-bijou-1922-torpedo**: Comprimento: CI 6.1"; CA 6 1/8".
-- **joya-de-nicaragua-antano-1970-gran-consul**: Comprimento listado como 4.7" na CI; convertido para 4 3/4" (121 mm) — confirmar medida oficial.
+- **joya-de-nicaragua-antano-1970-gran-consul**: Comprimento listado como 4.7" na CI; a Cigar Aficionado dá 4 3/4" x 60, o que confirma a conversão para 121 mm.
 - **joya-de-nicaragua-antano-1970-gran-consul**: Capa: a mesma página menciona capa Criollo nicaraguense e, na review da equipe, semente equatoriana cultivada na Nicarágua.
+- **joya-de-nicaragua-antano-1970-gran-consul**: Força: Cigars International = forte/muito encorpado; Cigar Aficionado = média-forte.
 - **camacho-corojo-robusto**: Citação de 93 pts na CI descreve um belicoso, não o Robusto.
-- **alec-bradley-prensado-robusto**: Distinção de 2011 pode referir-se a outra vitola da linha — a verificar.
+- **camacho-corojo-robusto**: Força: Cigars International = forte; Cigar Aficionado = média-forte.
+- **rocky-patel-vintage-1992-robusto**: A CA classifica o Robusto (5 1/2 x 50) como 'Toro'; há também uma nota mais antiga da CA (rating 9280) não lida.
+- **alec-bradley-prensado-robusto**: Distinção 'Top Cigar of 2011' citada pela Cigars International refere-se ao Prensado Churchill (Cigar of the Year 2011 da CA), não ao Robusto.
+- **alec-bradley-prensado-robusto**: Força: Cigars International = forte; Cigar Aficionado = média-forte.
 - **punch-clasico-rothschild**: Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida.
+- **punch-clasico-rothschild**: Força: JR Cigars (Punch Rothschild, mesmo blend: capa Ecuador Sumatra EMS, capote Connecticut Broadleaf, tripa RD/Honduras/Nicarágua) = 'Medium - Full'; Cigars International ambígua.
 - **dona-flor-selecao-robusto**: Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'.
 - **alonso-menendez-robusto**: Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido.
 - **dannemann-artist-line-robusto**: Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50).
@@ -129,6 +137,13 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50
 - https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/
 - https://www.casadelpuro.de/en/alonso-menendez-robusto.html
+- https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html
+- https://www.cgarsltd.co.uk/cohiba-robustos-cigar-single-p-426.html
+- https://www.cgarsltd.co.uk/cohiba-siglo-cigar-single-p-433.html
+- https://www.cgarsltd.co.uk/montecristo-cigar-single-p-506.html
+- https://www.cgarsltd.co.uk/montecristo-cigar-single-p-508.html
+- https://www.cgarsltd.co.uk/partagas-serie-cigar-single-p-528.html
+- https://www.cgarsltd.co.uk/romeo-julieta-short-churchill-cigar-single-p-388.html
 - https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2
 - https://www.charutosetabacos.net/charuto-dona-flor-selecao-robusto-unidade
 - https://www.charutosetabacos.net/charuto-montecristo-no-4-unidade
@@ -137,6 +152,8 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.charutosetabacos.net/charutos/outros-paises/arturo-fuente
 - https://www.charutosetabacos.net/charutos/outros-paises/davidoff
 - https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel
+- https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection
+- https://www.cigaraficionado.com/ratings/15735/name/rocky-patel-vintage-1992-robusto-toro
 - https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto
 - https://www.cigaraficionado.com/ratings/15824/name/montecristo-no-4-petit-corona
 - https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto
@@ -144,6 +161,7 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.cigaraficionado.com/ratings/19455/name/hoyo-de-monterrey-epicure-no-2-robusto
 - https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed
 - https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo
+- https://www.cigaraficionado.com/ratings/21770/name/camacho-corojo-robusto
 - https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto
 - https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel
 - https://www.cigaraficionado.com/ratings/22893/name/partagas-serie-d-no-4-robusto
@@ -155,6 +173,7 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story
 - https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000
 - https://www.cigaraficionado.com/ratings/26763/name/montecristo-no-2-figurado
+- https://www.cigaraficionado.com/top25cigar/oliva-serie-v-melanio-robusto-2016
 - https://www.cigaraficionado.com/top25cigar/romeo-y-julieta-short-churchill-2017
 - https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab
 - https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab
@@ -174,3 +193,5 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001
 - https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537
 - https://www.habanos.com/en/principal-shapes-sizes/
+- https://www.habanos.com/en/tobacco-paradise/
+- https://www.jrcigars.com/item/punch/rothschild/PUR.html
