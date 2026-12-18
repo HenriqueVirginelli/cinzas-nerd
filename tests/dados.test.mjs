@@ -60,3 +60,7 @@ test('força exibida é sempre do vocabulário', () => {
 test('nenhuma loja brasileira online aparece nas fontes', () => {
   for (const c of montar()) assert.ok(!c.fontes.some((u) => /\.com\.br|charutosetabacos/.test(u)), c.id);
 });
+
+test('divergências sem URL solta nem nome de loja brasileira', () => {
+  for (const c of montar()) for (const d of c.divergencias) assert.ok(!/https?:|Charutos e Tabacos|\.com\.br/.test(d), `${c.id}: ${d}`);
+});

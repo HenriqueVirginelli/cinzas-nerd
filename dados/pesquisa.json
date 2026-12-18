@@ -72,7 +72,7 @@
   {
     "id": "cohiba-robustos",
     "marca": "Cohiba",
-    "linha": "Clásica (nome da linha a verificar)",
+    "linha": "Línea Clásica",
     "vitola": {
       "nome": "Robustos",
       "tipo": "robusto (vitola de galera Robusto)"
@@ -118,7 +118,11 @@
         "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
         "https://www.cgarsltd.co.uk/cohiba-robustos-cigar-single-p-426.html"
       ],
-      "corpo": "https://jamesfox.ie/en-us/products/cohiba-robusto"
+      "corpo": "https://jamesfox.ie/en-us/products/cohiba-robusto",
+      "linha": [
+        "https://habanos.com/?p=1018183",
+        "https://archivo.revistasexcelencias.com/excellences/habanos-festival-2016/special/cohiba-brand%E2%80%99s-long-road"
+      ]
     }
   },
   {
@@ -502,7 +506,7 @@
   {
     "id": "bolivar-belicosos-finos",
     "marca": "Bolívar",
-    "linha": "Clásica (nome da linha a verificar)",
+    "linha": "produção regular (linha principal)",
     "vitola": {
       "nome": "Belicosos Finos",
       "tipo": "belicoso / figurado (vitola de galera Campana)"
@@ -561,7 +565,8 @@
         "https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html",
         "https://www.habanos.com/en/tobacco-paradise/"
       ],
-      "corpo": "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino"
+      "corpo": "https://jamesfox.ie/en-us/collections/vendors/products/bolivar-belicoso-fino",
+      "linha": "https://cubancigarwebsite.com/es-es/cigar/bolivar/belicosos-finos"
     }
   },
   {
@@ -589,7 +594,7 @@
       "creme",
       "especiarias"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 47",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -605,12 +610,14 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 90 pts (ed. 01/02/2025): apesar do formato irregular, queima uniforme e boa tiragem; tostado com pasta de amêndoa, mel e creme; alguns provadores acharam a tiragem aberta demais. Fonte: https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story",
     "divergencias": [
-      "Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média."
+      "Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média.",
+      "Força: JR Cigars = 'Mellow - Medium' (suave-média); C.Gars Ltd = 'Medium'."
     ],
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story",
       "capote_tripa_formato": "https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab",
-      "preco": "https://www.charutosetabacos.net/charutos/outros-paises/arturo-fuente"
+      "preco": "https://www.charutosetabacos.net/charutos/outros-paises/arturo-fuente",
+      "tempo_fumo": "https://halfwheel.com/review-arturo-fuente-hemingway-short-story/108/"
     }
   },
   {
@@ -630,7 +637,7 @@
     "capote": "República Dominicana",
     "tripa": "República Dominicana",
     "forca": "suave-média",
-    "corpo": "a verificar",
+    "corpo": "suave",
     "notas_sabor": [
       "amêndoa",
       "mel",
@@ -655,13 +662,19 @@
     "nivel": "iniciante",
     "resumo_avaliacoes": "Cigar Aficionado: 90 pts (ed. 01/06/2026): corona fina e clara, queima uniforme, fumaça densa de amêndoa, mel, biscoito graham e figo seco, em equilíbrio. Fonte: https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
     "divergencias": [
-      "Tipo exato de capa (Connecticut-seed vs sun grown equatoriana) não confirmado em fonte oficial; site Davidoff EUA retornou 404."
+      "Tipo exato de capa (Connecticut-seed vs sun grown equatoriana) não confirmado em fonte oficial; site Davidoff EUA retornou 404.",
+      "Tempo de fumo: James Fox = 30–45 min; C.Gars Ltd = ≈ 25 min.",
+      "Capote: James Fox = República Dominicana; Cigar Country = híbrido equatoriano."
     ],
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/26726/name/davidoff-signature-2000",
       "capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/davidoff-signature-series/DV5-PM.html",
       "preco": "https://www.charutosetabacos.net/charutos/outros-paises/davidoff",
-      "tempo_fumo": "https://www.cgarsltd.co.uk/davidoff-signature-2000-cigar-single-p-10560.html"
+      "tempo_fumo": "https://www.cgarsltd.co.uk/davidoff-signature-2000-cigar-single-p-10560.html",
+      "corpo": [
+        "https://jamesfox.ie/products/davidoff-signature-2000",
+        "https://cigarcountry.com/product/davidoff-signature-2000/"
+      ]
     }
   },
   {
@@ -681,7 +694,7 @@
     "capote": "República Dominicana",
     "tripa": "República Dominicana",
     "forca": "forte",
-    "corpo": "a verificar",
+    "corpo": "encorpado",
     "notas_sabor": [
       "terra",
       "tostado",
@@ -692,7 +705,7 @@
       "couro",
       "cedro"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 60–70",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -706,12 +719,15 @@
     "nivel": "avançado",
     "resumo_avaliacoes": "Cigar Aficionado: 91 pts (ed. 01/06/2020): cabeça em cunha tira bem; núcleo ousado de terra e tostado, com uva-passa e alcaçuz, final doce e amadeirado. Fonte: https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel",
     "divergencias": [
-      "Força: Cigars International = Full (forte); Cigar Aficionado = média-forte."
+      "Força: Cigars International = Full (forte); Cigar Aficionado = média-forte.",
+      "Corpo: o dado de corpo encorpado é da linha Double Ligero (versão de capa natural), sem especificação própria da Chisel."
     ],
     "fontes": {
       "dimensoes_capa_avaliacao": "https://www.cigaraficionado.com/ratings/22004/name/la-flor-dominicana-double-ligero-chisel",
       "capa_capote_tripa_forca_notas": "https://www.cigarsinternational.com/product/la-flor-dominicana-double-ligero/FWN-PM.html?tab=review-tab",
-      "regiao": "https://www.cigarsdirect.com/blogs/blog/cigar-spotlight-la-flor-dominicana-double-ligero"
+      "regiao": "https://www.cigarsdirect.com/blogs/blog/cigar-spotlight-la-flor-dominicana-double-ligero",
+      "corpo": "https://www.cigars.com/la-flor-dominicana-cigars/la-flor-dominicana-double-ligero",
+      "tempo_fumo": "https://hespokestyle.com/la-flor-dominicana-double-ligero-review/"
     }
   },
   {
@@ -731,7 +747,7 @@
     "capote": "República Dominicana",
     "tripa": "República Dominicana",
     "forca": "forte",
-    "corpo": "a verificar",
+    "corpo": "encorpado",
     "notas_sabor": [
       "terra",
       "cedro",
@@ -766,7 +782,8 @@
         "https://cigarcountry.com/ashton-vsg-robusto-review"
       ],
       "capa_capote_tripa_forca": "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab",
-      "notas_tempo_avaliacao": "https://cigarcountry.com/ashton-vsg-robusto-review"
+      "notas_tempo_avaliacao": "https://cigarcountry.com/ashton-vsg-robusto-review",
+      "corpo": "https://cigarcountry.com/product/ashton-vsg-robusto"
     }
   },
   {
@@ -778,7 +795,7 @@
       "tipo": "robusto"
     },
     "pais": "República Dominicana",
-    "regiao": "a verificar",
+    "regiao": "Vale do Cibao (tripa dominicana)",
     "comprimento_mm": 127,
     "comprimento_pol": 5,
     "bitola": 50,
@@ -809,10 +826,14 @@
     ],
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 90 pts (ed. 01/10/2012): depois de aquecer, sabores de corpo médio de especiaria e couro, com amêndoa e cedro. Sem comentário de construção no trecho lido. Fonte: https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto",
-    "divergencias": [],
+    "divergencias": [
+      "Capa e capote: Cigars International = capa Equador Habano e capote Corojo dominicano; Cigarworld = capa Sumatra sun grown do Equador e capote Mata Fina brasileiro; Cigar Country também dá capote do Brasil.",
+      "Tripa: Cigarworld e Cigar Country incluem tabaco brasileiro além de RD, Nicarágua e Peru."
+    ],
     "fontes": {
       "dimensoes_capa_capote_tripa_forca_corpo_notas": "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab",
-      "avaliacao": "https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto"
+      "avaliacao": "https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto",
+      "regiao": "https://www.cigarworld.de/en/zigarren/dominikanische-republik/la-aurora-1495-series-90004259"
     }
   },
   {
@@ -857,7 +878,8 @@
     "resumo_avaliacoes": "Cigar Aficionado: 93 pts (ed. 01/12/2019): toro prensado com cinza escamosa; base doce de cacau e baunilha com café escuro; tiragem rica, fumaça densa. Fonte: https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
     "divergencias": [
       "Força: CA = média-forte; Cigars International (perfil da linha) = Full.",
-      "Corpo: a página da C.Gars Ltd se chama 'Padron Exclusivo Natural' (item fora de linha na loja); a descrição atribui o 'full bodied' à Anniversary 1964."
+      "Corpo: a página da C.Gars Ltd se chama 'Padron Exclusivo Natural' (item fora de linha na loja); a descrição atribui o 'full bodied' à Anniversary 1964.",
+      "Corpo: Oxford Cigar Company = médio ('Medium Bodied'); JR Cigars marca 'Medium' na ficha mas chama de 'full-bodied' no texto; C.Gars Ltd = encorpado."
     ],
     "fontes": {
       "dimensoes_capa_forca_avaliacao": "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
@@ -892,7 +914,7 @@
       "couro",
       "caramelo"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "45–60",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -914,7 +936,8 @@
       "avaliacao": "https://www.cigaraficionado.com/ratings/23451/name/oliva-serie-v-melanio-robusto-robusto",
       "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection",
       "top25_2016_nao_lida": "https://www.cigaraficionado.com/top25cigar/oliva-serie-v-melanio-robusto-2016",
-      "regiao": "https://jrcigars.com/item/oliva-serie-v-melanio/robusto/OSVMR10.html"
+      "regiao": "https://jrcigars.com/item/oliva-serie-v-melanio/robusto/OSVMR10.html",
+      "tempo_fumo": "https://hespokestyle.com/oliva-serie-v-melanio-robusto-review/"
     }
   },
   {
@@ -926,7 +949,7 @@
       "tipo": "torpedo prensado"
     },
     "pais": "Nicarágua",
-    "regiao": "a verificar",
+    "regiao": "San José, San Rafael e Las Quebradas (fazendas da família Garcia, Nicarágua)",
     "comprimento_mm": 156,
     "comprimento_pol": 6.13,
     "bitola": 52,
@@ -945,7 +968,7 @@
       "couro",
       "final doce-salgado"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 65",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -960,12 +983,16 @@
     "resumo_avaliacoes": "Cigar Aficionado: 90 pts (ed. 01/12/2019): capa de pátina cor de ferrugem; começa bem forte, terroso e com café, depois suaviza para caramelo e final de carvalho. Fonte: https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed A CA elegeu o My Father Le Bijou 1922 Torpedo Cigar of the Year de 2015 (lista 'Cigar of the Year Collection').",
     "divergencias": [
       "Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.",
-      "Comprimento: CI 6.1\"; CA 6 1/8\"."
+      "Comprimento: CI 6.1\"; CA 6 1/8\".",
+      "Corpo: Cigars International = encorpado; Halfwheel e Cigar Country = médio a encorpado.",
+      "Capa: Halfwheel = Habano Oscuro nicaraguense ('Pelo de Oro'); Cigar Aficionado indica Equador."
     ],
     "fontes": {
       "dimensoes_capa_forca_notas_avaliacao": "https://www.cigaraficionado.com/ratings/21592/name/my-father-le-bijou-1922-torpedo-box-pressed",
       "capa_capote_tripa_notas": "https://www.cigarsinternational.com/product/MFC-PM.html?tab=review-tab",
-      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection"
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection",
+      "regiao": "https://cigarcountry.com/brand/my-father-le-bijou-1922/",
+      "tempo_fumo": "https://halfwheel.com/my-father-le-bijou-box-pressed-torpedo/17686/"
     }
   },
   {
@@ -977,7 +1004,7 @@
       "tipo": "robusto gordo (bitola 60)"
     },
     "pais": "Nicarágua",
-    "regiao": "a verificar",
+    "regiao": "Estelí (fábrica); regiões de cultivo não informadas",
     "comprimento_mm": 121,
     "comprimento_pol": 4.75,
     "bitola": 60,
@@ -1012,7 +1039,8 @@
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/joya-de-nicaragua-anta%C3%B1o-1970/J2A-PM.html?tab=review-tab",
-      "capote_dimensoes_avaliacao": "https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado"
+      "capote_dimensoes_avaliacao": "https://www.cigaraficionado.com/ratings/23164/name/joya-de-nicaragua-antano-1970-gran-consul-figurado",
+      "regiao": "https://cigarcountry.com/brand/joya-de-nicaragua-antano-1970/"
     }
   },
   {
@@ -1024,7 +1052,7 @@
       "tipo": "toro"
     },
     "pais": "Nicarágua",
-    "regiao": "a verificar",
+    "regiao": "Estelí (fazenda da família Perdomo, tripa)",
     "comprimento_mm": 152,
     "comprimento_pol": 6,
     "bitola": 54,
@@ -1056,7 +1084,8 @@
     "divergencias": [],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab",
-      "avaliacao": "https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/"
+      "avaliacao": "https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/",
+      "regiao": "https://www.jrcigars.com/blending-room/?p=15185"
     }
   },
   {
@@ -1076,7 +1105,7 @@
     "capote": "Corojo hondurenho",
     "tripa": "Corojo hondurenho (três folhas)",
     "forca": "forte",
-    "corpo": "a verificar",
+    "corpo": "médio a encorpado",
     "notas_sabor": [
       "trigo",
       "bolo de chocolate alemão",
@@ -1085,7 +1114,7 @@
       "casca de laranja",
       "madeira"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "45–60",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -1100,12 +1129,14 @@
     "resumo_avaliacoes": "Cigar Aficionado: 88 pts (ed. 01/02/2020): capa brilhante; fumaça de couro com pimenta-do-reino, cacau e fundo terroso; queima irregular, mas boa tiragem; final picante e seco. Fonte: https://www.cigaraficionado.com/ratings/21770/name/camacho-corojo-robusto",
     "divergencias": [
       "Citação de 93 pts na CI descreve um belicoso, não o Robusto.",
-      "Força: Cigars International = forte; Cigar Aficionado = média-forte."
+      "Força: Cigars International = forte; Cigar Aficionado = média-forte.",
+      "Força: loja oficial Davidoff (dona da Camacho) = intensidade 4/5; Cigars International = forte; Cigar Aficionado = média-forte."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/camacho-corojo/C7F-PM.html?tab=review-tab",
       "avaliacao_nao_lida": "https://www.cigaraficionado.com/ratings/24516/name/camacho-corojo-robusto-robusto",
-      "avaliacao": "https://www.cigaraficionado.com/ratings/21770/name/camacho-corojo-robusto"
+      "avaliacao": "https://www.cigaraficionado.com/ratings/21770/name/camacho-corojo-robusto",
+      "corpo_tempo": "https://store.davidoffgeneva.com/camacho-corojo-robusto/"
     }
   },
   {
@@ -1132,7 +1163,7 @@
       "café",
       "terra"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "45–70",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -1147,12 +1178,15 @@
     "nivel": "intermediário",
     "resumo_avaliacoes": "Cigar Aficionado: 89 pts (ed. 01/08/2012): charuto escuro de construção uniforme, tiragem macia e queima regular; abre tostado e amadeirado, adoça com nota de nougat e mantém fundo terroso. Cigars International cita 91 pts ('corpo médio, café e terra'). Fonte: https://www.cigaraficionado.com/ratings/15735/name/rocky-patel-vintage-1992-robusto-toro",
     "divergencias": [
-      "A CA classifica o Robusto (5 1/2 x 50) como 'Toro'; há também uma nota mais antiga da CA (rating 9280) não lida."
+      "A CA classifica o Robusto (5 1/2 x 50) como 'Toro'; há também uma nota mais antiga da CA (rating 9280) não lida.",
+      "Corpo e força: Mike's Cigars = médio a encorpado e força 'Full'; Cigars International = corpo médio.",
+      "Capote: Rocky Patel (site oficial) e Cigar Aficionado = Nicarágua; a ficha da Mike's Cigars diz México (o texto da mesma página diz Nicarágua)."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab",
       "preco": "https://www.charutosetabacos.net/charutos/outros-paises/rocky-patel",
-      "capote_avaliacao": "https://www.cigaraficionado.com/ratings/15735/name/rocky-patel-vintage-1992-robusto-toro"
+      "capote_avaliacao": "https://www.cigaraficionado.com/ratings/15735/name/rocky-patel-vintage-1992-robusto-toro",
+      "tempo_fumo": "https://mikescigars.com/rocky-patel-vintage-1992-robusto"
     }
   },
   {
@@ -1172,14 +1206,14 @@
     "capote": "Nicarágua",
     "tripa": "Nicarágua e Honduras",
     "forca": "forte",
-    "corpo": "a verificar",
+    "corpo": "muito encorpado",
     "notas_sabor": [
       "tostado",
       "café",
       "pimentão vermelho doce",
       "amanteigado"
     ],
-    "tempo_fumo_min": "a verificar",
+    "tempo_fumo_min": "≈ 60",
     "faixa_preco_brl": {
       "valor": "a verificar",
       "loja": "a verificar",
@@ -1194,12 +1228,14 @@
     "resumo_avaliacoes": "Cigar Aficionado: 92 pts (ed. 01/01/2014), nº 24 do Top 25 de 2013: construção elogiada como à altura de quase qualquer charuto; capa prensada e oleosa de Trojes; cacau em pó e baunilha, com cedro e toque de frutas secas. Não comenta tiragem/queima. Fonte: https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto",
     "divergencias": [
       "Distinção 'Top Cigar of 2011' citada pela Cigars International refere-se ao Prensado Churchill (Cigar of the Year 2011 da CA), não ao Robusto.",
-      "Força: Cigars International = forte; Cigar Aficionado = média-forte."
+      "Força: Cigars International = forte; Cigar Aficionado = média-forte.",
+      "Força: C.Gars Ltd marca 'Medium to Full' na ficha, embora chame de 'extra full-bodied' no texto."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/alec-bradley-prensado/PRB-PM.html?tab=review-tab",
       "avaliacao": "https://www.cigaraficionado.com/ratings/16988/name/alec-bradley-prensado-robusto-robusto",
-      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection"
+      "cigar_of_the_year": "https://www.cigaraficionado.com/article/the-cigar-of-the-year-collection",
+      "corpo_tempo": "https://www.cgarsltd.co.uk/alec-bradley-prensado-robusto-cigar-single-p-12853.html?page=2"
     }
   },
   {
@@ -1219,7 +1255,7 @@
     "capote": "Connecticut Broadleaf",
     "tripa": "República Dominicana, Honduras e Nicarágua",
     "forca": "média-forte",
-    "corpo": "a verificar",
+    "corpo": "encorpado no final",
     "notas_sabor": [
       "terroso",
       "doce",
@@ -1237,14 +1273,16 @@
       "pausa curta"
     ],
     "nivel": "intermediário (estimado)",
-    "resumo_avaliacoes": "Cigars International cita 93 pts e 'nº 12 de 2018' (vitola não especificada); descreve blend denso, terroso e doce, 'suave com alguma picância'. Construção/queima a verificar. Fonte: https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab",
+    "resumo_avaliacoes": "Review sem nota: força média a forte, chega a encorpado no final; queima quase sempre reta (uma unidade queimou torta e se corrigiu sozinha), cinza firme em blocos de cerca de 2,5 cm e construção firme até o último centímetro.",
     "divergencias": [
       "Página descreve o perfil como 'Smooth with some spiciness' e também 'Robust and full-flavored' — força indefinida.",
-      "Força: JR Cigars (Punch Rothschild, mesmo blend: capa Ecuador Sumatra EMS, capote Connecticut Broadleaf, tripa RD/Honduras/Nicarágua) = 'Medium - Full'; Cigars International ambígua."
+      "Força: JR Cigars (Punch Rothschild, mesmo blend: capa Ecuador Sumatra EMS, capote Connecticut Broadleaf, tripa RD/Honduras/Nicarágua) = 'Medium - Full'; Cigars International ambígua.",
+      "A review da Cigar Advisor (Famous Smoke) é do 'Punch Rothschild' 4.5 x 50 com o mesmo blend (Sumatra equatoriana, capote Connecticut Broadleaf, tripa hondurenha, nicaraguense e dominicana), tratado aqui como o Clasico Rothschild."
     ],
     "fontes": {
       "todos_os_campos": "https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab",
-      "forca": "https://www.jrcigars.com/item/punch/rothschild/PUR.html"
+      "forca": "https://www.jrcigars.com/item/punch/rothschild/PUR.html",
+      "corpo_avaliacao": "https://www.famous-smoke.com/cigaradvisor/punch-cigar-review"
     }
   },
   {

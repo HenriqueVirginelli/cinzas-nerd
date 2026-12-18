@@ -16,6 +16,10 @@ const val = (v) => (vazio(v) ? null : v);
 
 // Tira do texto exibido as menções a fontes: elas ficam só na aba Fontes
 const FONTE_RE = /\b(CA|CI|Cigar Aficionado|C\.Gars|James Fox|StarkeZigarren|Cigars International|Cigar Country|rauchr|Casa del Puro|JR Cigars|Cigars Direct|cubancigarwebsite|Habanos|segundo)\b|['"]/;
+// Divergências aparecem na aba Fontes: sem URL solta e sem nome de loja brasileira
+export function textoPublico(t) {
+  return String(t).replace(/\s*Fontes?:\s*https?:\/\/\S+(\s*;\s*https?:\/\/\S+)*\.?/g, '').replace(/\bda Charutos e Tabacos\b/g, 'de uma loja brasileira').replace(/\bCharutos e Tabacos\b/g, 'uma loja brasileira').trim();
+}
 export function limpo(v) {
   if (vazio(v)) return null;
   let s = String(v);
@@ -125,7 +129,7 @@ export function montar() {
       notaCinzas: nota(av),
       criteriosAvaliados: Object.values(av).filter(Boolean).length,
       resumoFontes: x.resumo_avaliacoes,
-      divergencias: x.divergencias ?? [],
+      divergencias: (x.divergencias ?? []).map(textoPublico),
       fontesCampo: fontesPorCampo(x.fontes),
       fontes: todas(x.fontes),
     };
