@@ -30,7 +30,7 @@ const porPais = PAISES.map((p) => ({ ...p, n: todos.filter((c) => c.paisSlug ===
     <figure class="abre-prancha">
       <div class="fumaca-caixa">
         <canvas class="fumaca" aria-hidden="true"></canvas>
-        <Prancha mm={destaque.comprimentoMm} bitola={destaque.bitola} forma={forma(destaque)} tom={tomCapa(destaque.capa)} chamadas nome={`pr-${destaque.id}`} />
+        <Prancha mm={destaque.comprimentoMm} bitola={destaque.bitola} forma={forma(destaque)} tom={tomCapa(destaque.capa)} chamadas queima nome={`pr-${destaque.id}`} />
       </div>
       <figcaption class="secundario">Prancha da semana: <a href={`/charutos/${destaque.id}`}>{nomeCompleto(destaque)}</a>, em escala real relativa.</figcaption>
     </figure>
@@ -48,7 +48,7 @@ const porPais = PAISES.map((p) => ({ ...p, n: todos.filter((c) => c.paisSlug ===
       <h2>Ficha em destaque</h2>
       <p class="secundario">{destaque.descricao.split('. ').slice(0, 2).join('. ')}.</p>
     </div>
-    <Cartao c={destaque} />
+    <Cartao c={destaque} nomear={false} />
   </section>
 
   <section class="pagina bloco">
@@ -109,6 +109,7 @@ const porPais = PAISES.map((p) => ({ ...p, n: todos.filter((c) => c.paisSlug ===
     const ctx = cv.getContext('2d');
     if (!ctx) return;
     const caixa = cv.parentElement!;
+    const brasa = caixa.querySelector<SVGGElement>('.pr-brasa rect');
     let w = 0, h = 0, dpr = Math.min(2, devicePixelRatio || 1), fim = 0, raf = 0, visivel = true;
     const cor = getComputedStyle(caixa).color || '#1E2B20';
     const medir = () => { w = cv.clientWidth; h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
@@ -117,11 +118,16 @@ const porPais = PAISES.map((p) => ({ ...p, n: todos.filter((c) => c.paisSlug ===
     const fios = [0, 1, 2].map((i) => ({ fase: i * 2.1, amp: 6 + i * 3, vel: 0.6 + i * 0.15, larg: 1.4 - i * 0.3 }));
     const desenhar = (t: number) => {
       ctx.clearRect(0, 0, w, h);
-      const x0 = w * 0.08, y0 = h - 6;
+      // A fumaça nasce na brasa, que anda com a rolagem
+      let x0 = w * 0.08, y0 = h - 6;
+      if (brasa) {
+        const b = brasa.getBoundingClientRect(), c = cv.getBoundingClientRect();
+        x0 = b.left + b.width / 2 - c.left; y0 = Math.min(h - 6, b.top - c.top + 2);
+      }
       const restante = Math.max(0, Math.min(1, (fim - t) / 1500));
       fios.forEach((f) => {
         ctx.beginPath();
-        for (let y = 0; y <= h - 10; y += 4) {
+        for (let y = 0; y <= y0 - 4; y += 4) {
           const p = y / h;
           const x = x0 + Math.sin(p * 6 + t / 900 * f.vel + f.fase) * f.amp * (0.3 + p) + p * 24;
           y === 0 ? ctx.moveTo(x, y0 - y) : ctx.lineTo(x, y0 - y);
@@ -133,8 +139,12 @@ const porPais = PAISES.map((p) => ({ ...p, n: todos.filter((c) => c.paisSlug ===
     const soltar = () => { fim = performance.now() + 8000; cancelAnimationFrame(raf); raf = requestAnimationFrame(desenhar); };
     new IntersectionObserver(([e]) => { visivel = e.isIntersecting; if (visivel && performance.now() < fim) raf = requestAnimationFrame(desenhar); }).observe(cv);
     caixa.addEventListener('pointerdown', soltar);
+    // Rolar a página reacende a fumaça enquanto a brasa avança
+    let ult = 0;
+    const aoRolar = () => { const t = performance.now(); if (visivel && t - ult > 250) { ult = t; if (t > fim - 2000) { const ativo = t < fim; fim = t + 3000; if (!ativo) raf = requestAnimationFrame(desenhar); } } };
+    addEventListener('scroll', aoRolar, { passive: true });
     soltar();
-    document.addEventListener('astro:before-swap', () => { cancelAnimationFrame(raf); ro.disconnect(); }, { once: true });
+    document.addEventListener('astro:before-swap', () => { cancelAnimationFrame(raf); ro.disconnect(); removeEventListener('scroll', aoRolar); }, { once: true });
   }
   document.addEventListener('astro:page-load', fumaca);
 </script>

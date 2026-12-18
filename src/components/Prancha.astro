@@ -1,7 +1,7 @@
 ---
 import { diametroMm, type Forma } from '../lib';
-interface Props { mm: number; bitola: number; tipo?: string; forma?: Forma; capa?: string | null; tom?: 'escura' | 'clara' | 'media'; chamadas?: boolean; sombra?: boolean; nome?: string; rotulo?: string; }
-const { mm, bitola, forma = 'parejo', tom = 'media', chamadas = false, nome, rotulo } = Astro.props;
+interface Props { mm: number; bitola: number; tipo?: string; forma?: Forma; capa?: string | null; tom?: 'escura' | 'clara' | 'media'; chamadas?: boolean; sombra?: boolean; queima?: boolean; nome?: string; rotulo?: string; }
+const { mm, bitola, forma = 'parejo', tom = 'media', chamadas = false, queima = false, nome, rotulo } = Astro.props;
 
 // Escala única do site: 2 px por mm. O maior charuto (160 mm) ocupa 320 px.
 const K = 2, X0 = 20, CY = 70;
@@ -27,9 +27,12 @@ const anelX = X1 - bico - Math.min(60, L * 0.2) - 14;
 const ticks = Array.from({ length: Math.floor(mm / 10) + 1 }, (_, i) => X0 + i * 10 * K);
 const veios = Array.from({ length: Math.floor(L / 46) }, (_, i) => X0 + 30 + i * 46);
 const idc = `cl-${mm}-${bitola}-${forma}-${Math.random().toString(36).slice(2, 8)}`;
+// Queima na rolagem: a cinza avança do pé até pouco antes do anel
+const queimaMax = Math.max(0, anelX - X0 - 18);
+const aneis = Array.from({ length: Math.floor(queimaMax / 9) }, (_, i) => X0 + 6 + i * 9);
 const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola ${bitola}, cerca de ${diametroMm(bitola).toLocaleString('pt-BR')} mm de diâmetro.`;
 ---
-<svg class="prancha" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={descricao} transition:name={nome}>
+<svg class="prancha" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={descricao} style={nome ? `view-transition-name: ${nome}` : undefined}>
   <defs><clipPath id={idc}><path d={d} /></clipPath></defs>
   <g class="regua" stroke="currentColor" stroke-width="1">
     <path d={`M${X0} 22 H${X1}`} />
@@ -46,7 +49,21 @@ const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola
     <rect x={anelX} y={top - 2} width="16" height={r * 2 + 4} fill="none" stroke="#1E2B20" stroke-width="1.5" />
     <path d={`M${anelX + 3} ${top} V${bot} M${anelX + 13} ${top} V${bot}`} stroke="#1E2B20" stroke-width="0.8" />
   </g>
-  {pe === 0 && <ellipse cx={X0} cy={CY} rx="4" ry={r} fill={cores[2]} />}
+  {queima && (
+    <g class="pr-queima" clip-path={`url(#${idc})`} style={`--q: ${queimaMax}px`} aria-hidden="true">
+      <g class="pr-cinza">
+        <rect x={X0 - 6} y={top} width={queimaMax + 6} height={r * 2} fill="var(--cinza)" />
+        {aneis.map((x, i) => <path d={`M${x} ${top} q${i % 2 ? 3 : -3} ${r} 0 ${r * 2}`} stroke="#6F6A63" stroke-width="0.9" fill="none" opacity="0.55" />)}
+        <rect x={X0 - 6} y={top} width={queimaMax + 6} height={r * 0.5} fill="#B9B2A8" opacity="0.6" />
+      </g>
+      <g class="pr-brasa">
+        <rect x={X0 - 3} y={top} width="7" height={r * 2} fill="#E0703A" />
+        <rect x={X0 - 1} y={top} width="3" height={r * 2} fill="#F7B24A" />
+        <rect x={X0 + 4} y={top} width="6" height={r * 2} fill="#2A1A10" opacity="0.5" />
+      </g>
+    </g>
+  )}
+  {pe === 0 && <ellipse class={queima ? 'pr-pe' : undefined} cx={X0} cy={CY} rx="4" ry={r} fill={cores[2]} />}
   <g class="cota" stroke="currentColor" stroke-width="1">
     <path d={`M${X1 + 14} ${top} v${r * 2} M${X1 + 10} ${top} h8 M${X1 + 10} ${bot} h8`} />
   </g>
@@ -75,4 +92,16 @@ const descricao = rotulo ?? `Desenho em escala: ${mm} mm de comprimento e bitola
   .prancha { display: block; width: 100%; height: auto; color: var(--tinta); overflow: visible; }
   .pr-t { font: 500 14px var(--f-titulo); fill: currentColor; }
   text.pr-t { fill: var(--tinta); }
+  .pr-queima { display: none; }
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .pr-queima { display: inline; }
+      .pr-cinza { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: pr-cinza linear both; animation-timeline: var(--tl-raiz); animation-range: 0 75vh; }
+      .pr-brasa { animation: pr-brasa linear both; animation-timeline: var(--tl-raiz); animation-range: 0 75vh; }
+      .pr-pe { animation: pr-some linear both; animation-timeline: var(--tl-raiz); animation-range: 0 6vh; }
+    }
+  }
+  @keyframes pr-cinza { to { transform: scaleX(1); } }
+  @keyframes pr-brasa { to { transform: translateX(var(--q)); } }
+  @keyframes pr-some { to { opacity: 0; } }
 </style>

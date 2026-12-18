@@ -24,6 +24,8 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
   --largura: 1280px;
+  /* Timelines em variável: o minificador junta animation-timeline no atalho "animation", que o Chrome não aceita */
+  --tl-raiz: scroll(root); --tl-vista: view();
   --margem: 16px;
 }
 @media (min-width: 768px) { :root { --margem: 24px; } }
@@ -92,17 +94,78 @@ small { font-size: var(--t-2); }
 .queima { position: fixed; inset: 0 0 auto 0; height: 5px; z-index: 30; pointer-events: none; display: none; }
 @supports (animation-timeline: scroll()) {
   .queima { display: block; background: var(--maduro); }
-  .queima::before { content: ''; position: absolute; inset: 0; background: var(--cinza); transform-origin: left; transform: scaleX(0); animation: queimar linear both; animation-timeline: scroll(root); }
-  .queima::after { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 6px; background: #E0703A; animation: brasa linear both; animation-timeline: scroll(root); }
+  .queima::before { content: ''; position: absolute; inset: 0; background: var(--cinza); transform-origin: left; transform: scaleX(0); animation: queimar linear both; animation-timeline: var(--tl-raiz); }
+  .queima::after { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 6px; background: #E0703A; animation: brasa linear both; animation-timeline: var(--tl-raiz); }
 }
 @keyframes queimar { to { transform: scaleX(1); } }
 @keyframes brasa { to { transform: translateX(calc(100vw - 6px)); } }
 
-/* Transições entre páginas */
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--m150); }
+/* Transições entre páginas: a folha antiga queima de cima para baixo e revela a nova.
+   Exceção de movimento documentada no DESIGN.md: 700 ms, porque a queima precisa ser lida. */
+:root { --vt-queima: 700ms; --vt-curva: cubic-bezier(0.45, 0, 0.25, 1); }
+::view-transition-group(root) { animation-duration: var(--vt-queima); }
+::view-transition-new(root) { animation: none; }
+::view-transition-old(root) {
+  z-index: 1;
+  animation: vt-queima var(--vt-queima) var(--vt-curva) both;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 230' preserveAspectRatio='none'%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='1.2 2.4'/%3E%3C/filter%3E%3Cpath filter='url(%23b)' d='M-5 112 L4 108 L9 116 L15 109 L22 119 L28 111 L35 117 L41 106 L47 115 L54 110 L60 121 L66 112 L73 118 L79 107 L86 116 L92 110 L105 114 V240 H-5 Z'/%3E%3C/svg%3E");
+  mask-size: 100% 230%; mask-repeat: no-repeat; mask-position: 0 100%;
+}
+@keyframes vt-queima {
+  0% { mask-position: 0 100%; filter: none; }
+  100% { mask-position: 0 0%; filter: sepia(0.5) brightness(0.8); }
+}
+/* A brasa: uma faixa de luz quente que desce junto com a borda queimada */
+.vt-brasa { position: fixed; inset: 0 0 auto 0; height: 24vh; pointer-events: none; opacity: 0; view-transition-name: brasa; z-index: -1; }
+::view-transition-old(brasa), ::view-transition-new(brasa) { display: none; }
+::view-transition-group(brasa) {
+  background: linear-gradient(to bottom, transparent 0%, rgb(42 26 16 / 0.22) 38%, rgb(224 112 58 / 0.55) 47%, rgb(247 178 74 / 0.75) 50%, rgb(156 148 139 / 0.35) 56%, transparent 72%);
+  mix-blend-mode: multiply;
+  animation: vt-brasa var(--vt-queima) var(--vt-curva) both;
+}
+@keyframes vt-brasa {
+  from { transform: translateY(calc(-15vh - 12vh)); }
+  to { transform: translateY(calc(115vh - 12vh)); }
+}
+@media (prefers-color-scheme: dark) { ::view-transition-group(brasa) { mix-blend-mode: screen; } }
+/* Voltar: a página atual "desqueima" de baixo para cima */
+html[data-astro-transition='back']::view-transition-old(root) { mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 230' preserveAspectRatio='none'%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='1.2 2.4'/%3E%3C/filter%3E%3Cpath filter='url(%23b)' d='M-5 118 L4 122 L9 114 L15 121 L22 111 L28 119 L35 113 L41 124 L47 115 L54 120 L60 109 L66 118 L73 112 L79 123 L86 114 L92 120 L105 116 V-10 H-5 Z'/%3E%3C/svg%3E"); animation-name: vt-queima-volta; }
+html[data-astro-transition='back']::view-transition-group(brasa) { animation-name: vt-brasa-volta; }
+@keyframes vt-queima-volta {
+  0% { mask-position: 0 0%; filter: none; }
+  100% { mask-position: 0 100%; filter: sepia(0.5) brightness(0.8); }
+}
+@keyframes vt-brasa-volta {
+  from { transform: translateY(calc(115vh - 12vh)); }
+  to { transform: translateY(calc(-15vh - 12vh)); }
+}
+/* A prancha que viaja do cartão para a ficha voa por cima da queima */
+::view-transition-group(*) { animation-duration: var(--vt-queima); animation-timing-function: var(--vt-curva); }
+::view-transition-group(root) { animation-duration: var(--vt-queima); }
+.topo { view-transition-name: topo; }
+::view-transition-group(topo) { z-index: 2; }
+
+/* Catálogo e listas: as fichas chegam como cartas distribuídas na mesa */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .grade > .cartao, .lista > li {
+      animation: dar-carta linear both; animation-timeline: var(--tl-vista); animation-range: entry 0% entry 70%;
+    }
+    .grade > .cartao:nth-child(odd), .lista > li:nth-child(odd) { --giro: -2.5deg; --vem: -18px; }
+    .grade > .cartao:nth-child(even), .lista > li:nth-child(even) { --giro: 2deg; --vem: 18px; }
+  }
+}
+@keyframes dar-carta {
+  from { opacity: 0; translate: var(--vem, 0) 48px; rotate: var(--giro, 0deg); }
+  60% { opacity: 1; }
+  to { opacity: 1; translate: 0 0; rotate: 0deg; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .queima { display: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  ::view-transition-old(root) { mask-image: none; display: none; }
+  ::view-transition-group(brasa) { display: none; }
+  .grade > .cartao, .lista > li { animation: none !important; }
   .btn { transition: none; }
 }

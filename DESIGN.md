@@ -68,12 +68,16 @@ Duracões: 100, 150, 200, 300ms. Entrada ease-out, saída ease-in. Só `transfor
 
 | Momento | O que acontece | Reduzido |
 |---|---|---|
-| Troca de página | View Transition: a prancha do cartão vira a prancha da ficha (`view-transition-name` por id), resto em fade de 150ms | Sem transição |
+| Troca de página | "Queima de folha": a página antiga queima de cima para baixo (máscara com borda irregular) e revela a nova; uma faixa de brasa desce junto com a borda. Ao voltar, queima de baixo para cima. O cabeçalho fica parado e a prancha do cartão voa até a ficha (`view-transition-name` por id). 700ms, exceção documentada: a queima precisa ser lida | Troca instantânea |
 | Filtro | Cartões que saem: opacity 150ms ease-in; os que ficam deslizam para a nova posição (FLIP, 200ms); contador troca o número | Troca instantânea, contador anunciado por `aria-live` |
 | Barras de nota | Segmentos acendem em sequência, 30ms cada, quando entram na tela (uma vez) | Já aparecem cheias |
 | Prancha | Régua e chamadas se desenham (stroke-dashoffset via transform-friendly técnica), 300ms, uma vez | Estática |
 | Fumaça da home | Canvas 2D, 3 fios de tinta que sobem e somem; roda 8s após carregar e de novo se o usuário tocar na prancha; pausa fora da tela | Não renderiza |
+| Prancha da home | Ao rolar os primeiros 75vh, o charuto queima: a cinza avança do pé até antes do anel, a brasa anda junto e a fumaça nasce dela (scroll-driven, `scaleX`/`translateX`) | Charuto inteiro, sem fumaça |
+| Catálogo e listas | Cada ficha entra como carta distribuída na mesa: sobe 48px, vem levemente de lado e com giro de 2° que endireita (scroll-driven `view()`, propriedades `translate`/`rotate` para não brigar com o FLIP) | Estática |
 | Barra de leitura | Charuto no topo que queima com o scroll (scroll-driven animation em CSS, `scaleX`) | Barra estática simples |
+
+Timelines vão em variáveis (`--tl-raiz`, `--tl-vista`): o minificador junta `animation-timeline` no atalho `animation`, e o Chrome descarta a regra inteira.
 
 Nenhum loop infinito. Nada depende só de movimento para ter sentido.
 

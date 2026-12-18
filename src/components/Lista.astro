@@ -1,11 +1,13 @@
 ---
 import Cartao from './Cartao.astro';
 import type { Charuto } from '../lib';
-interface Props { itens: { c: Charuto; porque: string }[] }
-const { itens } = Astro.props;
+// vistos: ids já nomeados na página, para não repetir o nome da transição (que cancela a animação)
+interface Props { itens: { c: Charuto; porque: string }[]; vistos?: Set<string> }
+const { itens, vistos } = Astro.props;
+const nomear = (id: string) => { if (!vistos) return true; if (vistos.has(id)) return false; vistos.add(id); return true; };
 ---
 <ul class="lista">
-  {itens.map(({ c, porque }) => <li><Cartao c={c} /><p class="porque">{porque}</p></li>)}
+  {itens.map(({ c, porque }) => <li><Cartao c={c} nomear={nomear(c.id)} /><p class="porque">{porque}</p></li>)}
 </ul>
 <style>
   .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--e5); }

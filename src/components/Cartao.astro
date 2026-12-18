@@ -1,12 +1,12 @@
 ---
 import Prancha from './Prancha.astro';
 import { forma, tomCapa, virgula, type Charuto } from '../lib';
-interface Props { c: Charuto }
-const { c } = Astro.props;
+interface Props { c: Charuto; nomear?: boolean }
+const { c, nomear = true } = Astro.props;
 ---
 <article class="cartao" data-id={c.id} data-pais={c.paisSlug} data-forca={c.forca ?? 'sem'} data-tipo={c.tipo} data-faixa={c.preco?.faixa ?? 'sem'} data-nivel={c.nivel ?? 'sem'} data-ocasioes={c.ocasioes.join('|')} data-marca={c.marca} data-nota={c.notaCinzas ?? -1} data-mm={c.comprimentoMm} data-bitola={c.bitola} data-preco={c.preco?.valor ?? 99999} data-forca-i={c.forcaIndice ?? 0}>
   <a href={`/charutos/${c.id}`} class="cartao-link">
-    <Prancha mm={c.comprimentoMm} bitola={c.bitola} forma={forma(c)} tom={tomCapa(c.capa)} nome={`pr-${c.id}`} />
+    <Prancha mm={c.comprimentoMm} bitola={c.bitola} forma={forma(c)} tom={tomCapa(c.capa)} nome={nomear ? `pr-${c.id}` : undefined} />
     <div class="cartao-cab">
       <h3><span class="cartao-marca">{c.marca}</span> {c.vitola}</h3>
       <span class="cartao-nota" aria-label={c.notaCinzas ? `Nota Cinzas ${virgula(c.notaCinzas)}` : 'Sem Nota Cinzas'}>{c.notaCinzas ? virgula(c.notaCinzas) : '–'}</span>

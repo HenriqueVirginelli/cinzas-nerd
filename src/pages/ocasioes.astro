@@ -11,13 +11,14 @@ const grupos = [
   { t: 'Pausa curta', k: 'pausa curta', d: 'Cabem em meia hora.' },
 ];
 const lista = grupos.map((g) => ({ ...g, itens: todos.filter((c) => c.ocasioes.some((o) => o.startsWith(g.k))).sort((a, b) => (b.notaCinzas ?? 0) - (a.notaCinzas ?? 0)).slice(0, 6).map((c) => ({ c, porque: `${c.tempo ? `${c.tempo.min}${c.tempo.max !== c.tempo.min ? ' a ' + c.tempo.max : ''} min, ` : ''}força ${c.forca ?? 'a verificar'}.` })) })).filter((g) => g.itens.length);
+const vistos = new Set<string>();
 ---
 <Base titulo="Por ocasião" descricao="Que charuto combina com cada momento: com café, depois do almoço, depois do jantar, fim de semana.">
   <div class="pagina pg">
     <header class="pg-cab"><h1>Por ocasião</h1><p class="secundario texto">Sugestões nossas, a partir de força, tamanho e preço. Não é regra: é ponto de partida.</p></header>
     <nav class="atalhos" aria-label="Ocasiões">{lista.map((g) => <a href={`#${g.k.replace(/ /g, '-')}`}>{g.t}</a>)}</nav>
     {lista.map((g) => (
-      <section id={g.k.replace(/ /g, '-')} class="pg-sec"><h2>{g.t}</h2><p class="secundario">{g.d}</p><Lista itens={g.itens} /></section>
+      <section id={g.k.replace(/ /g, '-')} class="pg-sec"><h2>{g.t}</h2><p class="secundario">{g.d}</p><Lista itens={g.itens} vistos={vistos} /></section>
     ))}
   </div>
 </Base>
