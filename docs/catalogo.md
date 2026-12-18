@@ -65,6 +65,7 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 - **bolivar-belicosos-finos**: Força: C.Gars Ltd também = 'Full' (forte), como a James Fox; CA = média-forte.
 - **arturo-fuente-hemingway-short-story**: Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média.
 - **arturo-fuente-hemingway-short-story**: Força: JR Cigars = 'Mellow - Medium' (suave-média); C.Gars Ltd = 'Medium'.
+- **arturo-fuente-hemingway-short-story**: Corpo: a maioria das resenhas reunidas no Top25Cigar fala em corpo médio, algumas em encorpado; Bespoke Unit = suave a médio.
 - **davidoff-signature-2000**: Tipo exato de capa (Connecticut-seed vs sun grown equatoriana) não confirmado em fonte oficial; site Davidoff EUA retornou 404.
 - **davidoff-signature-2000**: Tempo de fumo: James Fox = 30–45 min; C.Gars Ltd = ≈ 25 min.
 - **davidoff-signature-2000**: Capote: James Fox = República Dominicana; Cigar Country = híbrido equatoriano.
@@ -74,9 +75,11 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 - **ashton-vsg-robusto**: Review da Halfwheel bloqueada (robots) — não lida.
 - **la-aurora-1495-robusto**: Capa e capote: Cigars International = capa Equador Habano e capote Corojo dominicano; Cigarworld = capa Sumatra sun grown do Equador e capote Mata Fina brasileiro; Cigar Country também dá capote do Brasil.
 - **la-aurora-1495-robusto**: Tripa: Cigarworld e Cigar Country incluem tabaco brasileiro além de RD, Nicarágua e Peru.
+- **la-aurora-1495-robusto**: Tempo de fumo: Stogie Review (2007) = 70 min; Cigar Obsession = cerca de 50 min.
 - **padron-1964-anniversary-exclusivo**: Força: CA = média-forte; Cigars International (perfil da linha) = Full.
 - **padron-1964-anniversary-exclusivo**: Corpo: a página da C.Gars Ltd se chama 'Padron Exclusivo Natural' (item fora de linha na loja); a descrição atribui o 'full bodied' à Anniversary 1964.
 - **padron-1964-anniversary-exclusivo**: Corpo: Oxford Cigar Company = médio ('Medium Bodied'); JR Cigars marca 'Medium' na ficha mas chama de 'full-bodied' no texto; C.Gars Ltd = encorpado.
+- **padron-1964-anniversary-exclusivo**: Tempo de fumo medido na versão maduro (Cigar Obsession: metade aos 40 min, fim em 1h10); não há medição encontrada para a versão natural.
 - **oliva-serie-v-melanio-robusto**: Distinções citadas pela Cigars International: o nº 1 de 2014 da CA é o Serie V Melanio Figurado (lista 'Cigar of the Year Collection'), não o Robusto; os 96 pts provavelmente também se referem a outra vitola.
 - **oliva-serie-v-melanio-robusto**: Força: JR Cigars = 'Full' (forte); mantida média-forte.
 - **my-father-le-bijou-1922-torpedo**: Cigars International diz 97 pts e 'nº 7 de 2022' — não bate com a nota de 90 pts da CA de 2019; pode referir-se a outra vitola/lote. A verificar.
@@ -101,14 +104,18 @@ Dados completos, com URL de cada campo, em `charutos.json` (mesma pasta).
 - **dona-flor-selecao-robusto**: Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'.
 - **dona-flor-selecao-robusto**: Força: Cigar Aficionado parece marcar 'Full' (layout ambíguo); StarkeZigarren = 'mittelkräftig'; ficha da loja brasileira = suave.
 - **dona-flor-selecao-robusto**: Bitola: Cigar Aficionado = 5" x 52; loja brasileira = 125 mm x 20 mm (≈ 50).
+- **dona-flor-selecao-robusto**: Corpo: a resenha da The Cigar Store (5" x 52, nota 91) diz que termina 'medium to full bodied', o que contrasta com a força 'suave' da ficha da loja brasileira.
 - **alonso-menendez-robusto**: Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido.
 - **alonso-menendez-robusto**: Força: StarkeZigarren = 'mittelkräftig' (média-forte); mantida média.
 - **alonso-menendez-robusto**: Tempo de fumo: Casa del Puro = 50–60 min; StarkeZigarren = 40–60 min (o texto da mesma página diz 40–50).
+- **alonso-menendez-robusto**: Corpo: Stogie Review começa 'no lado cheio do médio' e chega a encorpado no último terço.
+- **alonso-menendez-robusto**: A resenha da Stogie Review (2006) é do Alonso Menendez Mata Fina Robusto 5" x 52; as lojas europeias dão 5" x 50.
 - **leite-alves-arapiraca-robusto**: Tripa: Cigarworld = Arapiraca; StarkeZigarren = Mata Fina.
 - **leite-alves-arapiraca-robusto**: Tempo de fumo: StarkeZigarren = 40–60 min; uma avaliação de usuário na Cigarworld fala em ≈ 80 min.
 - **leite-alves-arapiraca-robusto**: A Cigarworld descreve a marca como 'um pouco mais suave e cremosa' que o charuto brasileiro típico; a StarkeZigarren classifica este robusto como 'mittelkräftig'.
 - **dannemann-artist-line-robusto**: Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50).
 - **dannemann-artist-line-robusto**: rauchr.de traz 4.75" / 12,07 cm x 50 na ficha, mas o texto da mesma página fala em 123 mm x 20 mm.
+- **dannemann-artist-line-robusto**: Força: a única indicação encontrada é uma avaliação de usuário da Cigarworld (2012) do Artist Line HBPR Robusto (12,38 cm), que o descreve como suave e levemente condimentado; não usada para preencher a força por não ser fonte editorial e por ser variante de medida diferente.
 
 ## A verificar
 
@@ -145,11 +152,15 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 ## Lista de fontes
 
 - https://archivo.revistasexcelencias.com/excellences/habanos-festival-2016/special/cohiba-brand%E2%80%99s-long-road
+- https://bespokeunit.com/articles/cigars/arturo-fuente-hemingway/
 - https://cigarcountry.com/ashton-vsg-robusto-review
 - https://cigarcountry.com/brand/joya-de-nicaragua-antano-1970/
 - https://cigarcountry.com/brand/my-father-le-bijou-1922/
 - https://cigarcountry.com/product/ashton-vsg-robusto
 - https://cigarcountry.com/product/davidoff-signature-2000/
+- https://cigarobsession.com/2018/12/31/perdomo-reserve-10th-anniv-champagne-epicure-cigar-review
+- https://cigarobsession.com/2019/05/20/padron-1964-anniversary-maduro-exclusivo-cigar-review/
+- https://cigarobsession.com/?p=24797
 - https://comprarcharutos.com.br/index.php/charuto-cubano-bolivar.html
 - https://comprarcharutos.com.br/index.php/charuto-cubano-cohiba.html
 - https://comprarcharutos.com.br/index.php/charuto-cubano-h-upmann.html
@@ -180,8 +191,12 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://origin.cigaraficionado.com/ratings/12062/name/dona-flor-selecao-robusto
 - https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50
 - https://rauchr.de/dannemann-artist-line-reserva-mata-fina-robusto.html
+- https://stogiereview.com/2006/11/29/alonso-menendez-mata-fina
+- https://stogiereview.com/2007/06/27/la-aurora-1495-robusto/
 - https://store.davidoffgeneva.com/camacho-corojo-robusto/
 - https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/
+- https://thecigarstore.com/blog/?p=211
+- https://top25cigar.com/?p=2371
 - https://www.casadelpuro.de/en/alonso-menendez-robusto.html
 - https://www.cgarsltd.co.uk/alec-bradley-prensado-robusto-cigar-single-p-12853.html?page=2
 - https://www.cgarsltd.co.uk/bolivar-belicosos-finos-cigar-single-p-408.html
@@ -243,6 +258,7 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.cigarsinternational.com/product/punch-clasico/PUA-PM.html?tab=review-tab
 - https://www.cigarsinternational.com/product/rocky-patel-vintage-92/VKJ-PM.html?tab=review-tab
 - https://www.cigarslover.com/h-upmann-magnum-50/
+- https://www.cigarworld.de/en/humidor/show/14048/daynight
 - https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001
 - https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-90016118
 - https://www.cigarworld.de/en/zigarren/brasilien/leite-amp-alves-arapiraca-robusto-90016118_62537
@@ -250,6 +266,8 @@ Total: **118 campos** com "a verificar", no todo ou em parte, nos 27 charutos. A
 - https://www.famous-smoke.com/cigaradvisor/punch-cigar-review
 - https://www.habanos.com/en/principal-shapes-sizes/
 - https://www.habanos.com/en/tobacco-paradise/
+- https://www.havanahouse.co.uk/?p=63916
+- https://www.holts.com/clubhouse/node/1496
 - https://www.jrcigars.com/blending-room/?p=15185
 - https://www.jrcigars.com/item/punch/rothschild/PUR.html
 - https://www.starkezigarren.de/Alonso-Menendez-Robusto_1

@@ -700,7 +700,7 @@
   "tripa": "Cuba",
   "forca": "suave-média",
   "forcaIndice": 2,
-  "corpo": null,
+  "corpo": "médio",
   "notas": [
    "biscoito graham",
    "sal",
@@ -780,7 +780,9 @@
     "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50",
     "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2"
    ],
-   "corpo": [],
+   "corpo": [
+    "https://www.havanahouse.co.uk/?p=63916"
+   ],
    "notas": [
     "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50",
     "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2"
@@ -798,7 +800,8 @@
    "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html?page=2",
    "https://origin.cigaraficionado.com/ratings/25198/name/h-upmann-magnum-50",
    "https://www.cgarsltd.co.uk/upmann-magnum-cigar-single-p-5719.html",
-   "https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro"
+   "https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro",
+   "https://www.havanahouse.co.uk/?p=63916"
   ]
  },
  {
@@ -1044,7 +1047,7 @@
   "tripa": "República Dominicana",
   "forca": "média",
   "forcaIndice": 3,
-  "corpo": null,
+  "corpo": "médio",
   "notas": [
    "tostado",
    "pasta de amêndoa",
@@ -1090,7 +1093,8 @@
   "resumoFontes": "Cigar Aficionado: 90 pts (ed. 01/02/2025): apesar do formato irregular, queima uniforme e boa tiragem; tostado com pasta de amêndoa, mel e creme; alguns provadores acharam a tiragem aberta demais. Fonte: https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story",
   "divergencias": [
    "Cigars International dá força 'Varies' para a linha e descreve sabor de corpo médio; CA = média.",
-   "Força: JR Cigars = 'Mellow - Medium' (suave-média); C.Gars Ltd = 'Medium'."
+   "Força: JR Cigars = 'Mellow - Medium' (suave-média); C.Gars Ltd = 'Medium'.",
+   "Corpo: a maioria das resenhas reunidas no Top25Cigar fala em corpo médio, algumas em encorpado; Bespoke Unit = suave a médio."
   ],
   "fontesCampo": {
    "medidas": [
@@ -1108,7 +1112,10 @@
    "forca": [
     "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
    ],
-   "corpo": [],
+   "corpo": [
+    "https://top25cigar.com/?p=2371",
+    "https://bespokeunit.com/articles/cigars/arturo-fuente-hemingway/"
+   ],
    "notas": [
     "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story"
    ],
@@ -1121,7 +1128,9 @@
   "fontes": [
    "https://www.cigaraficionado.com/ratings/25727/name/arturo-fuente-hemingway-short-story",
    "https://www.cigarsinternational.com/product/arturo-fuente-hemingway/AMA-PM.html?tab=review-tab",
-   "https://halfwheel.com/review-arturo-fuente-hemingway-short-story/108/"
+   "https://halfwheel.com/review-arturo-fuente-hemingway-short-story/108/",
+   "https://top25cigar.com/?p=2371",
+   "https://bespokeunit.com/articles/cigars/arturo-fuente-hemingway/"
   ]
  },
  {
@@ -1339,7 +1348,7 @@
   "tipo": "robusto",
   "pais": "República Dominicana",
   "paisSlug": "republica-dominicana",
-  "regiao": null,
+  "regiao": "Equador — província de Guayas, ao pé dos Andes (capa Sumatra sun grown, cultivada pela família Oliva)",
   "comprimentoMm": 140,
   "bitola": 50,
   "bitolaAproximada": false,
@@ -1425,14 +1434,17 @@
    "tempo": [
     "https://cigarcountry.com/ashton-vsg-robusto-review"
    ],
-   "regiao": [],
+   "regiao": [
+    "https://www.holts.com/clubhouse/node/1496"
+   ],
    "preco": []
   },
   "fontes": [
    "https://www.cigarsinternational.com/product/ashton-vsg/A4A-PM.html?tab=review-tab",
    "https://neptunecigar.com/cigars/ashton-vsg-robusto",
    "https://cigarcountry.com/ashton-vsg-robusto-review",
-   "https://cigarcountry.com/product/ashton-vsg-robusto"
+   "https://cigarcountry.com/product/ashton-vsg-robusto",
+   "https://www.holts.com/clubhouse/node/1496"
   ]
  },
  {
@@ -1463,7 +1475,11 @@
    "madeira",
    "doçura mineral"
   ],
-  "tempo": null,
+  "tempo": {
+   "min": 50,
+   "max": 70,
+   "texto": "50–70"
+  },
   "preco": null,
   "ocasioes": [
    "depois do almoço",
@@ -1488,7 +1504,8 @@
   "resumoFontes": "Cigar Aficionado: 90 pts (ed. 01/10/2012): depois de aquecer, sabores de corpo médio de especiaria e couro, com amêndoa e cedro. Sem comentário de construção no trecho lido. Fonte: https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto",
   "divergencias": [
    "Capa e capote: Cigars International = capa Equador Habano e capote Corojo dominicano; Cigarworld = capa Sumatra sun grown do Equador e capote Mata Fina brasileiro; Cigar Country também dá capote do Brasil.",
-   "Tripa: Cigarworld e Cigar Country incluem tabaco brasileiro além de RD, Nicarágua e Peru."
+   "Tripa: Cigarworld e Cigar Country incluem tabaco brasileiro além de RD, Nicarágua e Peru.",
+   "Tempo de fumo: Stogie Review (2007) = 70 min; Cigar Obsession = cerca de 50 min."
   ],
   "fontesCampo": {
    "medidas": [
@@ -1512,7 +1529,10 @@
    "notas": [
     "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab"
    ],
-   "tempo": [],
+   "tempo": [
+    "https://stogiereview.com/2007/06/27/la-aurora-1495-robusto/",
+    "https://cigarobsession.com/?p=24797"
+   ],
    "regiao": [
     "https://www.cigarworld.de/en/zigarren/dominikanische-republik/la-aurora-1495-series-90004259"
    ],
@@ -1521,7 +1541,9 @@
   "fontes": [
    "https://www.cigarsinternational.com/product/la-aurora-1495-series/L0A-PM.html?tab=review-tab",
    "https://www.cigaraficionado.com/ratings/15797/name/aurora-1495-robusto-robusto",
-   "https://www.cigarworld.de/en/zigarren/dominikanische-republik/la-aurora-1495-series-90004259"
+   "https://www.cigarworld.de/en/zigarren/dominikanische-republik/la-aurora-1495-series-90004259",
+   "https://stogiereview.com/2007/06/27/la-aurora-1495-robusto/",
+   "https://cigarobsession.com/?p=24797"
   ]
  },
  {
@@ -1551,7 +1573,11 @@
    "terra",
    "avelã"
   ],
-  "tempo": null,
+  "tempo": {
+   "min": 70,
+   "max": 70,
+   "texto": "≈ 70"
+  },
   "preco": null,
   "ocasioes": [
    "ocasião especial",
@@ -1586,7 +1612,8 @@
   "divergencias": [
    "Força: CA = média-forte; Cigars International (perfil da linha) = Full.",
    "Corpo: a página da C.Gars Ltd se chama 'Padron Exclusivo Natural' (item fora de linha na loja); a descrição atribui o 'full bodied' à Anniversary 1964.",
-   "Corpo: Oxford Cigar Company = médio ('Medium Bodied'); JR Cigars marca 'Medium' na ficha mas chama de 'full-bodied' no texto; C.Gars Ltd = encorpado."
+   "Corpo: Oxford Cigar Company = médio ('Medium Bodied'); JR Cigars marca 'Medium' na ficha mas chama de 'full-bodied' no texto; C.Gars Ltd = encorpado.",
+   "Tempo de fumo medido na versão maduro (Cigar Obsession: metade aos 40 min, fim em 1h10); não há medição encontrada para a versão natural."
   ],
   "fontesCampo": {
    "medidas": [
@@ -1610,14 +1637,17 @@
    "notas": [
     "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab"
    ],
-   "tempo": [],
+   "tempo": [
+    "https://cigarobsession.com/2019/05/20/padron-1964-anniversary-maduro-exclusivo-cigar-review/"
+   ],
    "regiao": [],
    "preco": []
   },
   "fontes": [
    "https://www.cigaraficionado.com/ratings/21606/name/padron-1964-anniversary-series-exclusivo",
    "https://www.cigarsinternational.com/product/padron-1964-anniversary-series/K9E-PM.html?tab=review-tab",
-   "https://www.cgarsltd.co.uk/padron-exclusivo-natural-cigar-single-p-15035.html"
+   "https://www.cgarsltd.co.uk/padron-exclusivo-natural-cigar-single-p-15035.html",
+   "https://cigarobsession.com/2019/05/20/padron-1964-anniversary-maduro-exclusivo-cigar-review/"
   ]
  },
  {
@@ -1935,7 +1965,11 @@
    "cremoso",
    "mel"
   ],
-  "tempo": null,
+  "tempo": {
+   "min": 55,
+   "max": 55,
+   "texto": "≈ 55"
+  },
   "preco": null,
   "ocasioes": [
    "com café",
@@ -1979,7 +2013,8 @@
     "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
    ],
    "tempo": [
-    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab"
+    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab",
+    "https://cigarobsession.com/2018/12/31/perdomo-reserve-10th-anniv-champagne-epicure-cigar-review"
    ],
    "regiao": [
     "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab",
@@ -1992,7 +2027,8 @@
   "fontes": [
    "https://www.cigarsinternational.com/product/perdomo-reserve-10th-anniv.-champagne/WGB-PM.html?tab=review-tab",
    "https://thecigarauthority.com/perdomo-champagne-10th-anniversary-epicure-cigar-review/",
-   "https://www.jrcigars.com/blending-room/?p=15185"
+   "https://www.jrcigars.com/blending-room/?p=15185",
+   "https://cigarobsession.com/2018/12/31/perdomo-reserve-10th-anniv-champagne-epicure-cigar-review"
   ]
  },
  {
@@ -2388,7 +2424,7 @@
   "tripa": "Brasil — tabaco Mata Fina do Recôncavo (composição por folha não informada)",
   "forca": "suave",
   "forcaIndice": 1,
-  "corpo": null,
+  "corpo": "médio a encorpado",
   "notas": [
    "terroso",
    "pimenta no final",
@@ -2428,7 +2464,8 @@
   "divergencias": [
    "Página da categoria Dona Flor descreve a linha como 'fumaça suave a média'; a ficha do produto diz 'suave'.",
    "Força: Cigar Aficionado parece marcar 'Full' (layout ambíguo); StarkeZigarren = 'mittelkräftig'; ficha da loja brasileira = suave.",
-   "Bitola: Cigar Aficionado = 5\" x 52; loja brasileira = 125 mm x 20 mm (≈ 50)."
+   "Bitola: Cigar Aficionado = 5\" x 52; loja brasileira = 125 mm x 20 mm (≈ 50).",
+   "Corpo: a resenha da The Cigar Store (5\" x 52, nota 91) diz que termina 'medium to full bodied', o que contrasta com a força 'suave' da ficha da loja brasileira."
   ],
   "fontesCampo": {
    "medidas": [],
@@ -2442,7 +2479,9 @@
     "https://www.starkezigarren.de/Dona-Flor-Selecao-Robusto_1"
    ],
    "forca": [],
-   "corpo": [],
+   "corpo": [
+    "https://thecigarstore.com/blog/?p=211"
+   ],
    "notas": [],
    "tempo": [
     "https://www.starkezigarren.de/Dona-Flor-Selecao-Robusto_1"
@@ -2452,7 +2491,8 @@
   },
   "fontes": [
    "https://origin.cigaraficionado.com/ratings/12062/name/dona-flor-selecao-robusto",
-   "https://www.starkezigarren.de/Dona-Flor-Selecao-Robusto_1"
+   "https://www.starkezigarren.de/Dona-Flor-Selecao-Robusto_1",
+   "https://thecigarstore.com/blog/?p=211"
   ]
  },
  {
@@ -2473,7 +2513,7 @@
   "tripa": "Brasil — Bahia",
   "forca": "média",
   "forcaIndice": 3,
-  "corpo": null,
+  "corpo": "médio a encorpado",
   "notas": [
    "cacau",
    "especiarias",
@@ -2505,11 +2545,13 @@
   },
   "notaCinzas": null,
   "criteriosAvaliados": 0,
-  "resumoFontes": "a verificar — só descrição de loja (Casa del Puro): um pouco mais de 'pegada' que as vitolas menores, aromas de cacau, couro e madeira com amargor amadeirado.",
+  "resumoFontes": "Stogie Review (2006, sem nota numérica): capa rústica mas bem montada, com capa dupla; acendimento irregular no início, depois queima uniforme e cinza cinza-média de pouco mais de 2,5 cm; tiragem fácil e muita fumaça, pedindo puxadas suaves para não esquentar. Sabor terroso de maduro, capa adocicada, toques de cacau e coco no último terço; 'um charuto muito agradável'.",
   "divergencias": [
    "Vínculo da marca à Menendez Amerino & Cia. visto apenas em título de resultado de busca (registro de marca), não lido.",
    "Força: StarkeZigarren = 'mittelkräftig' (média-forte); mantida média.",
-   "Tempo de fumo: Casa del Puro = 50–60 min; StarkeZigarren = 40–60 min (o texto da mesma página diz 40–50)."
+   "Tempo de fumo: Casa del Puro = 50–60 min; StarkeZigarren = 40–60 min (o texto da mesma página diz 40–50).",
+   "Corpo: Stogie Review começa 'no lado cheio do médio' e chega a encorpado no último terço.",
+   "A resenha da Stogie Review (2006) é do Alonso Menendez Mata Fina Robusto 5\" x 52; as lojas europeias dão 5\" x 50."
   ],
   "fontesCampo": {
    "medidas": [
@@ -2530,7 +2572,8 @@
     "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
    ],
    "corpo": [
-    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
+    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html",
+    "https://stogiereview.com/2006/11/29/alonso-menendez-mata-fina"
    ],
    "notas": [
     "https://www.casadelpuro.de/en/alonso-menendez-robusto.html"
@@ -2547,7 +2590,8 @@
   },
   "fontes": [
    "https://www.casadelpuro.de/en/alonso-menendez-robusto.html",
-   "https://www.starkezigarren.de/Alonso-Menendez-Robusto_1"
+   "https://www.starkezigarren.de/Alonso-Menendez-Robusto_1",
+   "https://stogiereview.com/2006/11/29/alonso-menendez-mata-fina"
   ]
  },
  {
@@ -2696,7 +2740,8 @@
   "resumoFontes": "a verificar",
   "divergencias": [
    "Cigarworld dá medidas sem unidade (12.07 / 1.98); interpretadas como 12,07 cm e 19,8 mm (≈ bitola 50).",
-   "rauchr.de traz 4.75\" / 12,07 cm x 50 na ficha, mas o texto da mesma página fala em 123 mm x 20 mm."
+   "rauchr.de traz 4.75\" / 12,07 cm x 50 na ficha, mas o texto da mesma página fala em 123 mm x 20 mm.",
+   "Força: a única indicação encontrada é uma avaliação de usuário da Cigarworld (2012) do Artist Line HBPR Robusto (12,38 cm), que o descreve como suave e levemente condimentado; não usada para preencher a força por não ser fonte editorial e por ser variante de medida diferente."
   ],
   "fontesCampo": {
    "medidas": [
@@ -2736,7 +2781,8 @@
   },
   "fontes": [
    "https://www.cigarworld.de/en/zigarren/brasilien/dannemann-artist-line-reserva-mata-fina-01504001",
-   "https://rauchr.de/dannemann-artist-line-reserva-mata-fina-robusto.html"
+   "https://rauchr.de/dannemann-artist-line-reserva-mata-fina-robusto.html",
+   "https://www.cigarworld.de/en/humidor/show/14048/daynight"
   ]
  }
 ]
